@@ -4109,6 +4109,7 @@
     "pantry",
     "vegetarian"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/005/8611/front_en.36.400.jpg",
    "uq": [
     200.0,
     "g"
@@ -4318,6 +4319,7 @@
     "pantry",
     "vegan"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
    "opts": [
     {
      "k": "usual",
@@ -5610,6 +5612,7 @@
     "salty",
     "party"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/000/1622/front_en.15.400.jpg",
    "opts": [
     {
      "k": "usual",
@@ -7218,7 +7221,8 @@
     "tortilla chips",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/007/1953/front_en.14.400.jpg"
   },
   {
    "id": "doritos_ranch",
@@ -7273,7 +7277,8 @@
     "tortilla chips",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/003/810/013/8712/front_en.3.400.jpg"
   },
   {
    "id": "lays_bbq",
@@ -7376,6 +7381,7 @@
     "salty",
     "party"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/000/9710/front_en.13.400.jpg",
    "uq": [
     220.0,
     "g"
@@ -7429,6 +7435,7 @@
     "salty",
     "party"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/001/7777/front_fr.14.400.jpg",
    "uq": [
     220.0,
     "g"
@@ -7540,7 +7547,8 @@
     "potato chips",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/005/2761/front_en.11.400.jpg"
   },
   {
    "id": "ruffles_dressed",
@@ -7595,7 +7603,8 @@
     "potato chips",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/004/7231/front_en.29.400.jpg"
   },
   {
    "id": "miss_vickies",
@@ -7700,7 +7709,8 @@
     "cheese",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/940/056/601/0511/front_en.6.400.jpg"
   },
   {
    "id": "tostitos",
@@ -7864,7 +7874,8 @@
     "potato chips",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/410/012/4004/front_en.26.400.jpg"
   },
   {
    "id": "smartfood",
@@ -7918,7 +7929,8 @@
     "popcorn",
     "salty",
     "party"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/006/2753/front_en.3.400.jpg"
   },
   {
    "id": "pretzels",
@@ -8791,6 +8803,7 @@
     "peanut butter",
     "sweet"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/660/039/2229/front_en.14.400.jpg",
    "uq": [
     184.0,
     "g"
@@ -10230,7 +10243,8 @@
     "salad dressing",
     "dip",
     "salad"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/3591/front_en.3.400.jpg"
   },
   {
    "id": "italian_dress",
@@ -12054,6 +12068,7 @@
     "pasta",
     "italian"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/820/047/9088/front_en.38.400.jpg",
    "uq": [
     250.0,
     "g"
@@ -14831,6 +14846,7 @@
     "sweet",
     "checkout"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/762/221/098/9482/front_en.3.400.jpg",
    "uq": [
     44.0,
     "g"
@@ -15272,6 +15288,7 @@
     "sweet",
     "kids"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/410/044/8865/front_en.20.400.jpg",
    "uq": [
     300.0,
     "g"
@@ -15765,6 +15782,7 @@
     "party",
     "salty"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/672/102/9218/front_en.18.400.jpg",
    "uq": [
     454.0,
     "g"
@@ -16056,6 +16074,7 @@
     "storage",
     "meal prep"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/714/070/1211/front_fr.6.400.jpg",
    "uq": [
     16.0,
     "ea",
@@ -17482,6 +17501,7 @@
     "party",
     "potato chips"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/004/7477/front_en.17.400.jpg",
    "uq": [
     220.0,
     "g"
@@ -17529,6 +17549,7 @@
     "party",
     "potato chips"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/004/7279/front_en.13.400.jpg",
    "uq": [
     220.0,
     "g"
@@ -17630,6 +17651,7 @@
     "tortilla chips",
     "spicy"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/007/4114/front_en.5.400.jpg",
    "uq": [
     235.0,
     "g"
@@ -18277,6 +18299,7 @@
     "sweet",
     "frozen dessert"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/877/914/4197/front_en.3.400.jpg",
    "uq": [
     1410.0,
     "ml"
@@ -18438,6 +18461,7 @@
     "pantry",
     "vegetarian"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/700/001/2441/front_en.20.400.jpg",
    "uq": [
     600.0,
     "ml"
@@ -20928,6 +20952,7 @@
     "gummies",
     "sweet"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/501/203/593/0592/front_en.13.400.jpg",
    "uq": [
     175.0,
     "g"
@@ -21021,6 +21046,7 @@
     "gummies",
     "sweet"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/780/010/7477/front_en.13.400.jpg",
    "uq": [
     125.0,
     "g"
@@ -22280,6 +22306,7 @@
     "hair",
     "toiletries"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/002/240/039/3650/front_en.10.400.jpg",
    "uq": [
     828.0,
     "ml"
@@ -23205,6 +23232,7 @@
     "dressing",
     "salad"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/3591/front_en.3.400.jpg",
    "uq": [
     425.0,
     "ml"
@@ -23256,6 +23284,7 @@
     "dressing",
     "salad"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/3607/front_en.16.400.jpg",
    "uq": [
     425.0,
     "ml"
@@ -23562,6 +23591,7 @@
     "dressing",
     "salad"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/3959/front_en.6.400.jpg",
    "uq": [
     355.0,
     "ml"
@@ -23844,6 +23874,7 @@
     "potato",
     "vegetables"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/577/308/0179/front_en.3.400.jpg",
    "uq": [
     800.0,
     "g"
@@ -24467,6 +24498,7 @@
     "condiment",
     "sauce"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/5298/front_en.26.400.jpg",
    "uq": [
     207.0,
     "ml"
@@ -24916,6 +24948,7 @@
     "canned",
     "quick meal"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/321/101/0312/front_en.20.400.jpg",
    "uq": [
     284.0,
     "ml"
@@ -25880,6 +25913,7 @@
     "quick meal",
     "pasta"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/071/785/474/2801/front_en.8.400.jpg",
    "uq": [
     255.0,
     "g"
@@ -25932,6 +25966,7 @@
     "quick meal",
     "pasta"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/071/785/421/5039/front_fr.3.400.jpg",
    "uq": [
     255.0,
     "g"
@@ -27659,6 +27694,7 @@
     "spread",
     "breakfast"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
    "uq": [
     2000.0,
     "g"
@@ -27710,6 +27746,7 @@
     "spread",
     "breakfast"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
    "uq": [
     500.0,
     "g"
@@ -28146,6 +28183,7 @@
     "breakfast",
     "toast"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/008/870/202/4999/front_en.32.400.jpg",
    "uq": [
     250.0,
     "ml"
@@ -28345,6 +28383,7 @@
     "bagel",
     "spread"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/089/5940/front_fr.26.400.jpg",
    "uq": [
     227.0,
     "g"
@@ -28396,6 +28435,7 @@
     "bagel",
     "spread"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/089/6473/front_en.30.400.jpg",
    "uq": [
     227.0,
     "g"
@@ -29052,6 +29092,7 @@
     "tacos",
     "burritos"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/340/000/0056/front_en.3.400.jpg",
    "uq": [
     640.0,
     "g"
@@ -29200,6 +29241,7 @@
     "chips",
     "tortilla chips"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/008/0535/front_en.8.400.jpg",
    "uq": [
     275.0,
     "g"
@@ -29711,6 +29753,7 @@
     "chips",
     "pringles"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/505/399/016/7531/front_en.35.400.jpg",
    "uq": [
     156.0,
     "g"
@@ -29756,6 +29799,7 @@
     "chips",
     "pringles"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/410/011/8270/front_fr.3.400.jpg",
    "uq": [
     156.0,
     "g"
@@ -29807,6 +29851,7 @@
     "chips",
     "pringles"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/410/014/7973/front_en.10.400.jpg",
    "uq": [
     156.0,
     "g"
@@ -29852,6 +29897,7 @@
     "chips",
     "pringles"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/410/011/8690/front_en.11.400.jpg",
    "uq": [
     156.0,
     "g"
@@ -29987,6 +30033,7 @@
     "chips",
     "pringles"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/003/800/017/5930/front_en.15.400.jpg",
    "uq": [
     188.0,
     "g"
@@ -31338,6 +31385,7 @@
     "sweet",
     "gummies"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/007/920/004/9034/front_en.29.400.jpg",
    "uq": [
     142.0,
     "g"
@@ -31440,6 +31488,7 @@
     "noodles",
     "dinner"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/007/680/801/1104/front_fr.3.400.jpg",
    "uq": [
     410.0,
     "g"
@@ -31491,6 +31540,7 @@
     "noodles",
     "dinner"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/869/057/914/0614/front_de.16.400.jpg",
    "uq": [
     410.0,
     "g"
@@ -31748,6 +31798,7 @@
     "dinner",
     "protein"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/420/013/0882/front_en.14.400.jpg",
    "uq": [
     340.0,
     "g"
@@ -31800,6 +31851,7 @@
     "dinner",
     "protein"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/420/013/0738/front_it.88.400.jpg",
    "uq": [
     340.0,
     "g"
@@ -31956,6 +32008,7 @@
     "dinner",
     "protein"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/420/013/0899/front_en.5.400.jpg",
    "uq": [
     340.0,
     "g"
@@ -33490,6 +33543,7 @@
     "coffee pods",
     "keurig"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/076/211/143/4265/front_en.3.400.jpg",
    "uq": [
     10.0,
     "ea",
@@ -34349,6 +34403,7 @@
     "breakfast",
     "pork"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/310/021/9406/front_en.21.400.jpg",
    "uq": [
     375.0,
     "g"
@@ -35215,6 +35270,7 @@
     "kettle chips",
     "potato chips"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/000/1783/front_en.7.400.jpg",
    "uq": [
     200.0,
     "g"
@@ -35476,6 +35532,7 @@
     "kettle chips",
     "potato chips"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/006/1367/front_en.7.400.jpg",
    "uq": [
     190.0,
     "g"
@@ -37280,6 +37337,7 @@
     "dairy-free",
     "vegan"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/001/111/500/0304/front_en.15.400.jpg",
    "uq": [
     454.0,
     "g"
@@ -38294,6 +38352,7 @@
     "tortilla chips",
     "doritos"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/005/4420/front_fr.25.400.jpg",
    "uq": [
     235.0,
     "g"
@@ -38398,6 +38457,7 @@
     "tortilla chips",
     "doritos"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/008/7640/front_en.3.400.jpg",
    "uq": [
     280.0,
     "g"
@@ -38546,6 +38606,7 @@
     "dip",
     "nachos"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/041/001/0983/front_en.26.400.jpg",
    "uq": [
     418.0,
     "ml"
@@ -40894,6 +40955,7 @@
     "pantry",
     "baking"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/000/000/660/2420/front_en.6.400.jpg",
    "uq": [
     35.0,
     "g"
@@ -40941,6 +41003,7 @@
     "garlic",
     "onion"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/620/002/2556/front_fr.3.400.jpg",
    "uq": [
     127.0,
     "g"
@@ -41611,6 +41674,7 @@
     "quick meal",
     "shrimp"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/176/300/2274/front_en.3.400.jpg",
    "uq": [
     330.0,
     "g"
@@ -42149,6 +42213,7 @@
     "dessert",
     "cake mix"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/001/600/040/9811/front_en.25.400.jpg",
    "uq": [
     404.0,
     "g"
@@ -42248,6 +42313,7 @@
     "dessert",
     "frosting"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/563/315/6456/front_fr.3.400.jpg",
    "uq": [
     340.0,
     "g"
@@ -45583,6 +45649,7 @@
     "personal care",
     "toiletries"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/501/012/373/0222/front_en.8.400.jpg",
    "uq": [
     1000.0,
     "ml"
@@ -48007,6 +48074,7 @@
     "lunch",
     "cup"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/840/000/4462/front_en.3.400.jpg",
    "uq": [
     73.0,
     "g"
@@ -48152,6 +48220,7 @@
     "condiment",
     "low sodium"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/004/139/000/1260/front_en.18.400.jpg",
    "uq": [
     591.0,
     "ml"
@@ -48589,6 +48658,7 @@
     "breakfast",
     "kids"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/062/815/413/8983/front_en.53.400.jpg",
    "uq": [
     400.0,
     "g"
@@ -48639,6 +48709,7 @@
     "breakfast",
     "whole grain"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/062/815/438/0214/front_fr.3.400.jpg",
    "uq": [
     440.0,
     "g"
@@ -49691,6 +49762,7 @@
     "protein",
     "spicy"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/929/960/5242/front_en.3.400.jpg",
    "uq": [
     660.0,
     "g"
@@ -49783,6 +49855,7 @@
     "protein",
     "spicy"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/909/463/4713/front_en.5.400.jpg",
    "uq": [
     720.0,
     "g"
@@ -50061,6 +50134,7 @@
     "sauce",
     "meat sauce"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/700/001/2496/front_en.15.400.jpg",
    "uq": [
     600.0,
     "ml"
@@ -50194,6 +50268,7 @@
     "sauce",
     "meat sauce"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/700/001/2472/front_en.3.400.jpg",
    "uq": [
     600.0,
     "ml"
@@ -50648,6 +50723,7 @@
     "drink",
     "drinks"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/004/850/001/9795/front_en.25.400.jpg",
    "uq": [
     1360.0,
     "ml"
@@ -50740,6 +50816,7 @@
     "peach",
     "drinks"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/002/500/004/0849/front_en.31.400.jpg",
    "uq": [
     1540.0,
     "ml"
@@ -51874,6 +51951,7 @@
     "multigrain",
     "lunchbox"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/002/840/078/0360/front_en.3.400.jpg",
    "uq": [
     106.0,
     "g"
@@ -51965,6 +52043,7 @@
     "movie night",
     "crackers"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/672/100/2945/front_fr.8.400.jpg",
    "uq": [
     145.0,
     "g"
@@ -53117,6 +53196,7 @@
     "pineapple",
     "canned"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/525/000/6561/front_fr.4.400.jpg",
    "uq": [
     398.0,
     "ml"
@@ -53781,6 +53861,7 @@
     "cooking",
     "organic"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/620/001/8139/front_fr.3.400.jpg",
    "uq": [
     40.0,
     "g"
@@ -53832,6 +53913,7 @@
     "cooking",
     "mexican"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/620/000/1865/front_fr.3.400.jpg",
    "uq": [
     138.0,
     "g"
@@ -54534,6 +54616,7 @@
     "whole grain",
     "healthy"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/005/599/150/4013/front_en.3.400.jpg",
    "uq": [
     615.0,
     "g"
@@ -56329,7 +56412,8 @@
     "snack",
     "sweet",
     "fruit"
-   ]
+   ],
+   "img": "https://images.openfoodfacts.org/images/products/001/800/013/8746/front_en.3.400.jpg"
   },
   {
    "id": "strudel_apple",
@@ -57323,6 +57407,7 @@
     "personal care",
     "toiletries"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/077/261/806/1000/front_en.4.400.jpg",
    "uq": [
     473.0,
     "ml"
@@ -58012,6 +58097,7 @@
     "personal care",
     "toiletries"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/42316718/front_en.3.400.jpg",
    "uq": [
     625.0,
     "ml"
@@ -59582,6 +59668,7 @@
     "snack",
     "lunchbox"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/061/611/203/1544/front_en.10.400.jpg",
    "uq": [
     227.0,
     "g"
@@ -60490,6 +60577,7 @@
     "dinner",
     "cheap eats"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/810/090/4888/front_en.3.400.jpg",
    "uq": [
     175.0,
     "g"
@@ -62483,6 +62571,7 @@
     "sweet",
     "lunchbox"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/004/400/003/2234/front_en.43.400.jpg",
    "uq": [
     271.0,
     "g"
@@ -62687,6 +62776,7 @@
     "sweet",
     "lunchbox"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/006/672/102/9010/front_en.12.400.jpg",
    "uq": [
     253.0,
     "g"
@@ -64958,6 +65048,7 @@
     "drinks",
     "breakfast"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/02502904/front_en.4.400.jpg",
    "uq": [
     1540.0,
     "ml"
@@ -75926,6 +76017,7 @@
     "dry skin",
     "winter"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/930/060/776/0033/front_en.3.400.jpg",
    "uq": [
     97.0,
     "ml"
@@ -84919,6 +85011,7 @@
     "oats",
     "snacks"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/085/000/399/4840/front_en.12.400.jpg",
    "uq": [
     141.0,
     "g"
@@ -84969,6 +85062,7 @@
     "condiments",
     "bbq"
    ],
+   "img": "https://images.openfoodfacts.org/images/products/930/065/730/0012/front_en.3.400.jpg",
    "uq": [
     750.0,
     "ml"

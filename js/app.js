@@ -614,7 +614,7 @@ const nearPool = () => S.zoom==="near" ? STORES.filter(s=>s.lat>43.43 && s.lat<4
 function useDrawnMap(){ MAPMODE="drawn"; $("#lmap").hidden=true; $("#map").style.display=""; renderMap(); }
 function initStreetMap(){
   $("#map").style.display="none"; $("#lmap").hidden=false;
-  LMAP = L.map("lmap", {scrollWheelZoom:false, zoomSnap:0.5});  /* +/- buttons, double-click zoom, drag to pan and touch-screen pinch stay on (Leaflet defaults) */
+  LMAP = L.map("lmap", {scrollWheelZoom:false, zoomSnap:0, zoomDelta:1});  /* zoomSnap 0: any zoom level, so pinches are smooth (Nov 29). +/- buttons still move one level; double-click zoom, drag to pan and touch-screen pinch stay on (Leaflet defaults) */
   const tiles = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {maxZoom:19, attribution:'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community'});
   let loaded=false, failed=0;
   tiles.on("tileload", ()=>{ loaded=true; });
@@ -623,14 +623,19 @@ function initStreetMap(){
   LLAYER = L.layerGroup().addTo(LMAP);
   if (typeof ResizeObserver!=="undefined") new ResizeObserver(()=>{ if (LMAP) fitStreetMap(false); }).observe($("#lmap"));
   LMAP.on("click", e=>{ S.pending={lat:e.latlng.lat, lon:e.latlng.lng}; $("#applyRow").hidden=false; renderMap(); });
-  /* Trackpad pinch over the map zooms the map, never the page. Chrome, Edge and Firefox send a pinch as a wheel event with ctrlKey set;
-     Safari sends gesture events. A plain two-finger scroll is left alone, so it always scrolls the page. Zoom steps follow zoomSnap,
-     so the pinch is added up and the map moves each time it crosses a half step. */
-  const box=$("#lmap"); let pz=null, pzT=0, gz=null, gpt=null;
+  /* Pinch or Ctrl/Cmd + scroll over the map zooms the map, never the page (Nov 18; smooth since Nov 29).
+     Chrome, Edge and Firefox send a trackpad pinch as a wheel event with ctrlKey set; a mouse wheel with Ctrl or Cmd held looks the same.
+     The zoom follows the size of the movement: newZoom = zoom - deltaY * ZOOM_SENS (Leaflet zoom is log2 of scale, so scale *= 2^(-deltaY * ZOOM_SENS)).
+     deltaY is turned into pixels first (lines x 16, pages x the box height) so a mouse wheel and a trackpad feel alike.
+     No steps and no snapping (zoomSnap 0), clamped to the map's min and max zoom, anchored at the cursor or pinch point.
+     Safari sends gesture events instead, with e.scale = how far the fingers moved: zoom = start + log2(scale).
+     A plain two-finger scroll or wheel is left alone, so it always scrolls the page (Sifio, Nov 18). */
+  const ZOOM_SENS = 0.01;  /* zoom levels per pixel of scroll; the one number to tune */
+  const box=$("#lmap"); let gz=null, gpt=null;
   const zoomTo=(z, pt)=>{ z=Math.max(LMAP.getMinZoom(), Math.min(LMAP.getMaxZoom(), z)); LMAP.setZoomAround(pt, z, {animate:false}); return z; };
-  box.addEventListener("wheel", e=>{ if (!e.ctrlKey || !LMAP) return; e.preventDefault(); if (gz!=null) return;
-    pz = zoomTo((pz==null ? LMAP.getZoom() : pz) - e.deltaY*(e.deltaMode===1 ? 0.05 : 0.01), LMAP.mouseEventToContainerPoint(e));
-    clearTimeout(pzT); pzT=setTimeout(()=>{ pz=null; }, 250); }, {passive:false});
+  const wheelPx = e => e.deltaY * (e.deltaMode===1 ? 16 : e.deltaMode===2 ? (box.clientHeight||400) : 1);
+  box.addEventListener("wheel", e=>{ if (!(e.ctrlKey || e.metaKey) || !LMAP) return; e.preventDefault(); if (gz!=null) return;
+    zoomTo(LMAP.getZoom() - wheelPx(e)*ZOOM_SENS, LMAP.mouseEventToContainerPoint(e)); }, {passive:false});
   box.addEventListener("gesturestart", e=>{ e.preventDefault(); if (!LMAP) return; gz=LMAP.getZoom(); gpt=LMAP.mouseEventToContainerPoint(e); }, {passive:false});
   box.addEventListener("gesturechange", e=>{ e.preventDefault(); if (LMAP && gz!=null && e.scale>0) zoomTo(gz+Math.log2(e.scale), gpt); }, {passive:false});
   box.addEventListener("gestureend", e=>{ e.preventDefault(); gz=null; }, {passive:false});
@@ -670,7 +675,7 @@ function renderLegend(){
     <li>${dotSvg(W, "", tok("map-other"))}<div><b>Other grocers</b> <span>(Food Basics, FreshCo, Costco and others) that don't post prices online, shown so you know they're there.</span></div></li>
     <li><svg viewBox="0 0 34 30" aria-hidden="true"><circle cx="17" cy="15" r="12" fill="none" stroke="${tok("accent")}" stroke-width="1.5" stroke-dasharray="3 4"/></svg><div><b>Distance rings</b> <span>at 2, 5 and 10 km in a straight line from you. Real trips are a bit longer.</span></div></li>
     <li><svg viewBox="0 0 34 30" aria-hidden="true"><path d="M3 22 L14 12 L22 17 L31 7" fill="none" stroke="${tok("map-ion")}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/></svg><div><b>ION light rail</b> <span>(approximate route).</span></div></li>
-    <li><svg viewBox="0 0 34 30" aria-hidden="true"></svg><div><b>Moving around</b> <span>drag to move the map, pinch or use + and − to zoom, and click an empty spot to move your YOU pin there.</span></div></li>
+    <li><svg viewBox="0 0 34 30" aria-hidden="true"></svg><div><b>Moving around</b> <span>drag to move the map, pinch (or hold Ctrl or ⌘ and scroll) or use + and − to zoom, and click an empty spot to move your YOU pin there.</span></div></li>
   </ul><div class="chainkey"><span style="font-weight:600;color:var(--ink)">Chain colours:</span>${CHAINS.map(c=>`<span><i class="dot" style="background:${c.color}"></i> ${esc(c.name)}</span>`).join("")}</div></details>`;
 }
 function renderSvgMap(){

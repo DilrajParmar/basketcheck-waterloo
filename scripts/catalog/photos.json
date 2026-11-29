@@ -226,5 +226,663 @@
   "code": "0059491009030",
   "off_name": "Mr. Noodles Bowl Chicken",
   "off_qty": "110G"
+ },
+ "kd": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/005/8611/front_en.36.400.jpg",
+  "code": "0068100058611",
+  "off_name": "Kd original macaroni and cheese",
+  "off_qty": "225 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pb": {
+  "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
+  "code": "4098144083993",
+  "off_name": "Kraft smooth peanut butter",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "chips": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/000/1622/front_en.15.400.jpg",
+  "code": "0060410001622",
+  "off_name": "Classic Potato Chips",
+  "off_qty": "40 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "doritos_nacho": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/007/1953/front_en.14.400.jpg",
+  "code": "0060410071953",
+  "off_name": "Nacho Cheese Flavoured Tortilla Chips",
+  "off_qty": "45 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "doritos_ranch": {
+  "img": "https://images.openfoodfacts.org/images/products/003/810/013/8712/front_en.3.400.jpg",
+  "code": "0038100138712",
+  "off_name": "Cool Ranch Doritos",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "lays_sv": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/000/9710/front_en.13.400.jpg",
+  "code": "0060410009710",
+  "off_name": "Salt & Vinegar Flavoured Potato Chips",
+  "off_qty": "28 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "lays_ketchup": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/001/7777/front_fr.14.400.jpg",
+  "code": "0060410017777",
+  "off_name": "Family Size Ketchup Potato Chips",
+  "off_qty": "270 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ruffles_orig": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/005/2761/front_en.11.400.jpg",
+  "code": "0060410052761",
+  "off_name": "Regular Potato Chips",
+  "off_qty": "612 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ruffles_dressed": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/004/7231/front_en.29.400.jpg",
+  "code": "0060410047231",
+  "off_name": "All Dressed Flavoured Potato Chips",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cheetos": {
+  "img": "https://images.openfoodfacts.org/images/products/940/056/601/0511/front_en.6.400.jpg",
+  "code": "9400566010511",
+  "off_name": "Cheetos Crunchy Cheese Flavoured Snacks",
+  "off_qty": "45g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_sc": {
+  "img": "https://images.openfoodfacts.org/images/products/006/410/012/4004/front_en.26.400.jpg",
+  "code": "0064100124004",
+  "off_name": "SOUR CREAM & ONION FLAVOUR",
+  "off_qty": "203 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "smartfood": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/006/2753/front_en.3.400.jpg",
+  "code": "0060410062753",
+  "off_name": "WHITE CHEDDAR FLAVOUR SEASONED POPCORN",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "reeses": {
+  "img": "https://images.openfoodfacts.org/images/products/005/660/039/2229/front_en.14.400.jpg",
+  "code": "0056600392229",
+  "off_name": "Peanut butter cup candy",
+  "off_qty": "226 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ranch": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/3591/front_en.3.400.jpg",
+  "code": "0068100903591",
+  "off_name": "Rancher's Choice Campagne",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "parmesan": {
+  "img": "https://images.openfoodfacts.org/images/products/006/820/047/9088/front_en.38.400.jpg",
+  "code": "0068200479088",
+  "off_name": "100% Parmesan Grated Cheese",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "crunchie": {
+  "img": "https://images.openfoodfacts.org/images/products/762/221/098/9482/front_en.3.400.jpg",
+  "code": "7622210989482",
+  "off_name": "Cadbury crunchie chocolate bar",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "corn_pops": {
+  "img": "https://images.openfoodfacts.org/images/products/006/410/044/8865/front_en.20.400.jpg",
+  "code": "0064100448865",
+  "off_name": "Corn Pops!",
+  "off_qty": "515 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "toppables": {
+  "img": "https://images.openfoodfacts.org/images/products/006/672/102/9218/front_en.18.400.jpg",
+  "code": "0066721029218",
+  "off_name": "Toppables Crackers",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ziploc_freezer": {
+  "img": "https://images.openfoodfacts.org/images/products/006/714/070/1211/front_fr.6.400.jpg",
+  "code": "0067140701211",
+  "off_name": "Ziploc cong\u00e9lation large",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "lays_dill": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/004/7477/front_en.17.400.jpg",
+  "code": "0060410047477",
+  "off_name": "Dill Pickle Flavoured Potato Chips",
+  "off_qty": "235 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "lays_sco": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/004/7279/front_en.13.400.jpg",
+  "code": "0060410047279",
+  "off_name": "Sour Cream & Onion Flavoured Potato Chips",
+  "off_qty": "235 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "doritos_jalapeno": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/007/4114/front_en.5.400.jpg",
+  "code": "0060410074114",
+  "off_name": "Doritos Jalape\u00f1o and Cheddar",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "breyers_fv": {
+  "img": "https://images.openfoodfacts.org/images/products/005/877/914/4197/front_en.3.400.jpg",
+  "code": "0058779144197",
+  "off_name": "Creamery Style French Vanilla",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "classico_tb": {
+  "img": "https://images.openfoodfacts.org/images/products/005/700/001/2441/front_en.20.400.jpg",
+  "code": "0057000012441",
+  "off_name": "Tomato & Basil Pasta Sauce",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "haribo_goldbears": {
+  "img": "https://images.openfoodfacts.org/images/products/501/203/593/0592/front_en.13.400.jpg",
+  "code": "5012035930592",
+  "off_name": "Goldbears",
+  "off_qty": "284g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "carnaby_mixed": {
+  "img": "https://images.openfoodfacts.org/images/products/005/780/010/7477/front_en.13.400.jpg",
+  "code": "0057800107477",
+  "off_name": "Carnaby Sweet Mixed Gummies",
+  "off_qty": "500 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "tres_rich": {
+  "img": "https://images.openfoodfacts.org/images/products/002/240/039/3650/front_en.10.400.jpg",
+  "code": "0022400393650",
+  "off_name": "TRESemm\u00e9 Moisture Rich Shampoo",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kraft_ranchers": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/3591/front_en.3.400.jpg",
+  "code": "0068100903591",
+  "off_name": "Rancher's Choice Campagne",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kraft_1000": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/3607/front_en.16.400.jpg",
+  "code": "0068100903607",
+  "off_name": "Thousand Island",
+  "off_qty": "475ml",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kraft_fig": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/3959/front_en.6.400.jpg",
+  "code": "0068100903959",
+  "off_name": "Pure J. L Kraft Fig Balsamic Dressing And Marinade",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mccain_crinkle": {
+  "img": "https://images.openfoodfacts.org/images/products/005/577/308/0179/front_en.3.400.jpg",
+  "code": "0055773080179",
+  "off_name": "mccain Crinkle cut fries 1yr 6mons",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "taco_bell_mild": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/5298/front_en.26.400.jpg",
+  "code": "0068100905298",
+  "off_name": "Taco Bell Mild Hot Sauce",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cream_chicken": {
+  "img": "https://images.openfoodfacts.org/images/products/006/321/101/0312/front_en.20.400.jpg",
+  "code": "0063211010312",
+  "off_name": "Cream of Chicken",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mich_mac_beef": {
+  "img": "https://images.openfoodfacts.org/images/products/071/785/474/2801/front_en.8.400.jpg",
+  "code": "0717854742801",
+  "off_name": "Macaroni and beef",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mich_bolognese": {
+  "img": "https://images.openfoodfacts.org/images/products/071/785/421/5039/front_fr.3.400.jpg",
+  "code": "0717854215039",
+  "off_name": "Spaghetti Bolognese",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kraft_pb_2kg": {
+  "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
+  "code": "4098144083993",
+  "off_name": "Kraft smooth peanut butter",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kraft_pb_500": {
+  "img": "https://images.openfoodfacts.org/images/products/409/814/408/3993/front_en.3.400.jpg",
+  "code": "4098144083993",
+  "off_name": "Kraft smooth peanut butter",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "bm_straw": {
+  "img": "https://images.openfoodfacts.org/images/products/008/870/202/4999/front_en.32.400.jpg",
+  "code": "0088702024999",
+  "off_name": "Strawberry Jam",
+  "off_qty": "750 ml",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "philly_herb": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/089/5940/front_fr.26.400.jpg",
+  "code": "0068100895940",
+  "off_name": "Garlic and Herb Cream Cheese",
+  "off_qty": "227",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "philly_light": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/089/6473/front_en.30.400.jpg",
+  "code": "0068100896473",
+  "off_name": "Light Cream Cheese Spread",
+  "off_qty": "500g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "casa_ww": {
+  "img": "https://images.openfoodfacts.org/images/products/006/340/000/0056/front_en.3.400.jpg",
+  "code": "0063400000056",
+  "off_name": "Triple Baked Tortilla, Large, Whole Wheat",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "tostitos_restaurant": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/008/0535/front_en.8.400.jpg",
+  "code": "0060410080535",
+  "off_name": "Tortilla Chips Restaurant Style",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_sv": {
+  "img": "https://images.openfoodfacts.org/images/products/505/399/016/7531/front_en.35.400.jpg",
+  "code": "5053990167531",
+  "off_name": "Pringles Salt & Vinegar",
+  "off_qty": "185g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_buffalo": {
+  "img": "https://images.openfoodfacts.org/images/products/006/410/011/8270/front_fr.3.400.jpg",
+  "code": "0064100118270",
+  "off_name": "buffalo ranch",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_alldressed": {
+  "img": "https://images.openfoodfacts.org/images/products/006/410/014/7973/front_en.10.400.jpg",
+  "code": "0064100147973",
+  "off_name": "All Dressed Flavor",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_ketchup": {
+  "img": "https://images.openfoodfacts.org/images/products/006/410/011/8690/front_en.11.400.jpg",
+  "code": "0064100118690",
+  "off_name": "Pringles au Ketchup",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pringles_party_bbq": {
+  "img": "https://images.openfoodfacts.org/images/products/003/800/017/5930/front_en.15.400.jpg",
+  "code": "0038000175930",
+  "off_name": "Party Stack Pringles BBQ Flavored",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "nerds_clusters": {
+  "img": "https://images.openfoodfacts.org/images/products/007/920/004/9034/front_en.29.400.jpg",
+  "code": "0079200049034",
+  "off_name": "Nerds Gummy Clusters",
+  "off_qty": "3 oz (85 g)",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "barilla_rotini": {
+  "img": "https://images.openfoodfacts.org/images/products/007/680/801/1104/front_fr.3.400.jpg",
+  "code": "0076808011104",
+  "off_name": "Rotini",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "barilla_penne": {
+  "img": "https://images.openfoodfacts.org/images/products/869/057/914/0614/front_de.16.400.jpg",
+  "code": "8690579140614",
+  "off_name": "Penne rigate",
+  "off_qty": "500g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "catelli_p_rotini": {
+  "img": "https://images.openfoodfacts.org/images/products/006/420/013/0882/front_en.14.400.jpg",
+  "code": "0064200130882",
+  "off_name": "Protein + Rotini",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "catelli_p_elbows": {
+  "img": "https://images.openfoodfacts.org/images/products/006/420/013/0738/front_it.88.400.jpg",
+  "code": "0064200130738",
+  "off_name": "Catelli Elbow Protein Pasta",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "catelli_p_rigatoni": {
+  "img": "https://images.openfoodfacts.org/images/products/006/420/013/0899/front_en.5.400.jpg",
+  "code": "0064200130899",
+  "off_name": "Rigatoni Protein+",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pike_place_10": {
+  "img": "https://images.openfoodfacts.org/images/products/076/211/143/4265/front_en.3.400.jpg",
+  "code": "0762111434265",
+  "off_name": "Pike Place Roast K-Cup Pods",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ml_bacon": {
+  "img": "https://images.openfoodfacts.org/images/products/006/310/021/9406/front_en.21.400.jpg",
+  "code": "0063100219406",
+  "off_name": "Natural Bacon naturel Original",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mv_sv": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/000/1783/front_en.7.400.jpg",
+  "code": "0060410001783",
+  "off_name": "Sea Salt & Malt Vinegar Flavour Kettle Cooked Potato Chips",
+  "off_qty": "40 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mv_ketchup": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/006/1367/front_en.7.400.jpg",
+  "code": "0060410061367",
+  "off_name": "Sweet & Spicy Ketchup Flavour Kettle Cooked Potato Chips",
+  "off_qty": "40 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "becel_plant_unsalted": {
+  "img": "https://images.openfoodfacts.org/images/products/001/111/500/0304/front_en.15.400.jpg",
+  "code": "0011115000304",
+  "off_name": "Plant Butter Unsalted Sticks",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "doritos_sweet_chili": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/005/4420/front_fr.25.400.jpg",
+  "code": "0060410054420",
+  "off_name": "Sweet Chili Heat",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "doritos_rolld": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/008/7640/front_en.3.400.jpg",
+  "code": "0060410087640",
+  "off_name": "ROLL'D Nachos Supreme",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "tostitos_med_418": {
+  "img": "https://images.openfoodfacts.org/images/products/006/041/001/0983/front_en.26.400.jpg",
+  "code": "0060410010983",
+  "off_name": "Medium Salsa",
+  "off_qty": "418 mL",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cs_allspice": {
+  "img": "https://images.openfoodfacts.org/images/products/000/000/660/2420/front_en.6.400.jpg",
+  "code": "06602420",
+  "off_name": "Allspice Ground",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cs_garlic_onion_ap": {
+  "img": "https://images.openfoodfacts.org/images/products/006/620/002/2556/front_fr.3.400.jpg",
+  "code": "0066200022556",
+  "off_name": "All purpose seasoning garlic and onion",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "hl_butterfly_shrimp": {
+  "img": "https://images.openfoodfacts.org/images/products/006/176/300/2274/front_en.3.400.jpg",
+  "code": "0061763002274",
+  "off_name": "Butterfly Shrimp Crispy Breaded",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "bc_white": {
+  "img": "https://images.openfoodfacts.org/images/products/001/600/040/9811/front_en.25.400.jpg",
+  "code": "0016000409811",
+  "off_name": "Super moist cake mix white pudding in the mix by betty crocker",
+  "off_qty": "461 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "bc_whipped_buttercream": {
+  "img": "https://images.openfoodfacts.org/images/products/006/563/315/6456/front_fr.3.400.jpg",
+  "code": "0065633156456",
+  "off_name": "Whipped frosting - Buttercream",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "lst_tc_1l": {
+  "img": "https://images.openfoodfacts.org/images/products/501/012/373/0222/front_en.8.400.jpg",
+  "code": "5010123730222",
+  "off_name": "Listerine Total Care Mouthwash",
+  "off_qty": "500 ml",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "knorr_cup_garlic": {
+  "img": "https://images.openfoodfacts.org/images/products/006/840/000/4462/front_en.3.400.jpg",
+  "code": "0068400004462",
+  "off_name": "Creamy Roasted Garlic Pasta Cup",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kik_ls_591": {
+  "img": "https://images.openfoodfacts.org/images/products/004/139/000/1260/front_en.18.400.jpg",
+  "code": "0041390001260",
+  "off_name": "Kikkoman Less Sodium Soy Sauce",
+  "off_qty": "148 mL",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "post_honeycomb": {
+  "img": "https://images.openfoodfacts.org/images/products/062/815/413/8983/front_en.53.400.jpg",
+  "code": "0628154138983",
+  "off_name": "Honeycomb",
+  "off_qty": "400 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "post_shreddies": {
+  "img": "https://images.openfoodfacts.org/images/products/062/815/438/0214/front_fr.3.400.jpg",
+  "code": "0628154380214",
+  "off_name": "Shreddies Original",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "janes_wings_buffalo": {
+  "img": "https://images.openfoodfacts.org/images/products/006/929/960/5242/front_en.3.400.jpg",
+  "code": "0069299605242",
+  "off_name": "Pub Style Kickin' Hot Buffalo Chicken Wings",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "pintys_wings_buffalo": {
+  "img": "https://images.openfoodfacts.org/images/products/006/909/463/4713/front_en.5.400.jpg",
+  "code": "0069094634713",
+  "off_name": "Buffalo Chicken Wings",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "classico_bolognese": {
+  "img": "https://images.openfoodfacts.org/images/products/005/700/001/2496/front_en.15.400.jpg",
+  "code": "0057000012496",
+  "off_name": "Bolognese sauce",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "classico_sausage": {
+  "img": "https://images.openfoodfacts.org/images/products/005/700/001/2472/front_en.3.400.jpg",
+  "code": "0057000012472",
+  "off_name": "Italian Sausage, Peppers & Onions",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "trop_apple": {
+  "img": "https://images.openfoodfacts.org/images/products/004/850/001/9795/front_en.25.400.jpg",
+  "code": "0048500019795",
+  "off_name": "100% Fresh Pressed Apple Juice with Added Vitamin C",
+  "off_qty": "1.75 L",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "simply_peach": {
+  "img": "https://images.openfoodfacts.org/images/products/002/500/004/0849/front_en.31.400.jpg",
+  "code": "0025000040849",
+  "off_name": "Simply Peach Juice Drink",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "sc_minis": {
+  "img": "https://images.openfoodfacts.org/images/products/002/840/078/0360/front_en.3.400.jpg",
+  "code": "0028400780360",
+  "off_name": "SunChips Minis Harvest Cheddar Flavored Whole Grain Snacks",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "crispers_ranch": {
+  "img": "https://images.openfoodfacts.org/images/products/006/672/100/2945/front_fr.8.400.jpg",
+  "code": "0066721002945",
+  "off_name": "Crispers Ranch",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "dole_pine_crushed": {
+  "img": "https://images.openfoodfacts.org/images/products/006/525/000/6561/front_fr.4.400.jpg",
+  "code": "0065250006561",
+  "off_name": "Crushed Pineapple packed in Pineapple Juice (Ananas broy\u00e9s conditionn\u00e9e dans du jus d'ananas)",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cs_org_paprika_40": {
+  "img": "https://images.openfoodfacts.org/images/products/006/620/001/8139/front_fr.3.400.jpg",
+  "code": "0066200018139",
+  "off_name": "Organic Paprika",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cs_chili_powder": {
+  "img": "https://images.openfoodfacts.org/images/products/006/620/000/1865/front_fr.3.400.jpg",
+  "code": "0066200001865",
+  "off_name": "Chili powder",
+  "off_qty": "",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "sh_big16": {
+  "img": "https://images.openfoodfacts.org/images/products/005/599/150/4013/front_en.3.400.jpg",
+  "code": "0055991504013",
+  "off_name": "Silver Hills Big 16 Bread",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "strudel_straw": {
+  "img": "https://images.openfoodfacts.org/images/products/001/800/013/8746/front_en.3.400.jpg",
+  "code": "0018000138746",
+  "off_name": "Pillsbury Mega Icing Strawberry Toaster Strudel Pastries 6 Count",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "cetaphil_gentle_473": {
+  "img": "https://images.openfoodfacts.org/images/products/077/261/806/1000/front_en.4.400.jpg",
+  "code": "0772618061000",
+  "off_name": "Cetaphil Gentle Skin Cleanser",
+  "off_qty": "1 L",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "nivea_bodymilk_625": {
+  "img": "https://images.openfoodfacts.org/images/products/42316718/front_en.3.400.jpg",
+  "code": "42316718",
+  "off_name": "Nivea Nourishing Lotion Body Milk",
+  "off_qty": "120ml",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "wholly_guac_minis": {
+  "img": "https://images.openfoodfacts.org/images/products/061/611/203/1544/front_en.10.400.jpg",
+  "code": "0616112031544",
+  "off_name": "Wholly Guacamole Chunky Minis",
+  "off_qty": "8 oz",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "kd_sharp_cheddar": {
+  "img": "https://images.openfoodfacts.org/images/products/006/810/090/4888/front_en.3.400.jpg",
+  "code": "0068100904888",
+  "off_name": "Kraft Dinner Sharp Cheddar",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ca_chewy": {
+  "img": "https://images.openfoodfacts.org/images/products/004/400/003/2234/front_en.43.400.jpg",
+  "code": "0044000032234",
+  "off_name": "Chewy Chips Ahoy! Chocolate Chip Cookies",
+  "off_qty": "13 oz (368 g)",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "ca_caramilk": {
+  "img": "https://images.openfoodfacts.org/images/products/006/672/102/9010/front_en.12.400.jpg",
+  "code": "0066721029010",
+  "off_name": "Caramilk Chips Ahoy! Original Cookies",
+  "off_qty": null,
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "simply_apple": {
+  "img": "https://images.openfoodfacts.org/images/products/02502904/front_en.4.400.jpg",
+  "code": "02502904",
+  "off_name": "Simply Apple juice",
+  "off_qty": "11.5 oz.",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "aveeno_intense_hand": {
+  "img": "https://images.openfoodfacts.org/images/products/930/060/776/0033/front_en.3.400.jpg",
+  "code": "9300607760033",
+  "off_name": "Aveeno Intense Relief Fragrance Free Hand Cream Dry Sensitive Skin 100g",
+  "off_qty": "100 g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "mush_vanilla_bean": {
+  "img": "https://images.openfoodfacts.org/images/products/085/000/399/4840/front_en.12.400.jpg",
+  "code": "0850003994840",
+  "off_name": "mush Overnight Oats Vanilla Bean",
+  "off_qty": "148ml",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
+ },
+ "heinz_ketchup_750": {
+  "img": "https://images.openfoodfacts.org/images/products/930/065/730/0012/front_en.3.400.jpg",
+  "code": "9300657300012",
+  "off_name": "Heinz Tomato Ketchup",
+  "off_qty": "300g",
+  "note": "same product, pack size may differ (checked by hand Nov 28)"
  }
 }
