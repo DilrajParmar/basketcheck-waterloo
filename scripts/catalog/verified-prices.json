@@ -1,6 +1,6 @@
 {
  "note": "Prices re-checked against each chain's own search page. build.py applies these on top of the catalog files.",
- "checked": "2026-11-25",
+ "checked": "2026-12-16",
  "prices": {
   "nofrills": {
    "eggs": {
@@ -399,6 +399,426 @@
     "product": "President's Choice Marinara Pasta Sauce",
     "source": "https://www.nofrills.ca/en/marinara-pasta-sauce/p/21734544_EA",
     "checked": "2026-11-25"
+   },
+   "nn_marble_400": {
+    "price": 5.99,
+    "regular": null,
+    "product": "No Name Marble Farmer's Cheese",
+    "source": "https://www.nofrills.ca/en/marble-farmer-s-cheese/p/21289745_EA",
+    "checked": "2026-12-02"
+   },
+   "maxwell_orig": {
+    "price": 18.99,
+    "regular": null,
+    "product": "Maxwell House Medium Original Roast Ground Coffee",
+    "source": "https://www.nofrills.ca/en/medium-original-roast-ground-coffee/p/21606882_EA",
+    "checked": "2026-12-02"
+   },
+   "maxwell_md": {
+    "price": 18.99,
+    "regular": null,
+    "product": "Maxwell House Medium Dark Roast Ground Coffee",
+    "source": "https://www.nofrills.ca/en/medium-dark-roast-ground-coffee/p/21479234_EA",
+    "checked": "2026-12-02"
+   },
+   "nv_pretzel_nut": {
+    "price": 2.47,
+    "regular": 3.29,
+    "product": "Nature Valley Sweet and Salty Pretzel Nut Granola Bars, 5 Bars",
+    "source": "https://www.nofrills.ca/en/sweet-and-salty-pretzel-nut-granola-bars-5-bars/p/21714048_EA",
+    "checked": "2026-12-02"
+   },
+   "nv_sweet_salty_28": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Nature Valley Sweet & Salty Variety Pack 28 Bars",
+    "source": "https://www.nofrills.ca/en/sweet-salty-variety-pack-28-bars/p/21418559_EA",
+    "checked": "2026-12-02"
+   },
+   "madegood_berry": {
+    "price": 4.0,
+    "regular": null,
+    "product": "Made Good Mixed Berry Granola Bars 5pk",
+    "source": "https://www.nofrills.ca/en/mixed-berry-granola-bars-5pk/p/20797052002_EA",
+    "checked": "2026-12-02"
+   },
+   "tide_48": {
+    "price": 15.99,
+    "regular": null,
+    "product": "Tide Liquid Detergent, Original 48 lds",
+    "source": "https://www.nofrills.ca/en/liquid-detergent-original-48-lds/p/21593782_EA",
+    "checked": "2026-12-02"
+   },
+   "tide_100": {
+    "price": 22.0,
+    "regular": null,
+    "product": "Tide Liquid Detergent, Original 100 lds",
+    "source": "https://www.nofrills.ca/en/liquid-detergent-original-100-lds/p/21597159_EA",
+    "checked": "2026-12-02"
+   },
+   "tide_free_48": {
+    "price": 15.99,
+    "regular": null,
+    "product": "Tide Free & Gentle Laundry Detergent Liquid, 48 loads",
+    "source": "https://www.nofrills.ca/en/free-gentle-laundry-detergent-liquid-48-loads/p/21590106_EA",
+    "checked": "2026-12-02"
+   },
+   "pine_sol": {
+    "price": 4.5,
+    "regular": 6.29,
+    "product": "Pine Sol Multi-Surface Cleaner, Original",
+    "source": "https://www.nofrills.ca/en/multi-surface-cleaner-original/p/20298679001_EA",
+    "checked": "2026-12-02"
+   },
+   "windex": {
+    "price": 6.29,
+    "regular": null,
+    "product": "Windex Original Glass and Window Cleaner Trigger",
+    "source": "https://www.nofrills.ca/en/original-glass-and-window-cleaner-trigger/p/20125323001_EA",
+    "checked": "2026-12-02"
+   },
+   "aveeno_sensitive": {
+    "price": 9.0,
+    "regular": 13.49,
+    "product": "Aveeno Skin Relief body wash, sensitive",
+    "source": "https://www.nofrills.ca/en/skin-relief-body-wash/p/20015290001_EA",
+    "checked": "2026-12-02"
+   },
+   "aussie_moist": {
+    "price": 9.99,
+    "regular": null,
+    "product": "Aussie Miracle Moist shampoo",
+    "source": "https://www.nofrills.ca/en/miracle-moist-shampoo/p/21167373_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_puresport": {
+    "price": 5.29,
+    "regular": null,
+    "product": "Old Spice High Endurance deodorant, Pure Sport",
+    "source": "https://www.nofrills.ca/en/high-endurance-deodorant-for-men-aluminum-free-pur/p/20663349003_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_bearglove": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Old Spice deodorant, Bearglove",
+    "source": "https://www.nofrills.ca/en/deodorant-for-men-24-7-freshness-bearglove/p/20757237001_EA",
+    "checked": "2026-12-02"
+   },
+   "nivea_rollon": {
+    "price": 4.5,
+    "regular": 5.29,
+    "product": "Nivea Invisible Black & White roll-on, Water Lily",
+    "source": "https://www.nofrills.ca/en/pure-natural-invisible-for-black-white-roll-on-wat/p/20321421004_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_broccoli_frz": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC broccoli florets, frozen",
+    "source": "https://www.nofrills.ca/en/broccoli-florets/p/20318915_EA",
+    "checked": "2026-12-09"
+   },
+   "pc_squash_frz": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC butternut squash chunks, frozen",
+    "source": "https://www.nofrills.ca/en/butternut-squash-chunks/p/20896742_EA",
+    "checked": "2026-12-09"
+   },
+   "valentina": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Valentina hot sauce",
+    "source": "https://www.nofrills.ca/en/hot-sauce/p/20056649002_EA",
+    "checked": "2026-12-09"
+   },
+   "tetley_eb": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Tetley English Breakfast tea, 60 bags",
+    "source": "https://www.nofrills.ca/en/english-breakfast-tea/p/20711665_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_plat_535": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Dawn Platinum EZ-Squeeze dish soap",
+    "source": "https://www.nofrills.ca/en/platinum-ez-squeeze-dish-soap-dishwashing-liquid-r/p/21430556_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_jug_264": {
+    "price": 13.49,
+    "regular": null,
+    "product": "Dawn Ultra refill jug, large",
+    "source": "https://www.nofrills.ca/en/ultra-refill-jug-dish-soap-original/p/21430598_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_three_cheese": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner Three Cheese",
+    "source": "https://www.nofrills.ca/en/three-cheese-macaroni-and-cheese-dinner/p/21549589_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_white_cheddar": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner White Cheddar",
+    "source": "https://www.nofrills.ca/en/white-cheddar-macaroni-cheese/p/21549555_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_extra_creamy": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner Extra Creamy",
+    "source": "https://www.nofrills.ca/en/extra-creamy-macaroni-and-cheese-dinner/p/21549590_EA",
+    "checked": "2026-12-09"
+   },
+   "pc_extra_cheesy_2kg": {
+    "price": 12.49,
+    "regular": 16.5,
+    "product": "PC Extra Cheesy mac and cheese, club size",
+    "source": "https://www.nofrills.ca/en/extra-cheesy-mac-cheese-club-size/p/21178593_EA",
+    "checked": "2026-12-09"
+   },
+   "janes_nuggets": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Janes Pub Style chicken nuggets",
+    "source": "https://www.nofrills.ca/en/pub-style-chicken-nugget-fully-cooked/p/21191830_EA",
+    "checked": "2026-12-09"
+   },
+   "janes_popcorn": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Janes popcorn chicken",
+    "source": "https://www.nofrills.ca/en/popcorn-chicken-fully-cooked/p/21191827_EA",
+    "checked": "2026-12-09"
+   },
+   "janes_strips": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Janes Pub Style chicken strips",
+    "source": "https://www.nofrills.ca/en/pub-style-chicken-strips-fully-cooked/p/21191828_EA",
+    "checked": "2026-12-09"
+   },
+   "kraft_pb_500": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Kraft smooth peanut butter, 500 g",
+    "source": "https://www.nofrills.ca/en/smooth-peanut-butter/p/20132369001_EA",
+    "checked": "2026-12-09"
+   },
+   "smuckers_straw": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Smucker's strawberry spread",
+    "source": "https://www.nofrills.ca/en/strawberry-spread/p/20308043001_EA",
+    "checked": "2026-12-09"
+   },
+   "smuckers_rasp": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Smucker's raspberry spread",
+    "source": "https://www.nofrills.ca/en/raspberry-spread/p/20308043004_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_cc_light": {
+    "price": 3.0,
+    "regular": null,
+    "product": "No Name light cream cheese spread",
+    "source": "https://www.nofrills.ca/en/pasteurized-light-cream-cheese-spread/p/20308105002_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_cc_spread": {
+    "price": 3.0,
+    "regular": null,
+    "product": "No Name cream cheese spread",
+    "source": "https://www.nofrills.ca/en/cream-cheese-spread/p/21036106_EA",
+    "checked": "2026-12-09"
+   },
+   "oep_taco_shells": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Old El Paso Stand 'n Stuff taco shells, 10 ct",
+    "source": "https://www.nofrills.ca/en/stand-n-stuff-taco-shells-gluten-free-10-ct/p/20306992001_EA",
+    "checked": "2026-12-09"
+   },
+   "tostitos_rounds": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Tostitos Rounds tortilla chips",
+    "source": "https://www.nofrills.ca/en/rounds-tortilla-chips/p/21050581_EA",
+    "checked": "2026-12-09"
+   },
+   "tostitos_restaurant": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Tostitos Restaurant Style tortilla chips",
+    "source": "https://www.nofrills.ca/en/restaurant-style-tortilla-chips/p/21050575_EA",
+    "checked": "2026-12-09"
+   },
+   "ml_bf_ham_400": {
+    "price": 12.0,
+    "regular": 14.49,
+    "product": "Maple Leaf Natural Selections Black Forest ham, family size",
+    "source": "https://www.nofrills.ca/en/natural-selections-shaved-black-forest-deli-ham-sm/p/20772015_EA",
+    "checked": "2026-12-09"
+   },
+   "pillers_duo": {
+    "price": 9.0,
+    "regular": null,
+    "product": "Piller's ham & turkey duo, club size",
+    "source": "https://www.nofrills.ca/en/smoked-old-fashioned-ham-smoked-turkey-breast-duo/p/21624509_EA",
+    "checked": "2026-12-16"
+   },
+   "pc_max_towel_3": {
+    "price": 8.0,
+    "regular": null,
+    "product": "PC Max Strength paper towels, 3 = 6 rolls",
+    "source": "https://www.nofrills.ca/en/max-strength-and-thickness-paper-towels-3-6-rolls/p/21540603_EA",
+    "checked": "2026-12-16"
+   },
+   "royale_towel_6": {
+    "price": 11.99,
+    "regular": 18.5,
+    "product": "Royale Ultra Strength paper towel, 6 = 12 rolls",
+    "source": "https://www.nofrills.ca/en/ultra-strength-paper-towel-6-equal-12-rolls-98-she/p/21484732_EA",
+    "checked": "2026-12-16"
+   },
+   "bd_cheddar_slices": {
+    "price": 4.29,
+    "regular": null,
+    "product": "Black Diamond cheddar cheese slices",
+    "source": "https://www.nofrills.ca/en/original-cheddar-cheese-slices/p/21252564_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_brownie": {
+    "price": 7.5,
+    "regular": null,
+    "product": "Eggo Protein Chocolate Chip Brownie waffles",
+    "source": "https://www.nofrills.ca/en/eggo-protein-waffles-chocolate-chip-brownie/p/21639330_EA",
+    "checked": "2026-12-16"
+   },
+   "hershey_cnc_mini": {
+    "price": 4.5,
+    "regular": null,
+    "product": "Hershey's Cookies 'n' Creme minis",
+    "source": "https://www.nofrills.ca/en/candy-mini-cookies-n-creme/p/21510767_EA",
+    "checked": "2026-12-16"
+   },
+   "sch_juicy_jumbos": {
+    "price": 10.0,
+    "regular": null,
+    "product": "Schneiders Juicy Jumbos original hot dogs",
+    "source": "https://www.nofrills.ca/en/juicy-jumbos-original-hot-dogs/p/20105611_EA",
+    "checked": "2026-12-16"
+   },
+   "catelli_garlic_onion": {
+    "price": 1.69,
+    "regular": 2.69,
+    "product": "Catelli Garden Select garlic & onion pasta sauce",
+    "source": "https://www.nofrills.ca/en/garden-select-garlic-onion-pasta-sauce/p/21618340_EA",
+    "checked": "2026-12-16"
+   },
+   "rm_oil_3": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Rio Mare solid light tuna in olive oil, 3 pack",
+    "source": "https://www.nofrills.ca/en/tuna-solid-light-in-olive-oil/p/20035383_EA",
+    "checked": "2026-12-16"
+   },
+   "rm_water_3": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Rio Mare tuna in water, 3 pack",
+    "source": "https://www.nofrills.ca/en/tuna-in-water/p/20865062_EA",
+    "checked": "2026-12-16"
+   },
+   "rm_chili": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Rio Mare tuna in olive oil, Italian chili",
+    "source": "https://www.nofrills.ca/en/solid-light-tuna-in-olive-oil-italian-chili/p/21595029_EA",
+    "checked": "2026-12-16"
+   },
+   "rm_filo": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Rio Mare tuna in olive oil, Filo d'olio",
+    "source": "https://www.nofrills.ca/en/solid-light-tuna-in-olive-oil-filod-olio/p/21639369_EA",
+    "checked": "2026-12-16"
+   },
+   "rm_lemon": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Rio Mare tuna in olive oil, lemon & pepper",
+    "source": "https://www.nofrills.ca/en/solid-light-tuna-in-olive-oil-lemon-black-pepper/p/21595037_EA",
+    "checked": "2026-12-16"
+   },
+   "cl_albacore_flake": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Clover Leaf albacore white flaked tuna in water",
+    "source": "https://www.nofrills.ca/en/albacore-tuna-white-flake-in-water/p/20167571_EA",
+    "checked": "2026-12-16"
+   },
+   "cl_solid_white": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Clover Leaf solid white albacore tuna in water",
+    "source": "https://www.nofrills.ca/en/solid-white-tuna-albacore-in-water/p/20326358001_EA",
+    "checked": "2026-12-16"
+   },
+   "mr_white_1400": {
+    "price": 6.0,
+    "regular": 6.99,
+    "product": "Minute Rice long grain white, 1.4 kg",
+    "source": "https://www.nofrills.ca/en/quick-cook-long-grain-white/p/20074783001_EA",
+    "checked": "2026-12-16"
+   },
+   "mr_brown_1200": {
+    "price": 6.0,
+    "regular": 6.99,
+    "product": "Minute Rice wholegrain brown",
+    "source": "https://www.nofrills.ca/en/quick-cook-wholegrain-brown/p/20074783002_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_buttermilk_van": {
+    "price": 7.5,
+    "regular": null,
+    "product": "Eggo Buttermilk Vanilla waffles",
+    "source": "https://www.nofrills.ca/en/waffles-buttermilk-vanilla-flavour/p/21721554_EA",
+    "checked": "2026-12-16"
+   },
+   "sch_jj_cheddar": {
+    "price": 10.0,
+    "regular": null,
+    "product": "Schneiders Juicy Jumbos loaded cheddar hot dogs",
+    "source": "https://www.nofrills.ca/en/juicy-jumbos-loaded-cheddar-hot-dogs/p/21670054_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_almond_bars": {
+    "price": 5.5,
+    "regular": null,
+    "product": "H\u00e4agen-Dazs Vanilla Almond bars, 3 pack",
+    "source": "https://www.nofrills.ca/en/vanilla-almond-ice-cream-bars/p/20302298001_EA",
+    "checked": "2026-12-16"
+   },
+   "chapmans_super_sandwich": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Chapman's Super ice cream sandwiches, vanilla, 12 pack",
+    "source": "https://www.nofrills.ca/en/super-ice-cream-sandwich-vanilla/p/20111532_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_maple_toffee": {
+    "price": 5.5,
+    "regular": null,
+    "product": "H\u00e4agen-Dazs EXTR\u00c4AZ Maple Almond Toffee",
+    "source": "https://www.nofrills.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
+    "checked": "2026-12-16"
    }
   },
   "zehrs": {
@@ -700,6 +1120,475 @@
     "product": "President's Choice Roasted Garlic Pasta Sauce",
     "source": "https://www.zehrs.ca/en/roasted-garlic-pasta-sauce/p/21734387_EA",
     "checked": "2026-11-25"
+   },
+   "pc_marinara": {
+    "price": 4.5,
+    "regular": null,
+    "product": "President's Choice Marinara Pasta Sauce",
+    "source": "https://www.zehrs.ca/en/marinara-pasta-sauce/p/21734544_EA",
+    "checked": "2026-12-02"
+   },
+   "faita_rosee": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "source": "https://www.zehrs.ca/en/ros-e-pasta-sauce/p/21220714_EA",
+    "checked": "2026-12-02"
+   },
+   "nn_marble_400": {
+    "price": 6.79,
+    "regular": null,
+    "product": "No Name Marble Farmer's Cheese",
+    "source": "https://www.zehrs.ca/en/marble-farmer-s-cheese/p/21289745_EA",
+    "checked": "2026-12-02"
+   },
+   "nn_marble_700": {
+    "price": 10.99,
+    "regular": null,
+    "product": "No Name Marble Farmer's Cheese",
+    "source": "https://www.zehrs.ca/en/marble-farmer-s-cheese/p/20975773_EA",
+    "checked": "2026-12-02"
+   },
+   "violife_shreds": {
+    "price": 6.49,
+    "regular": null,
+    "product": "Violife Dairy Free Cheddar Cheese Shreds",
+    "source": "https://www.zehrs.ca/en/dairy-free-cheddar-cheese-shreds/p/21592030_EA",
+    "checked": "2026-12-02"
+   },
+   "oasis_orange": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Oasis Orange Pure Breakfast Juice",
+    "source": "https://www.zehrs.ca/en/orange-pure-breakfast-juice/p/20336722005_EA",
+    "checked": "2026-12-02"
+   },
+   "oasis_tropical": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Oasis Tropical Passion Fruit Juice",
+    "source": "https://www.zehrs.ca/en/tropical-passion-fruit-juice/p/20336722014_EA",
+    "checked": "2026-12-02"
+   },
+   "nv_sweet_salty_28": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Nature Valley Sweet & Salty Variety Pack 28 Bars",
+    "source": "https://www.zehrs.ca/en/sweet-salty-variety-pack-28-bars/p/21418559_EA",
+    "checked": "2026-12-02"
+   },
+   "gain_100": {
+    "price": 16.5,
+    "regular": null,
+    "product": "Gain Laundry Detergent Liquid, Moonlight Breeze Scent, 100 Loads",
+    "source": "https://www.zehrs.ca/en/laundry-detergent-liquid-moonlight-breeze-scent-10/p/21671135_EA",
+    "checked": "2026-12-02"
+   },
+   "windex": {
+    "price": 5.5,
+    "regular": 7.49,
+    "product": "Windex Original Glass and Window Cleaner Trigger",
+    "source": "https://www.zehrs.ca/en/original-glass-and-window-cleaner-trigger/p/20125323001_EA",
+    "checked": "2026-12-02"
+   },
+   "fuzzy_peach_308": {
+    "price": 5.0,
+    "regular": null,
+    "product": "Maynards Fuzzy Peach, large bag",
+    "source": "https://www.zehrs.ca/en/fuzzy-peach-candy-gummy-candy-sharing-size/p/21545820_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Lady Speed Stick Invisible antiperspirant, Cool Fresh",
+    "source": "https://www.zehrs.ca/en/antiperspirant-deodorant-invisible-cool-fresh/p/20348223001_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick_straw": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Lady Speed Stick Fresh Infusions, Strawberry Splash",
+    "source": "https://www.zehrs.ca/en/antiperspirant-deodorant-fresh-infusions-strawberr/p/20432338001_EA",
+    "checked": "2026-12-02"
+   },
+   "dove_powder": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Dove antiperspirant stick, Powder",
+    "source": "https://www.zehrs.ca/en/antiperspirant-stick-powder-for-women-for-48h-prot/p/20188212003_EA",
+    "checked": "2026-12-02"
+   },
+   "dove_coconut": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Dove Advanced Care deodorant, Caring Coconut",
+    "source": "https://www.zehrs.ca/en/advanced-care-caring-coconut-scent-deodorant-for-w/p/20975215_EA",
+    "checked": "2026-12-02"
+   },
+   "aveeno_sensitive": {
+    "price": 11.19,
+    "regular": 13.99,
+    "product": "Aveeno Skin Relief body wash, sensitive",
+    "source": "https://www.zehrs.ca/en/skin-relief-body-wash/p/20015290001_EA",
+    "checked": "2026-12-02"
+   },
+   "dove_shea": {
+    "price": 5.0,
+    "regular": 7.49,
+    "product": "Dove Shea Butter body wash",
+    "source": "https://www.zehrs.ca/en/body-wash-shea-butter-vanilla/p/21505681_EA",
+    "checked": "2026-12-02"
+   },
+   "fructis_strong": {
+    "price": 4.66,
+    "regular": 5.49,
+    "product": "Garnier Fructis Grow Strong shampoo",
+    "source": "https://www.zehrs.ca/en/fructis-grow-strong-fortifying-shampoo-for-healthi/p/21006188_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_lemon_garlic": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC Lemon Garlic vinaigrette",
+    "source": "https://www.zehrs.ca/en/lemon-garlic-vinaigrette/p/21072440_EA",
+    "checked": "2026-12-02"
+   },
+   "mccain_straight": {
+    "price": 3.49,
+    "regular": null,
+    "product": "McCain Straight Cut fries",
+    "source": "https://www.zehrs.ca/en/straight-cut-french-fries/p/21521219_EA",
+    "checked": "2026-12-02"
+   },
+   "mccain_crinkle": {
+    "price": 3.49,
+    "regular": null,
+    "product": "McCain Crinkle Cut fries",
+    "source": "https://www.zehrs.ca/en/crinkle-cut-french-fries/p/21521173_EA",
+    "checked": "2026-12-02"
+   },
+   "mccain_shoestring": {
+    "price": 3.49,
+    "regular": null,
+    "product": "McCain Shoestring fries",
+    "source": "https://www.zehrs.ca/en/shoestring-fries/p/21525019_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_puresport": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Old Spice High Endurance deodorant, Pure Sport",
+    "source": "https://www.zehrs.ca/en/high-endurance-deodorant-for-men-aluminum-free-pur/p/20663349003_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_bearglove": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Old Spice deodorant, Bearglove",
+    "source": "https://www.zehrs.ca/en/deodorant-for-men-24-7-freshness-bearglove/p/20757237001_EA",
+    "checked": "2026-12-02"
+   },
+   "mich_lasagna_alf": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Lasagna Alfredo with Broccoli & Cheese",
+    "source": "https://www.zehrs.ca/en/lasagna-alfredo-with-broccoli-and-cheese/p/21208630_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_mac": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Macaroni and Cheese",
+    "source": "https://www.zehrs.ca/en/macaroni-and-cheese/p/21208614_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_fett_chicken": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Fettuccine Alfredo with Chicken & Broccoli",
+    "source": "https://www.zehrs.ca/en/fettuccine-alfredo-with-chicken-and-broccoli/p/21367945_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_mac_beef": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Macaroni and Beef",
+    "source": "https://www.zehrs.ca/en/macaroni-and-beef/p/21208589_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_bolognese": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Spaghetti Bolognese",
+    "source": "https://www.zehrs.ca/en/spaghetti-bolognese/p/21208674_EA",
+    "checked": "2026-12-09"
+   },
+   "pc_broccoli_frz": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC broccoli florets, frozen",
+    "source": "https://www.zehrs.ca/en/broccoli-florets/p/20318915_EA",
+    "checked": "2026-12-09"
+   },
+   "pc_squash_frz": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC butternut squash chunks, frozen",
+    "source": "https://www.zehrs.ca/en/butternut-squash-chunks/p/20896742_EA",
+    "checked": "2026-12-09"
+   },
+   "tetley_144": {
+    "price": 10.0,
+    "regular": 11.99,
+    "product": "Tetley orange pekoe tea, 144 bags",
+    "source": "https://www.zehrs.ca/en/tea-bags-orange-pekoe-144ct/p/21613866_EA",
+    "checked": "2026-12-09"
+   },
+   "tetley_decaf": {
+    "price": 10.0,
+    "regular": 10.99,
+    "product": "Tetley decaf orange pekoe tea, 80 bags",
+    "source": "https://www.zehrs.ca/en/tea-bags-orange-pekoe-decaffeinated/p/21611906_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_lasagna": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Lasagna with Meat Sauce",
+    "source": "https://www.zehrs.ca/en/lasagna-with-meat-sauce/p/21208633_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_fettuccine": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Michelina's Fettuccine Alfredo",
+    "source": "https://www.zehrs.ca/en/fettuccine-alfredo/p/21208788_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_ultra": {
+    "price": 3.0,
+    "regular": 4.79,
+    "product": "Dawn Ultra dish soap, Original",
+    "source": "https://www.zehrs.ca/en/ultra-dish-soap-original/p/21735713_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_platinum": {
+    "price": 3.0,
+    "regular": 4.0,
+    "product": "Dawn Platinum dish soap, Fresh Rain",
+    "source": "https://www.zehrs.ca/en/platinum-dish-soap-fresh-rain/p/21430590_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_ezsqueeze": {
+    "price": 3.0,
+    "regular": 3.99,
+    "product": "Dawn Ultra EZ-Squeeze dish soap",
+    "source": "https://www.zehrs.ca/en/ultra-ez-squeeze-dish-soap-dishwashing-liquid-orig/p/21430553_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_jug_198": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Dawn Ultra refill jug",
+    "source": "https://www.zehrs.ca/en/ultra-refill-jug-dish-soap-original/p/21737053_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_three_cheese": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner Three Cheese",
+    "source": "https://www.zehrs.ca/en/three-cheese-macaroni-and-cheese-dinner/p/21549589_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_white_cheddar": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner White Cheddar",
+    "source": "https://www.zehrs.ca/en/white-cheddar-macaroni-cheese/p/21549555_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_extra_creamy": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner Extra Creamy",
+    "source": "https://www.zehrs.ca/en/extra-creamy-macaroni-and-cheese-dinner/p/21549590_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_pb_1kg": {
+    "price": 6.0,
+    "regular": null,
+    "product": "No Name smooth peanut butter",
+    "source": "https://www.zehrs.ca/en/smooth-peanut-butter/p/20296985001_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_pb_light": {
+    "price": 6.0,
+    "regular": null,
+    "product": "No Name smooth light peanut butter",
+    "source": "https://www.zehrs.ca/en/light-smooth-peanut-butter/p/20296985003_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_rasp": {
+    "price": 7.5,
+    "regular": 8.99,
+    "product": "Bonne Maman raspberry jam",
+    "source": "https://www.zehrs.ca/en/raspberry-jam/p/20307313006_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_straw": {
+    "price": 7.5,
+    "regular": 8.99,
+    "product": "Bonne Maman strawberry jam",
+    "source": "https://www.zehrs.ca/en/strawberry-jam/p/20307313001_EA",
+    "checked": "2026-12-09"
+   },
+   "violife_cc": {
+    "price": 5.5,
+    "regular": 6.49,
+    "product": "Violife dairy-free cream cheese",
+    "source": "https://www.zehrs.ca/en/dairy-free-cream-cheese/p/21339327_EA",
+    "checked": "2026-12-09"
+   },
+   "ml_bf_ham": {
+    "price": 9.79,
+    "regular": null,
+    "product": "Maple Leaf Natural Selections Black Forest ham",
+    "source": "https://www.zehrs.ca/en/natural-selections-sliced-black-forest-deli-ham-sm/p/20065285_EA",
+    "checked": "2026-12-09"
+   },
+   "ml_chicken": {
+    "price": 9.79,
+    "regular": null,
+    "product": "Maple Leaf Natural Selections oven roasted chicken breast",
+    "source": "https://www.zehrs.ca/en/natural-selections-sliced-deli-chicken-breast-oven/p/20066495_EA",
+    "checked": "2026-12-09"
+   },
+   "oc_maple_fam": {
+    "price": 7.0,
+    "regular": 7.99,
+    "product": "Oatmeal Crisp Maple Nut cereal, family size",
+    "source": "https://www.zehrs.ca/en/oatmeal-crisp-breakfast-cereal-maple-nut-family-si/p/21213658_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_berry_fam": {
+    "price": 7.0,
+    "regular": 7.99,
+    "product": "Oatmeal Crisp Triple Berry cereal, family size",
+    "source": "https://www.zehrs.ca/en/oatmeal-crisp-breakfast-cereal-triple-berry-family/p/21213661_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_almond_fam": {
+    "price": 7.0,
+    "regular": 7.99,
+    "product": "Oatmeal Crisp Almond cereal, family size",
+    "source": "https://www.zehrs.ca/en/oatmeal-crisp-breakfast-cereal-almond-family-size/p/21213664_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_vanilla": {
+    "price": 7.0,
+    "regular": 7.99,
+    "product": "Oatmeal Crisp Vanilla Protein cereal",
+    "source": "https://www.zehrs.ca/en/oatmeal-crisp-vanilla-protein-cereal/p/21667577_EA",
+    "checked": "2026-12-16"
+   },
+   "quaker_quick_1kg": {
+    "price": 5.79,
+    "regular": null,
+    "product": "Quaker Quick Oats",
+    "source": "https://www.zehrs.ca/en/quick-oats/p/20323113001_EA",
+    "checked": "2026-12-16"
+   },
+   "mm_peanut_800": {
+    "price": 17.5,
+    "regular": 18.99,
+    "product": "M&M's Peanut, pantry size bag",
+    "source": "https://www.zehrs.ca/en/peanut-milk-chocolate-candies-pantry-size-share-ba/p/21464572_EA",
+    "checked": "2026-12-16"
+   },
+   "nn_bagel_plain": {
+    "price": 3.29,
+    "regular": null,
+    "product": "No Name plain bagels, 6 pack",
+    "source": "https://www.zehrs.ca/en/bagel-plain-6-pack/p/21297816_EA",
+    "checked": "2026-12-16"
+   },
+   "nn_bagel_everything": {
+    "price": 3.29,
+    "regular": null,
+    "product": "No Name everything bagels",
+    "source": "https://www.zehrs.ca/en/everything-bagels/p/21297831_EA",
+    "checked": "2026-12-16"
+   },
+   "pc_maxsoft_12": {
+    "price": 9.0,
+    "regular": null,
+    "product": "PC Max Soft toilet paper, 12 double rolls",
+    "source": "https://www.zehrs.ca/en/max-soft-toilet-paper-12-double-rolls-24-single-ro/p/21300716_EA",
+    "checked": "2026-12-16"
+   },
+   "royale_towel_3": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Royale Ultra Strength paper towel, 3 = 6 rolls",
+    "source": "https://www.zehrs.ca/en/ultra-strength-paper-towel-3-equal-6-rolls-98-shee/p/21484702_EA",
+    "checked": "2026-12-16"
+   },
+   "royale_towel_6": {
+    "price": 23.0,
+    "regular": 24.99,
+    "product": "Royale Ultra Strength paper towel, 6 = 12 rolls",
+    "source": "https://www.zehrs.ca/en/ultra-strength-paper-towel-6-equal-12-rolls-98-she/p/21484732_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_orig_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Original, 16 pack waffles",
+    "source": "https://www.zehrs.ca/en/waffles-original/p/20099730004_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_blueberry_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Blueberry, 16 pack waffles",
+    "source": "https://www.zehrs.ca/en/waffles-blueberry/p/20099730001_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_chocchip_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Chocolatey Chip, 16 pack waffles",
+    "source": "https://www.zehrs.ca/en/waffles-chocolatey-chip/p/20099730002_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_minis": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Protein Minis pancakes, buttermilk vanilla",
+    "source": "https://www.zehrs.ca/en/eggo-pancakes-protein-minis-buttermilk-vanilla-fla/p/21756042_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_brownie": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Protein Chocolate Chip Brownie waffles",
+    "source": "https://www.zehrs.ca/en/eggo-protein-waffles-chocolate-chip-brownie/p/21639330_EA",
+    "checked": "2026-12-16"
+   },
+   "chapmans_cc_vanilla": {
+    "price": 3.49,
+    "regular": 7.49,
+    "product": "Chapman's Canadian Collection vanilla & milk chocolate bars, 8 pack",
+    "source": "https://www.zehrs.ca/en/canadian-collection-vanilla-milk-chocolate-ice-cre/p/20323757004_EA",
+    "checked": "2026-12-16"
+   },
+   "chapmans_cc_almond": {
+    "price": 3.49,
+    "regular": 7.49,
+    "product": "Chapman's Canadian Collection almond & milk chocolate bars, 8 pack",
+    "source": "https://www.zehrs.ca/en/canadian-collection-almonds-milk-chocolate-ice-cre/p/20323757001_EA",
+    "checked": "2026-12-16"
    }
   },
   "superstore": {
@@ -1106,6 +1995,629 @@
     "product": "President's Choice Roasted Garlic Pasta Sauce",
     "source": "https://www.realcanadiansuperstore.ca/en/roasted-garlic-pasta-sauce/p/21734387_EA",
     "checked": "2026-11-25"
+   },
+   "pc_marinara": {
+    "price": 3.0,
+    "regular": 3.25,
+    "product": "President's Choice Marinara Pasta Sauce",
+    "source": "https://www.realcanadiansuperstore.ca/en/marinara-pasta-sauce/p/21734544_EA",
+    "checked": "2026-12-02"
+   },
+   "faita_rosee": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "source": "https://www.realcanadiansuperstore.ca/en/ros-e-pasta-sauce/p/21220714_EA",
+    "checked": "2026-12-02"
+   },
+   "ace_sourdough": {
+    "price": 4.5,
+    "regular": 5.0,
+    "product": "ACE Sourdough Bistro",
+    "source": "https://www.realcanadiansuperstore.ca/en/sourdough-bistro/p/21616156_EA",
+    "checked": "2026-12-02"
+   },
+   "ditaliano_white": {
+    "price": 3.0,
+    "regular": 3.99,
+    "product": "D'Italiano Thick Slice Original White Bread",
+    "source": "https://www.realcanadiansuperstore.ca/en/thick-slice-original-white-bread/p/20038335_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_oj": {
+    "price": 6.97,
+    "regular": null,
+    "product": "President's Choice Pulp Free Orange Juice",
+    "source": "https://www.realcanadiansuperstore.ca/en/pulp-free-orange-juice/p/21531644_EA",
+    "checked": "2026-12-02"
+   },
+   "maxwell_orig": {
+    "price": 18.99,
+    "regular": null,
+    "product": "Maxwell House Medium Original Roast Ground Coffee",
+    "source": "https://www.realcanadiansuperstore.ca/en/medium-original-roast-ground-coffee/p/21606882_EA",
+    "checked": "2026-12-02"
+   },
+   "maxwell_md": {
+    "price": 18.99,
+    "regular": null,
+    "product": "Maxwell House Medium Dark Roast Ground Coffee",
+    "source": "https://www.realcanadiansuperstore.ca/en/medium-dark-roast-ground-coffee/p/21479234_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_great_canadian": {
+    "price": 24.99,
+    "regular": null,
+    "product": "President's Choice The Great Canadian Light to Medium Roast Fine Grind Coffee",
+    "source": "https://www.realcanadiansuperstore.ca/en/the-great-canadian-light-to-medium-roast-fine-grin/p/21393573_EA",
+    "checked": "2026-12-02"
+   },
+   "nabob_trad": {
+    "price": 25.99,
+    "regular": null,
+    "product": "Nabob Traditional Fine Grind Ground Coffee",
+    "source": "https://www.realcanadiansuperstore.ca/en/traditional-fine-grind-ground-coffee/p/20074173002_EA",
+    "checked": "2026-12-02"
+   },
+   "tide_100": {
+    "price": 22.99,
+    "regular": null,
+    "product": "Tide Liquid Detergent, Original 100 lds",
+    "source": "https://www.realcanadiansuperstore.ca/en/liquid-detergent-original-100-lds/p/21597159_EA",
+    "checked": "2026-12-02"
+   },
+   "ecomax_laundry": {
+    "price": 13.5,
+    "regular": null,
+    "product": "Eco-Max Laundry Wash, Natural Lavender",
+    "source": "https://www.realcanadiansuperstore.ca/en/laundry-wash-natural-lavender/p/20347155001_EA",
+    "checked": "2026-12-02"
+   },
+   "windex": {
+    "price": 6.49,
+    "regular": null,
+    "product": "Windex Original Glass and Window Cleaner Trigger",
+    "source": "https://www.realcanadiansuperstore.ca/en/original-glass-and-window-cleaner-trigger/p/20125323001_EA",
+    "checked": "2026-12-02"
+   },
+   "pink_stuff": {
+    "price": 8.49,
+    "regular": null,
+    "product": "The Pink Stuff The Miracle Cleaning Paste",
+    "source": "https://www.realcanadiansuperstore.ca/en/the-miracle-cleaning-paste/p/21520258_EA",
+    "checked": "2026-12-02"
+   },
+   "maynards_swedish": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Maynards Swedish Berries",
+    "source": "https://www.realcanadiansuperstore.ca/en/swedish-berries-candy-gummy-candy-canada-s-1-candy/p/21545605_EA",
+    "checked": "2026-12-02"
+   },
+   "wine_gums": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Maynards Wine Gums",
+    "source": "https://www.realcanadiansuperstore.ca/en/wine-gums-candy-gummy-candy/p/21545740_EA",
+    "checked": "2026-12-02"
+   },
+   "fuzzy_peach": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Maynards Fuzzy Peach",
+    "source": "https://www.realcanadiansuperstore.ca/en/fuzzy-peach-candy-gummy-candy/p/21545735_EA",
+    "checked": "2026-12-02"
+   },
+   "indomie_5": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Indomie Mi Goreng fried noodles, 5-pack",
+    "source": "https://www.realcanadiansuperstore.ca/en/instant-mi-goreng-fried-noodles/p/20686719_EA",
+    "checked": "2026-12-02"
+   },
+   "ichiban_chicken": {
+    "price": 1.25,
+    "regular": null,
+    "product": "Sapporo Ichiban noodles, chicken",
+    "source": "https://www.realcanadiansuperstore.ca/en/ichiban-japanese-style-noodles-chicken/p/20275907001_EA",
+    "checked": "2026-12-02"
+   },
+   "ichiban_original": {
+    "price": 1.25,
+    "regular": null,
+    "product": "Sapporo Ichiban noodles, original",
+    "source": "https://www.realcanadiansuperstore.ca/en/ichiban-japanese-style-noodles-original/p/20275907004_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick": {
+    "price": 3.49,
+    "regular": 4.49,
+    "product": "Lady Speed Stick Invisible antiperspirant, Cool Fresh",
+    "source": "https://www.realcanadiansuperstore.ca/en/antiperspirant-deodorant-invisible-cool-fresh/p/20348223001_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick_straw": {
+    "price": 3.49,
+    "regular": 4.49,
+    "product": "Lady Speed Stick Fresh Infusions, Strawberry Splash",
+    "source": "https://www.realcanadiansuperstore.ca/en/antiperspirant-deodorant-fresh-infusions-strawberr/p/20432338001_EA",
+    "checked": "2026-12-02"
+   },
+   "dove_powder": {
+    "price": 4.85,
+    "regular": null,
+    "product": "Dove antiperspirant stick, Powder",
+    "source": "https://www.realcanadiansuperstore.ca/en/antiperspirant-stick-powder-for-women-for-48h-prot/p/20188212003_EA",
+    "checked": "2026-12-02"
+   },
+   "pantene_moisture": {
+    "price": 5.0,
+    "regular": 5.79,
+    "product": "Pantene Daily Moisture Renewal shampoo",
+    "source": "https://www.realcanadiansuperstore.ca/en/daily-moisture-renewal-72-hr-lush-moisture-shampoo/p/21431192_EA",
+    "checked": "2026-12-02"
+   },
+   "pantene_volume": {
+    "price": 5.0,
+    "regular": 5.79,
+    "product": "Pantene Sheer Volume shampoo",
+    "source": "https://www.realcanadiansuperstore.ca/en/sheer-volume-72-hr-fullness-shampoo/p/21431404_EA",
+    "checked": "2026-12-02"
+   },
+   "dove_coconut": {
+    "price": 4.85,
+    "regular": null,
+    "product": "Dove Advanced Care deodorant, Caring Coconut",
+    "source": "https://www.realcanadiansuperstore.ca/en/advanced-care-caring-coconut-scent-deodorant-for-w/p/20975215_EA",
+    "checked": "2026-12-02"
+   },
+   "nivea_rollon": {
+    "price": 4.0,
+    "regular": null,
+    "product": "Nivea Invisible Black & White roll-on, Water Lily",
+    "source": "https://www.realcanadiansuperstore.ca/en/pure-natural-invisible-for-black-white-roll-on-wat/p/20321421004_EA",
+    "checked": "2026-12-02"
+   },
+   "hs_classic": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Head & Shoulders Classic Clean shampoo",
+    "source": "https://www.realcanadiansuperstore.ca/en/h-s-classic-clean-shampoo/p/21505016_EA",
+    "checked": "2026-12-02"
+   },
+   "loreal_hyaluron": {
+    "price": 5.0,
+    "regular": null,
+    "product": "L'Or\u00e9al Paris Hyaluron Plump shampoo",
+    "source": "https://www.realcanadiansuperstore.ca/en/hyaluron-plump-hydrating-shampoo-375-ml/p/21647282_EA",
+    "checked": "2026-12-02"
+   },
+   "loreal_dream": {
+    "price": 5.0,
+    "regular": null,
+    "product": "L'Or\u00e9al Paris Dream Lengths shampoo",
+    "source": "https://www.realcanadiansuperstore.ca/en/dream-lengths-sleek-shampoo/p/21647194_EA",
+    "checked": "2026-12-02"
+   },
+   "mich_fettuccine": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Fettuccine Alfredo",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Fettuccine%20Alfredo",
+    "checked": "2026-12-09"
+   },
+   "mich_lasagna_alf": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Lasagna Alfredo with Broccoli & Cheese",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Lasagna%20Alfredo%20with%20Broccoli%20%26%20Cheese",
+    "checked": "2026-12-09"
+   },
+   "mich_mac": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Macaroni and Cheese",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Macaroni%20and%20Cheese",
+    "checked": "2026-12-09"
+   },
+   "mich_fett_chicken": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Fettuccine Alfredo with Chicken & Broccoli",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Fettuccine%20Alfredo%20with%20Chicken%20%26%20Broccoli",
+    "checked": "2026-12-09"
+   },
+   "mich_mac_beef": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Macaroni and Beef",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Macaroni%20and%20Beef",
+    "checked": "2026-12-09"
+   },
+   "mich_bolognese": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Spaghetti Bolognese",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=Michelina%27s%20Spaghetti%20Bolognese",
+    "checked": "2026-12-09"
+   },
+   "nn_california_2kg": {
+    "price": 7.29,
+    "regular": null,
+    "product": "No Name California blend vegetables, club size",
+    "source": "https://www.realcanadiansuperstore.ca/en/california-blend-mixed-vegetables-club-size/p/20185642_EA",
+    "checked": "2026-12-09"
+   },
+   "cholula": {
+    "price": 6.49,
+    "regular": null,
+    "product": "Cholula Original hot sauce",
+    "source": "https://www.realcanadiansuperstore.ca/en/original-hot-sauce/p/21392271_EA",
+    "checked": "2026-12-09"
+   },
+   "heinz_sriracha_mayo": {
+    "price": 3.5,
+    "regular": 3.99,
+    "product": "Heinz Sriracha mayonnaise-style sauce",
+    "source": "https://www.realcanadiansuperstore.ca/en/sriracha-mayonnaise-style-sauce/p/21685958_EA",
+    "checked": "2026-12-09"
+   },
+   "cream_chicken": {
+    "price": 2.0,
+    "regular": 2.25,
+    "product": "Campbell's Cream of Chicken soup",
+    "source": "https://www.realcanadiansuperstore.ca/en/condensed-cream-of-chicken-soup/p/20297246002_EA",
+    "checked": "2026-12-09"
+   },
+   "beef_barley": {
+    "price": 2.0,
+    "regular": 2.25,
+    "product": "Campbell's Beef with Vegetables & Barley soup",
+    "source": "https://www.realcanadiansuperstore.ca/en/condensed-beef-with-vegetables-barley-soup/p/20979154_EA",
+    "checked": "2026-12-09"
+   },
+   "red_rose_210": {
+    "price": 10.99,
+    "regular": 12.99,
+    "product": "Red Rose orange pekoe tea, 210 bags",
+    "source": "https://www.realcanadiansuperstore.ca/en/black-tea-bags-orange-pekoe/p/21692175_EA",
+    "checked": "2026-12-09"
+   },
+   "yorkshire_80": {
+    "price": 7.19,
+    "regular": 7.99,
+    "product": "Yorkshire Tea, 80 bags",
+    "source": "https://www.realcanadiansuperstore.ca/en/yorkshire-orange-pekoe-tea/p/20752130_EA",
+    "checked": "2026-12-09"
+   },
+   "yorkshire_gold": {
+    "price": 8.99,
+    "regular": 9.99,
+    "product": "Yorkshire Gold tea, 80 bags",
+    "source": "https://www.realcanadiansuperstore.ca/en/yorkshire-gold-black-tea-orange-pekoe/p/20752199_EA",
+    "checked": "2026-12-09"
+   },
+   "mich_lasagna": {
+    "price": 2.69,
+    "regular": null,
+    "product": "Michelina's Lasagna with Meat Sauce",
+    "source": "https://www.realcanadiansuperstore.ca/en/lasagna-with-meat-sauce/p/21208633_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_ultra": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Dawn Ultra dish soap, Original",
+    "source": "https://www.realcanadiansuperstore.ca/en/ultra-dish-soap-original/p/21735713_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_platinum": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Dawn Platinum dish soap, Fresh Rain",
+    "source": "https://www.realcanadiansuperstore.ca/en/platinum-dish-soap-fresh-rain/p/21430590_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_ezsqueeze": {
+    "price": 4.0,
+    "regular": null,
+    "product": "Dawn Ultra EZ-Squeeze dish soap",
+    "source": "https://www.realcanadiansuperstore.ca/en/ultra-ez-squeeze-dish-soap-dishwashing-liquid-orig/p/21430553_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_jug_198": {
+    "price": 9.49,
+    "regular": null,
+    "product": "Dawn Ultra refill jug",
+    "source": "https://www.realcanadiansuperstore.ca/en/ultra-refill-jug-dish-soap-original/p/21737053_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_three_cheese": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner Three Cheese",
+    "source": "https://www.realcanadiansuperstore.ca/en/three-cheese-macaroni-and-cheese-dinner/p/21549589_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_white_cheddar": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner White Cheddar",
+    "source": "https://www.realcanadiansuperstore.ca/en/white-cheddar-macaroni-cheese/p/21549555_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_extra_creamy": {
+    "price": 2.29,
+    "regular": null,
+    "product": "Kraft Dinner Extra Creamy",
+    "source": "https://www.realcanadiansuperstore.ca/en/extra-creamy-macaroni-and-cheese-dinner/p/21549590_EA",
+    "checked": "2026-12-09"
+   },
+   "annies_white": {
+    "price": 2.5,
+    "regular": 2.79,
+    "product": "Annie's Shells & White Cheddar",
+    "source": "https://www.realcanadiansuperstore.ca/en/macaroni-cheese-shells-white-cheddar/p/20316187001_EA",
+    "checked": "2026-12-09"
+   },
+   "annies_aged": {
+    "price": 2.5,
+    "regular": 2.79,
+    "product": "Annie's Shells & Real Aged Cheddar",
+    "source": "https://www.realcanadiansuperstore.ca/en/shells-real-aged-chedder-macaroni-cheese/p/20811201_EA",
+    "checked": "2026-12-09"
+   },
+   "kraft_pb_crunchy": {
+    "price": 5.97,
+    "regular": 6.29,
+    "product": "Kraft crunchy peanut butter",
+    "source": "https://www.realcanadiansuperstore.ca/en/crunchy-peanut-butter/p/20039581005_EA",
+    "checked": "2026-12-09"
+   },
+   "kraft_pb_light": {
+    "price": 5.97,
+    "regular": 6.29,
+    "product": "Kraft smooth light peanut butter",
+    "source": "https://www.realcanadiansuperstore.ca/en/smooth-light-peanut-butter/p/20039581003_EA",
+    "checked": "2026-12-09"
+   },
+   "kraft_pb_500": {
+    "price": 3.99,
+    "regular": 4.99,
+    "product": "Kraft smooth peanut butter, 500 g",
+    "source": "https://www.realcanadiansuperstore.ca/en/smooth-peanut-butter/p/20132369001_EA",
+    "checked": "2026-12-09"
+   },
+   "kraft_only_peanuts": {
+    "price": 5.97,
+    "regular": 6.29,
+    "product": "Kraft Only Peanuts natural peanut butter",
+    "source": "https://www.realcanadiansuperstore.ca/en/only-peanuts-all-natural-smooth-peanut-butter/p/20311582001_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_rasp": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Bonne Maman raspberry jam",
+    "source": "https://www.realcanadiansuperstore.ca/en/raspberry-jam/p/20307313006_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_straw": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Bonne Maman strawberry jam",
+    "source": "https://www.realcanadiansuperstore.ca/en/strawberry-jam/p/20307313001_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_jam_1l": {
+    "price": 7.99,
+    "regular": null,
+    "product": "No Name strawberry jam, club size",
+    "source": "https://www.realcanadiansuperstore.ca/en/strawberry-jam-with-pectin-club-size/p/20217879_EA",
+    "checked": "2026-12-09"
+   },
+   "ml_bf_ham_400": {
+    "price": 13.0,
+    "regular": 14.5,
+    "product": "Maple Leaf Natural Selections Black Forest ham, family size",
+    "source": "https://www.realcanadiansuperstore.ca/en/natural-selections-shaved-black-forest-deli-ham-sm/p/20772015_EA",
+    "checked": "2026-12-16"
+   },
+   "sour_patch_150": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Sour Patch Kids",
+    "source": "https://www.realcanadiansuperstore.ca/en/sour-patch-kids-gummy-candy/p/21545554_EA",
+    "checked": "2026-12-16"
+   },
+   "ml_ready_crisp": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Maple Leaf Ready Crisp fully cooked bacon",
+    "source": "https://www.realcanadiansuperstore.ca/en/ready-crisp-fully-cooked-natural-bacon-slices/p/20164959_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_maple_toffee": {
+    "price": 6.99,
+    "regular": null,
+    "product": "H\u00e4agen-Dazs EXTR\u00c4AZ Maple Almond Toffee",
+    "source": "https://www.realcanadiansuperstore.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
+    "checked": "2026-12-16"
+   },
+   "lactantia_salted": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Lactantia salted butter",
+    "source": "https://www.realcanadiansuperstore.ca/en/salted-butter/p/20639926_EA",
+    "checked": "2026-12-16"
+   },
+   "lactantia_unsalted": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Lactantia unsalted butter",
+    "source": "https://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20296112005_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_orig_560": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Eggo Original, 16 pack waffles",
+    "source": "https://www.realcanadiansuperstore.ca/en/waffles-original/p/20099730004_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_blueberry_560": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Eggo Blueberry, 16 pack waffles",
+    "source": "https://www.realcanadiansuperstore.ca/en/waffles-blueberry/p/20099730001_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_chocchip_560": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Eggo Chocolatey Chip, 16 pack waffles",
+    "source": "https://www.realcanadiansuperstore.ca/en/waffles-chocolatey-chip/p/20099730002_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_buttermilk_van": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Eggo Buttermilk Vanilla waffles",
+    "source": "https://www.realcanadiansuperstore.ca/en/waffles-buttermilk-vanilla-flavour/p/21721554_EA",
+    "checked": "2026-12-16"
+   },
+   "mv_chili": {
+    "price": 3.99,
+    "regular": 5.49,
+    "product": "Miss Vickie's Sweet Chili & Sour Cream kettle chips",
+    "source": "https://www.realcanadiansuperstore.ca/en/sweet-chili-sour-cream-flavour-kettle-cooked-potat/p/21240659_EA",
+    "checked": "2026-12-16"
+   },
+   "mv_herb": {
+    "price": 3.99,
+    "regular": 5.49,
+    "product": "Miss Vickie's Sour Cream, Herb & Onion kettle chips",
+    "source": "https://www.realcanadiansuperstore.ca/en/sour-cream-herb-onion-kettle-cooked-potato-chips/p/21588683_EA",
+    "checked": "2026-12-16"
+   },
+   "mv_bbq": {
+    "price": 3.99,
+    "regular": 5.49,
+    "product": "Miss Vickie's Applewood Smoked BBQ kettle chips",
+    "source": "https://www.realcanadiansuperstore.ca/en/applewood-smoked-bbq-flavour-kettle-cooked-potato/p/21240702_EA",
+    "checked": "2026-12-16"
+   },
+   "mv_jalapeno": {
+    "price": 3.99,
+    "regular": 5.49,
+    "product": "Miss Vickie's Jalape\u00f1o kettle chips",
+    "source": "https://www.realcanadiansuperstore.ca/en/jalape-o-flavour-kettle-cooked-potato-chips-200g/p/21240630_EA",
+    "checked": "2026-12-16"
+   },
+   "mv_ketchup": {
+    "price": 3.99,
+    "regular": 5.49,
+    "product": "Miss Vickie's Sweet & Spicy Ketchup kettle chips",
+    "source": "https://www.realcanadiansuperstore.ca/en/sweet-spicy-ketchup-flavour-kettle-cooked-potato-c/p/21434273_EA",
+    "checked": "2026-12-16"
+   },
+   "oreo_family": {
+    "price": 5.79,
+    "regular": null,
+    "product": "Oreo Original cookies, family size",
+    "source": "https://www.realcanadiansuperstore.ca/en/oreo-original-chocolate-sandwich-cookies-family-si/p/21520747_EA",
+    "checked": "2026-12-16"
+   },
+   "sch_juicy_jumbos": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Schneiders Juicy Jumbos original hot dogs",
+    "source": "https://www.realcanadiansuperstore.ca/en/juicy-jumbos-original-hot-dogs/p/20105611_EA",
+    "checked": "2026-12-16"
+   },
+   "nn_flaked_tuna": {
+    "price": 1.39,
+    "regular": null,
+    "product": "No Name flaked light tuna in water",
+    "source": "https://www.realcanadiansuperstore.ca/en/flaked-light-tuna-packed-in-water/p/20521648_EA",
+    "checked": "2026-12-16"
+   },
+   "cl_skipjack": {
+    "price": 1.99,
+    "regular": null,
+    "product": "Clover Leaf flaked light tuna, skipjack in water",
+    "source": "https://www.realcanadiansuperstore.ca/en/flaked-light-tuna-skip-jack-in-water/p/20573583_EA",
+    "checked": "2026-12-16"
+   },
+   "cl_dill_lemon": {
+    "price": 1.79,
+    "regular": null,
+    "product": "Clover Leaf flaked light tuna, dill & lemon",
+    "source": "https://www.realcanadiansuperstore.ca/en/flaked-light-tuna-dill-lemon/p/20315581005_EA",
+    "checked": "2026-12-16"
+   },
+   "mr_white_1400": {
+    "price": 6.0,
+    "regular": 6.99,
+    "product": "Minute Rice long grain white, 1.4 kg",
+    "source": "https://www.realcanadiansuperstore.ca/en/quick-cook-long-grain-white/p/20074783001_EA",
+    "checked": "2026-12-16"
+   },
+   "mr_brown_1200": {
+    "price": 6.0,
+    "regular": 6.99,
+    "product": "Minute Rice wholegrain brown",
+    "source": "https://www.realcanadiansuperstore.ca/en/quick-cook-wholegrain-brown/p/20074783002_EA",
+    "checked": "2026-12-16"
+   },
+   "mr_basmati_500": {
+    "price": 5.0,
+    "regular": 5.29,
+    "product": "Minute Rice quick cook basmati",
+    "source": "https://www.realcanadiansuperstore.ca/en/quick-cook-basmati/p/20695766_EA",
+    "checked": "2026-12-16"
+   },
+   "krispy_kreme_30": {
+    "price": 25.99,
+    "regular": null,
+    "product": "Krispy Kreme Doughnuts light roast K-Cup pods",
+    "source": "https://www.realcanadiansuperstore.ca/en/doughnuts-value-pack-light-roast-coffee-30-k-cup-p/p/21007380_EA",
+    "checked": "2026-12-16"
+   },
+   "pike_place_10": {
+    "price": 14.99,
+    "regular": null,
+    "product": "Starbucks Pike Place K-Cup pods",
+    "source": "https://www.realcanadiansuperstore.ca/en/pike-place-roast-medium-roast-ground-coffee-k-cup/p/20547343001_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_brownie": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Eggo Protein Chocolate Chip Brownie waffles",
+    "source": "https://www.realcanadiansuperstore.ca/en/eggo-protein-waffles-chocolate-chip-brownie/p/21639330_EA",
+    "checked": "2026-12-16"
+   },
+   "sch_jj_cheddar": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Schneiders Juicy Jumbos loaded cheddar hot dogs",
+    "source": "https://www.realcanadiansuperstore.ca/en/juicy-jumbos-loaded-cheddar-hot-dogs/p/21670054_EA",
+    "checked": "2026-12-16"
+   },
+   "ml_top_dogs": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Maple Leaf Top Dogs original hot dogs",
+    "source": "https://www.realcanadiansuperstore.ca/en/natural-top-dogs-original-hot-dogs/p/21093477_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_almond_bars": {
+    "price": 6.99,
+    "regular": null,
+    "product": "H\u00e4agen-Dazs Vanilla Almond bars, 3 pack",
+    "source": "https://www.realcanadiansuperstore.ca/en/vanilla-almond-ice-cream-bars/p/20302298001_EA",
+    "checked": "2026-12-16"
    }
   },
   "independent": {
@@ -1393,6 +2905,391 @@
     "product": "Breyers French Vanilla Ice Cream",
     "source": "https://www.yourindependentgrocer.ca/en/french-vanilla-ice-cream/p/21651382_EA",
     "checked": "2026-11-25"
+   },
+   "faita_rosee": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "source": "https://www.yourindependentgrocer.ca/en/ros-e-pasta-sauce/p/21220714_EA",
+    "checked": "2026-12-02"
+   },
+   "ace_sourdough": {
+    "price": 5.0,
+    "regular": 5.5,
+    "product": "ACE Sourdough Bistro",
+    "source": "https://www.yourindependentgrocer.ca/en/sourdough-bistro/p/21616156_EA",
+    "checked": "2026-12-02"
+   },
+   "allens_apple_1l": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Allen's Pure Apple Juice Low Acid",
+    "source": "https://www.yourindependentgrocer.ca/en/pure-apple-juice-low-acid/p/20307424001_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_oj": {
+    "price": 7.99,
+    "regular": null,
+    "product": "President's Choice Pulp Free Orange Juice",
+    "source": "https://www.yourindependentgrocer.ca/en/pulp-free-orange-juice/p/21531644_EA",
+    "checked": "2026-12-02"
+   },
+   "allens_punch": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Allen's Fruit punch cocktail",
+    "source": "https://www.yourindependentgrocer.ca/en/fruit-punch-cocktail/p/20307424002_EA",
+    "checked": "2026-12-02"
+   },
+   "gain_100": {
+    "price": 16.5,
+    "regular": null,
+    "product": "Gain Laundry Detergent Liquid, Moonlight Breeze Scent, 100 Loads",
+    "source": "https://www.yourindependentgrocer.ca/en/laundry-detergent-liquid-moonlight-breeze-scent-10/p/21671135_EA",
+    "checked": "2026-12-02"
+   },
+   "tide_simply": {
+    "price": 15.99,
+    "regular": null,
+    "product": "Tide Simply All-In-One Liquid Laundry Detergent, Refreshing Breeze",
+    "source": "https://www.yourindependentgrocer.ca/en/simply-all-in-one-liquid-laundry-detergent-refresh/p/21671020_EA",
+    "checked": "2026-12-02"
+   },
+   "windex": {
+    "price": 5.5,
+    "regular": 7.49,
+    "product": "Windex Original Glass and Window Cleaner Trigger",
+    "source": "https://www.yourindependentgrocer.ca/en/original-glass-and-window-cleaner-trigger/p/20125323001_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Lady Speed Stick Invisible antiperspirant, Cool Fresh",
+    "source": "https://www.yourindependentgrocer.ca/en/antiperspirant-deodorant-invisible-cool-fresh/p/20348223001_EA",
+    "checked": "2026-12-02"
+   },
+   "lady_speedstick_straw": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Lady Speed Stick Fresh Infusions, Strawberry Splash",
+    "source": "https://www.yourindependentgrocer.ca/en/antiperspirant-deodorant-fresh-infusions-strawberr/p/20432338001_EA",
+    "checked": "2026-12-02"
+   },
+   "aveeno_sensitive": {
+    "price": 10.39,
+    "regular": 12.99,
+    "product": "Aveeno Skin Relief body wash, sensitive Daily Moisturizing",
+    "source": "https://www.yourindependentgrocer.ca/en/skin-relief-body-wash/p/20015290001_EA",
+    "checked": "2026-12-02"
+   },
+   "aveeno_975": {
+    "price": 15.59,
+    "regular": 19.49,
+    "product": "Aveeno Skin Relief body wash, large Daily Moisturizing",
+    "source": "https://www.yourindependentgrocer.ca/en/body-wash-skin-relief/p/21664334_EA",
+    "checked": "2026-12-02"
+   },
+   "fructis_strong": {
+    "price": 5.09,
+    "regular": 5.99,
+    "product": "Garnier Fructis Grow Strong shampoo",
+    "source": "https://www.yourindependentgrocer.ca/en/fructis-grow-strong-fortifying-shampoo-for-healthi/p/21006188_EA",
+    "checked": "2026-12-02"
+   },
+   "pc_lemon_garlic": {
+    "price": 5.0,
+    "regular": null,
+    "product": "PC Lemon Garlic vinaigrette",
+    "source": "https://www.yourindependentgrocer.ca/en/lemon-garlic-vinaigrette/p/21072440_EA",
+    "checked": "2026-12-02"
+   },
+   "renees_caesar": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Ren\u00e9e's Caesar dressing",
+    "source": "https://www.yourindependentgrocer.ca/en/caesar-dressing/p/20314592_EA",
+    "checked": "2026-12-02"
+   },
+   "renees_light_caesar": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Ren\u00e9e's Light Caesar dressing",
+    "source": "https://www.yourindependentgrocer.ca/en/light-caesar-dressing/p/20304927_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_puresport": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Old Spice High Endurance deodorant, Pure Sport",
+    "source": "https://www.yourindependentgrocer.ca/en/high-endurance-deodorant-for-men-aluminum-free-pur/p/20663349003_EA",
+    "checked": "2026-12-02"
+   },
+   "oldspice_bearglove": {
+    "price": 8.0,
+    "regular": null,
+    "product": "Old Spice deodorant, Bearglove",
+    "source": "https://www.yourindependentgrocer.ca/en/deodorant-for-men-24-7-freshness-bearglove/p/20757237001_EA",
+    "checked": "2026-12-02"
+   },
+   "dawn_ultra": {
+    "price": 3.0,
+    "regular": 4.79,
+    "product": "Dawn Ultra dish soap, Original",
+    "source": "https://www.yourindependentgrocer.ca/en/ultra-dish-soap-original/p/21735713_EA",
+    "checked": "2026-12-09"
+   },
+   "tetley_144": {
+    "price": 10.0,
+    "regular": 11.99,
+    "product": "Tetley orange pekoe tea, 144 bags",
+    "source": "https://www.yourindependentgrocer.ca/en/tea-bags-orange-pekoe-144ct/p/21613866_EA",
+    "checked": "2026-12-09"
+   },
+   "tetley_decaf": {
+    "price": 10.0,
+    "regular": 10.99,
+    "product": "Tetley decaf orange pekoe tea, 80 bags",
+    "source": "https://www.yourindependentgrocer.ca/en/tea-bags-orange-pekoe-decaffeinated/p/21611906_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_platinum": {
+    "price": 3.0,
+    "regular": 4.0,
+    "product": "Dawn Platinum dish soap, Fresh Rain",
+    "source": "https://www.yourindependentgrocer.ca/en/platinum-dish-soap-fresh-rain/p/21430590_EA",
+    "checked": "2026-12-09"
+   },
+   "dawn_ezsqueeze": {
+    "price": 3.0,
+    "regular": 3.99,
+    "product": "Dawn Ultra EZ-Squeeze dish soap",
+    "source": "https://www.yourindependentgrocer.ca/en/ultra-ez-squeeze-dish-soap-dishwashing-liquid-orig/p/21430553_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_three_cheese": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner Three Cheese",
+    "source": "https://www.yourindependentgrocer.ca/en/three-cheese-macaroni-and-cheese-dinner/p/21549589_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_white_cheddar": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner White Cheddar",
+    "source": "https://www.yourindependentgrocer.ca/en/white-cheddar-macaroni-cheese/p/21549555_EA",
+    "checked": "2026-12-09"
+   },
+   "kd_extra_creamy": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Kraft Dinner Extra Creamy",
+    "source": "https://www.yourindependentgrocer.ca/en/extra-creamy-macaroni-and-cheese-dinner/p/21549590_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_pb_1kg": {
+    "price": 6.0,
+    "regular": null,
+    "product": "No Name smooth peanut butter",
+    "source": "https://www.yourindependentgrocer.ca/en/smooth-peanut-butter/p/20296985001_EA",
+    "checked": "2026-12-09"
+   },
+   "nn_pb_light": {
+    "price": 6.0,
+    "regular": null,
+    "product": "No Name smooth light peanut butter",
+    "source": "https://www.yourindependentgrocer.ca/en/light-smooth-peanut-butter/p/20296985003_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_rasp": {
+    "price": 7.5,
+    "regular": 8.99,
+    "product": "Bonne Maman raspberry jam",
+    "source": "https://www.yourindependentgrocer.ca/en/raspberry-jam/p/20307313006_EA",
+    "checked": "2026-12-09"
+   },
+   "bm_straw": {
+    "price": 7.5,
+    "regular": 8.99,
+    "product": "Bonne Maman strawberry jam",
+    "source": "https://www.yourindependentgrocer.ca/en/strawberry-jam/p/20307313001_EA",
+    "checked": "2026-12-09"
+   },
+   "ml_bf_ham_400": {
+    "price": 16.0,
+    "regular": 16.99,
+    "product": "Maple Leaf Natural Selections Black Forest ham, family size",
+    "source": "https://www.yourindependentgrocer.ca/en/natural-selections-shaved-black-forest-deli-ham-sm/p/20772015_EA",
+    "checked": "2026-12-09"
+   },
+   "oc_maple_fam": {
+    "price": 7.0,
+    "regular": 8.99,
+    "product": "Oatmeal Crisp Maple Nut cereal, family size",
+    "source": "https://www.yourindependentgrocer.ca/en/oatmeal-crisp-breakfast-cereal-maple-nut-family-si/p/21213658_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_berry_fam": {
+    "price": 7.0,
+    "regular": 8.99,
+    "product": "General Mills Oatmeal Crisp Breakfast Cereal, Triple Berry, Family Size",
+    "source": "https://www.yourindependentgrocer.ca/en/oatmeal-crisp-breakfast-cereal-triple-berry-family/p/21213661_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_almond_fam": {
+    "price": 7.0,
+    "regular": 8.99,
+    "product": "Oatmeal Crisp Almond cereal, family size",
+    "source": "https://www.yourindependentgrocer.ca/en/oatmeal-crisp-breakfast-cereal-almond-family-size/p/21213664_EA",
+    "checked": "2026-12-16"
+   },
+   "oc_vanilla": {
+    "price": 7.0,
+    "regular": 7.99,
+    "product": "General Mills Oatmeal Crisp Vanilla Protein Cereal",
+    "source": "https://www.yourindependentgrocer.ca/en/oatmeal-crisp-vanilla-protein-cereal/p/21667577_EA",
+    "checked": "2026-12-16"
+   },
+   "quaker_quick_1kg": {
+    "price": 5.79,
+    "regular": null,
+    "product": "Quaker Quick Oats",
+    "source": "https://www.yourindependentgrocer.ca/en/quick-oats/p/20323113001_EA",
+    "checked": "2026-12-16"
+   },
+   "catelli_p_elbows": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Catelli Protein+ Elbows",
+    "source": "https://www.yourindependentgrocer.ca/en/protein-elbows-pasta-high-in-protein/p/21661873_EA",
+    "checked": "2026-12-16"
+   },
+   "bakery_bagel_plain": {
+    "price": 4.5,
+    "regular": 5.0,
+    "product": "In-store bakery plain bagels, 6 pack",
+    "source": "https://www.yourindependentgrocer.ca/en/bagel-plain-6-pack/p/21018381_EA",
+    "checked": "2026-12-16"
+   },
+   "bakery_bagel_everything": {
+    "price": 4.5,
+    "regular": 5.0,
+    "product": "In-store bakery everything bagels, 6 pack",
+    "source": "https://www.yourindependentgrocer.ca/en/bagels-everything-6-pack/p/21016649_EA",
+    "checked": "2026-12-16"
+   },
+   "bakery_bagel_herb": {
+    "price": 4.5,
+    "regular": 5.0,
+    "product": "In-store bakery herb 'n cheese bagels",
+    "source": "https://www.yourindependentgrocer.ca/en/bagel-herb-n-cheese/p/21016650_EA",
+    "checked": "2026-12-16"
+   },
+   "royale_towel_3": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Royale Ultra Strength paper towel, 3 = 6 rolls",
+    "source": "https://www.yourindependentgrocer.ca/en/ultra-strength-paper-towel-3-equal-6-rolls-98-shee/p/21484702_EA",
+    "checked": "2026-12-16"
+   },
+   "royale_towel_6": {
+    "price": 23.0,
+    "regular": 24.99,
+    "product": "Royale Ultra Strength paper towel, 6 = 12 rolls",
+    "source": "https://www.yourindependentgrocer.ca/en/ultra-strength-paper-towel-6-equal-12-rolls-98-she/p/21484732_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_maple_toffee": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Haagen Dazs EXTR\u00c4AZ Maple Almond Toffee Ice Cream",
+    "source": "https://www.yourindependentgrocer.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
+    "checked": "2026-12-16"
+   },
+   "lactantia_salted": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Lactantia salted butter",
+    "source": "https://www.yourindependentgrocer.ca/en/salted-butter/p/20639926_EA",
+    "checked": "2026-12-16"
+   },
+   "lactantia_unsalted": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Lactantia unsalted butter",
+    "source": "https://www.yourindependentgrocer.ca/en/unsalted-butter/p/20296112005_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_orig_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Original, 16 pack waffles",
+    "source": "https://www.yourindependentgrocer.ca/en/waffles-original/p/20099730004_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_blueberry_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Blueberry, 16 pack waffles",
+    "source": "https://www.yourindependentgrocer.ca/en/waffles-blueberry/p/20099730001_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_chocchip_560": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Chocolatey Chip, 16 pack waffles",
+    "source": "https://www.yourindependentgrocer.ca/en/waffles-chocolatey-chip/p/20099730002_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_minis": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Protein Minis pancakes, buttermilk vanilla",
+    "source": "https://www.yourindependentgrocer.ca/en/eggo-pancakes-protein-minis-buttermilk-vanilla-fla/p/21756042_EA",
+    "checked": "2026-12-16"
+   },
+   "catelli_p_spaghetti": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Catelli Protein+ Spaghetti",
+    "source": "https://www.yourindependentgrocer.ca/en/protein-spaghetti-pasta-high-in-protein/p/21661872_EA",
+    "checked": "2026-12-16"
+   },
+   "catelli_garlic_onion": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Catelli Garden Select Garlic & Onion Pasta Sauce",
+    "source": "https://www.yourindependentgrocer.ca/en/garden-select-garlic-onion-pasta-sauce/p/21618340_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_protein_brownie": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Protein Chocolate Chip Brownie waffles",
+    "source": "https://www.yourindependentgrocer.ca/en/eggo-protein-waffles-chocolate-chip-brownie/p/21639330_EA",
+    "checked": "2026-12-16"
+   },
+   "eggo_buttermilk_van": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Eggo Buttermilk Vanilla waffles",
+    "source": "https://www.yourindependentgrocer.ca/en/waffles-buttermilk-vanilla-flavour/p/21721554_EA",
+    "checked": "2026-12-16"
+   },
+   "haagen_almond_bars": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Haagen Dazs Vanilla Almond Ice Cream Bars",
+    "source": "https://www.yourindependentgrocer.ca/en/vanilla-almond-ice-cream-bars/p/20302298001_EA",
+    "checked": "2026-12-16"
+   },
+   "chapmans_super_sandwich": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Chapman's Super ice cream sandwiches, vanilla, 12 pack",
+    "source": "https://www.yourindependentgrocer.ca/en/super-ice-cream-sandwich-vanilla/p/20111532_EA",
+    "checked": "2026-12-16"
    }
   }
  }

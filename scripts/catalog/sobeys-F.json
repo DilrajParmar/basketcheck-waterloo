@@ -903,26 +903,6 @@
    "note": "Oct 28 search page"
   },
   {
-   "id": "sch_jj_beef",
-   "product": "Schneiders Juicy Jumbos Hot Dogs All Beef",
-   "size": "375 g",
-   "price": 11.99,
-   "regular": null,
-   "unit": "each",
-   "match": "exact",
-   "note": "Oct 28 search page"
-  },
-  {
-   "id": "sch_red_hots",
-   "product": "Schneiders Red Hots Hot Dogs Original",
-   "size": "375 g",
-   "price": 8.49,
-   "regular": null,
-   "unit": "each",
-   "match": "exact",
-   "note": "Oct 28 search page"
-  },
-  {
    "id": "sch_all_beef",
    "product": "Schneiders Hot Dogs All Beef",
    "size": "375 g",
@@ -6907,6 +6887,3426 @@
    "product": "Orville Popcorn, Movie Theatre Butter, Ready to Eat 150 g",
    "size": "150 g",
    "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "frenchs_yellow_550",
+   "product": "French's Classic Yellow Prepared Mustard 550 ml",
+   "size": "550 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "frenchs_yellow_225",
+   "product": "French's Classic Yellow Prepared Mustard 225 ml",
+   "size": "225 ml",
+   "price": 3.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "frenchs_dijon_325",
+   "product": "French's Original Dijon Prepared Mustard 325 ml",
+   "size": "325 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_complete_orig",
+   "product": "Pearl Milling Company Complete Pancake & Waffle Mix, Original 905 g",
+   "size": "905 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_orig",
+   "product": "Pearl Milling Company Original Pancake & Waffle Mix 905 g",
+   "size": "905 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_buttermilk",
+   "product": "Pearl Milling Company Pancake & Waffle Mix, Buttermilk 905 g",
+   "size": "905 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cora_pancake",
+   "product": "Cora Waffle & Pancake Mix Buttermilk 700 g",
+   "size": "700 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "quaker_protein_pancake",
+   "product": "Quaker Buttermilk Protein Pancake Mix 650 g",
+   "size": "650 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "flourish_buttermilk",
+   "product": "Flourish Protein Pancake & Waffle Mix Buttermilk 430 g",
+   "size": "430 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "flourish_vanilla",
+   "product": "Flourish Protein Pancake & Waffle Mix Vanilla 430 g",
+   "size": "430 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "china_lily_483",
+   "product": "China Lily Soy Sauce 483 ml",
+   "size": "483 ml",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "unico_san_marzano",
+   "product": "Unico San Marzano Type Tomatoes 796 ml",
+   "size": "796 ml",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "aylmer_garlic_oil",
+   "product": "Aylmer Accents, Garlic & Olive Oil 540 ml",
+   "size": "540 ml",
+   "price": 4.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bullseye_orig",
+   "product": "Bull's-Eye Bold Original BBQ Sauce 425 ml",
+   "size": "425 ml",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vh_honey_garlic",
+   "product": "VH Honey Garlic Marinade 341 ml",
+   "size": "341 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gallo_evoo_1l",
+   "product": "Gallo Extra Virgin Olive Oil 1 l",
+   "size": "1 L",
+   "price": 15.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "royale_velour_6x82",
+   "product": "Royale Velour 3 Ply Facial Tissue, 6 Tissue Boxes, 82 Tissues per box",
+   "size": "6 x 82 sheets",
+   "price": 13.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotties_orig_6",
+   "product": "Scotties Facial Tissues, 6 Boxes, 126 Sheets Each",
+   "size": "6 x 126 sheets",
+   "price": 12.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "colgate_ec_soft",
+   "product": "Colgate Extra Clean Toothbrush, Soft",
+   "size": "1 toothbrush",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "colgate_ec_medium",
+   "product": "Colgate Extra Clean Toothbrush, Medium",
+   "size": "1 toothbrush",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "colgate_ec_4pk",
+   "product": "Colgate Extra Clean Toothbrush Value 4-Pack, Soft",
+   "size": "4 toothbrushes",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "colgate_360_soft",
+   "product": "Colgate 360 Deep Clean Toothbrush, Soft",
+   "size": "1 toothbrush",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "crest_ph_multi_1l",
+   "product": "Crest Mouthwash Pro Health Multi-Protection, Alcohol Free, Clean Mint 1 l",
+   "size": "1 L",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "crest_3d_946",
+   "product": "Crest 3D White Mouthwash, Fresh Whitening 946 ml",
+   "size": "946 ml",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casc_plat_26",
+   "product": "Cascade Platinum Dishwasher Detergent, Fresh Scent, 26 Action Pacs",
+   "size": "26 pods",
+   "price": 16.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casc_plat_13",
+   "product": "Cascade Platinum Dishwasher Pods, Fresh, 13 count",
+   "size": "13 pods",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "finish_qu_40",
+   "product": "Finish Dishwasher Detergent, Quantum Ultimate, Fresh 40 ea",
+   "size": "40 tabs",
+   "price": 18.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "orville_mini_8",
+   "product": "Orville Popcorn, Buttery Flavour, Mini Bags 8x42.5 g",
+   "size": "8 x 42.5 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "unico_veg_3l",
+   "product": "Unico Vegetable Oil 3 l",
+   "size": "3 L",
+   "price": 16.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rh_ap_1",
+   "product": "Robin Hood Original All Purpose Flour 1 kg",
+   "size": "1 kg",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "quaker_rc_original",
+   "product": "Quaker Crispy Minis Large Brown Rice Cakes, Original 127 g",
+   "size": "127 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "quaker_rc_cheddar",
+   "product": "Quaker Crispy Minis Large Brown Rice Cakes, White Cheddar 140 g",
+   "size": "140 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "quaker_rc_caramel_choc",
+   "product": "Quaker Crispy Minis Caramel Chocolate Chip Rice Cakes 199 g",
+   "size": "199 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "quaker_rc_tomato",
+   "product": "Quaker Crispy Minis Large Brown Rice Cakes, Savoury Tomato & Basil 173 g",
+   "size": "173 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nv_protein_granola_481",
+   "product": "Nature Valley Protein Granola, Oats 'n Honey, Family Size 481 g",
+   "size": "481 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nv_protein_granola_310",
+   "product": "Nature Valley Protein Granola, Oats 'n Honey 310 g",
+   "size": "310 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lantic_gran_900",
+   "product": "Lantic Granulated Sugar 900 g",
+   "size": "900 g",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_drivethru_750",
+   "product": "CAVENDISH FARMS Restaurant Style Drive-Thru Fries 750 g",
+   "size": "750 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_crinkle_650",
+   "product": "McCain Superfries Crinkle Cut French Fries 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_xcrispy_650",
+   "product": "McCain Superfries Extra Crispy Straight Cut Fries 650 g",
+   "size": "650 g",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_spicy_650",
+   "product": "McCain Superfries Extra Crispy Spicy Straight Cut Fries 650 g",
+   "size": "650 g",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_shoestring_650",
+   "product": "McCain Superfries 5 Minute Shoestring French Fries 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_spirals_650",
+   "product": "McCain Super Spirals - Curly Fries 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_straight_650",
+   "product": "McCain Superfries Straight Cut French Fries 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_sf_xcrispy_crinkle",
+   "product": "McCain Superfries Extra Crispy Crinkle Cut Fries 650 g",
+   "size": "650 g",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cb_double_cheddar_shred",
+   "product": "Cracker Barrel Double Cheddar Shredded Cheese 320 g",
+   "size": "320 g",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cb_texmex_shred",
+   "product": "Cracker Barrel Tex Mex Shredded Cheese 320 g",
+   "size": "320 g",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cb_mexicana_shred",
+   "product": "Cracker Barrel 3 Cheese Mexicana Mild Shredded Cheese 320 g",
+   "size": "320 g",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cb_italiano_shred",
+   "product": "Cracker Barrel 4 Cheese Italiano Shredded Cheese 320 g",
+   "size": "320 g",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "amys_gf_cheddar",
+   "product": "Amys Gluten-Free Burrito, Cheddar Cheese 156 g",
+   "size": "156 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gaylea_sour_500",
+   "product": "Gay Lea Sour Cream, Regular 14% 500 ml",
+   "size": "500 ml",
+   "price": 4.89,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gaylea_sour_250",
+   "product": "Gay Lea Sour Cream, Regular 14% 250 ml",
+   "size": "250 ml",
+   "price": 4.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "id_french_vanilla",
+   "product": "International Delight Coffee Creamer, French Vanilla 946 ml",
+   "size": "946 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "id_caramel_macchiato",
+   "product": "International Delight Coffee Creamer, Caramel Macchiato 946 ml",
+   "size": "946 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dempsters_gold_burger",
+   "product": "Dempster's Signature The Gold Burger Buns 528 g",
+   "size": "528 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "hl_haddock_sticks",
+   "product": "High Liner Signature Cuts Haddock Fish Sticks 350 g",
+   "size": "350 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "goldfish_6pk",
+   "product": "Pepperidge Farm Goldfish Cheddar Crackers 6x28.0 g",
+   "size": "6 x 28 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pogo_15kg",
+   "product": "Pogo original corn dogs, 20 pack",
+   "size": "1.5 kg",
+   "price": 21.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pogo_750",
+   "product": "Pogo original corn dogs, 10 pack",
+   "size": "750 g",
+   "price": 14.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pogo_beef_600",
+   "product": "Pogo all beef corn dogs, 8 pack",
+   "size": "600 g",
+   "price": 14.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_red_hots",
+   "product": "Schneiders Red Hots original hot dogs",
+   "size": "375 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_all_beef_hd",
+   "product": "Schneiders all beef hot dogs",
+   "size": "375 g",
+   "price": 11.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_jj_original",
+   "product": "Schneiders Juicy Jumbos original hot dogs",
+   "size": "450 g",
+   "price": 11.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_jj_beef",
+   "product": "Schneiders Juicy Jumbos all beef hot dogs",
+   "size": "375 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ml_topdogs_375",
+   "product": "Maple Leaf Natural Top Dogs original hot dogs",
+   "size": "375 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mlf_zabiha_wieners",
+   "product": "Maple Lodge Farms Zabiha Halal chicken wieners",
+   "size": "450 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "campbells_broth_30",
+   "product": "Campbell's ready to use chicken broth, 30% less sodium",
+   "size": "900 ml",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "campbells_conc_broth",
+   "product": "Campbell's concentrated chicken broth",
+   "size": "250 ml",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_brown",
+   "product": "Club House gravy mix, brown",
+   "size": "25 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_chicken",
+   "product": "Club House gravy mix, chicken",
+   "size": "25 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_brown_ls",
+   "product": "Club House gravy mix, brown, less salt",
+   "size": "25 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_turkey",
+   "product": "Club House gravy mix, turkey",
+   "size": "25 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_poutine",
+   "product": "Club House gravy mix, poutine",
+   "size": "42 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tb_crunchy_soft",
+   "product": "Taco Bell crunchy & soft taco cravings kit",
+   "size": "370 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tb_soft_kit",
+   "product": "Taco Bell soft taco cravings kit",
+   "size": "420 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tb_crunchy_kit",
+   "product": "Taco Bell crunchy taco cravings kit",
+   "size": "260 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tb_crunchwrap_kit",
+   "product": "Taco Bell Crunchwrap Supreme cravings kit",
+   "size": "642 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tb_double_decker_kit",
+   "product": "Taco Bell cheesy double decker taco cravings kit",
+   "size": "401 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_bold_soft_kit",
+   "product": "Old El Paso bold & soft nacho cheese taco dinner kit",
+   "size": "357 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_hard_soft_kit",
+   "product": "Old El Paso hard & soft taco dinner kit",
+   "size": "340 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_soft_kit",
+   "product": "Old El Paso soft taco dinner kit",
+   "size": "400 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_queso_crunch_kit",
+   "product": "Old El Paso Fiesta stacked queso crunch kit",
+   "size": "375 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_standnstuff_kit",
+   "product": "Old El Paso Stand 'n Stuff taco dinner kit, 10 tacos",
+   "size": "250 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oep_extra_mild_kit",
+   "product": "Old El Paso extra mild hard taco dinner kit",
+   "size": "330 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mrn_bowl_chicken",
+   "product": "Mr Noodles noodles in a bowl, chicken",
+   "size": "110 g",
+   "price": 2.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mrn_cup_beef",
+   "product": "Mr Noodles noodles in a cup, beef",
+   "size": "64 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_original_80",
+   "product": "Jack Link's beef jerky, original",
+   "size": "80 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_teriyaki_80",
+   "product": "Jack Link's beef jerky, teriyaki",
+   "size": "80 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_sweet_hot_80",
+   "product": "Jack Link's beef jerky, sweet & hot",
+   "size": "80 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_jalapeno_80",
+   "product": "Jack Link's beef jerky, jalapeno",
+   "size": "80 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_nuggets_teriyaki",
+   "product": "Jack Link's beef steak nuggets, teriyaki",
+   "size": "81 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_original_230",
+   "product": "Jack Link's beef jerky, original",
+   "size": "230 g",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_teriyaki_230",
+   "product": "Jack Link's beef jerky, teriyaki",
+   "size": "230 g",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jl_mrbeast_sticks",
+   "product": "Jack Link's MrBeast teriyaki beef mini sticks",
+   "size": "175 g",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mcsweeneys_orig_125",
+   "product": "McSweeney's beef jerky, original",
+   "size": "125 g",
+   "price": 11.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mcsweeneys_teri_125",
+   "product": "McSweeney's beef jerky, teriyaki",
+   "size": "125 g",
+   "price": 11.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "np_flax_wildberry_waffles",
+   "product": "Nature's Path Flax Plus buckwheat wildberry waffles",
+   "size": "210 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rold_gold_sticks",
+   "product": "Rold Gold classic style pretzel sticks",
+   "size": "370 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rold_gold_tiny_twists",
+   "product": "Rold Gold classic style tiny twists",
+   "size": "295 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rold_gold_thins",
+   "product": "Rold Gold classic style pretzel thins",
+   "size": "370 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "snyders_seasoned_sticks",
+   "product": "Snyder's seasoned twisted pretzel sticks",
+   "size": "340 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tostitos_multigrain",
+   "product": "Tostitos multigrain rounds tortilla chips",
+   "size": "270 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tostitos_low_sodium",
+   "product": "Tostitos low sodium rounds tortilla chips",
+   "size": "295 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "la_cocina_400",
+   "product": "La Cocina tortilla chips, original",
+   "size": "400 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "la_cocina_fiesta",
+   "product": "La Cocina tortilla chips, fiesta",
+   "size": "300 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "que_pasa_salted",
+   "product": "Que Pasa organic salted tortilla chips",
+   "size": "350 g",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chunky_prime_rib",
+   "product": "Campbell's Chunky prime rib with vegetables soup",
+   "size": "515 ml",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nescafe_gold_espresso",
+   "product": "Nescafé Gold espresso instant coffee",
+   "size": "100 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nescafe_rich_475",
+   "product": "Nescafé Rich instant coffee, large jar",
+   "size": "475 g",
+   "price": 23.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nescafe_hazelnut",
+   "product": "Nescafé Rich hazelnut instant coffee mix",
+   "size": "100 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "maxwell_instant_150",
+   "product": "Maxwell House original roast instant coffee",
+   "size": "150 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_rc_450",
+   "product": "Carnation rich and creamy hot chocolate",
+   "size": "450 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_rc_250",
+   "product": "Carnation rich and creamy hot chocolate, 10 envelopes",
+   "size": "250 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_rc_17kg",
+   "product": "Carnation rich and creamy hot chocolate, big tub",
+   "size": "1.7 kg",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_simply5",
+   "product": "Carnation Simply 5 hot chocolate",
+   "size": "400 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_marshmallow",
+   "product": "Carnation marshmallow hot chocolate",
+   "size": "450 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "carnation_variety_175",
+   "product": "Carnation hot chocolate variety pack",
+   "size": "175 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tims_hot_choc_500",
+   "product": "Tim Hortons smooth & creamy hot chocolate mix",
+   "size": "500 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tims_hot_choc_8",
+   "product": "Tim Hortons hot chocolate mix, 8 packets",
+   "size": "8 packets",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_cd_french_vanilla",
+   "product": "Betty Crocker Creamy Deluxe frosting, French vanilla",
+   "size": "450 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_milk_choc_450",
+   "product": "Betty Crocker frosting, milk chocolate",
+   "size": "450 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_whipped_cream_cheese",
+   "product": "Betty Crocker whipped frosting, cream cheese",
+   "size": "340 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_whipped_fluffy_white",
+   "product": "Betty Crocker whipped frosting, fluffy white vanilla",
+   "size": "340 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_whipped_vanilla",
+   "product": "Betty Crocker whipped frosting, vanilla",
+   "size": "340 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_whipped_milk_choc",
+   "product": "Betty Crocker whipped frosting, milk chocolate",
+   "size": "340 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_cookie_icing_white",
+   "product": "Betty Crocker decorating cookie icing, white",
+   "size": "200 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "welchs_10",
+   "product": "Welch's fruit snacks, mixed fruit, 10 pouches",
+   "size": "10 x 22 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sunkist_fruit_snacks_792",
+   "product": "Sunkist fruit snacks, assorted, big box",
+   "size": "792 g",
+   "price": 15.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_duos_16",
+   "product": "iÖGO 1% yogurt cups, strawberry duos, banana, peach, raspberry, vanilla, 16 x 100 g",
+   "size": "16 x 100 g",
+   "price": 8.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gatorade_zero_freeze_8",
+   "product": "Gatorade Zero Glacier Freeze, 8 small bottles, 8 x 355 ml",
+   "size": "8 x 355 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bodyarmor_lyte_peach",
+   "product": "BodyArmor Lyte sports drink, peach mango, 473 ml",
+   "size": "473 ml",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lpb_micro_croissants",
+   "product": "La Petite Bretonne micro croissants, 350 g",
+   "size": "350 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kellogg_bars_mixedberry",
+   "product": "Kellogg's mixed berry cereal bars, 8 bars, 295 g",
+   "size": "295 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kellogg_bars_rasp",
+   "product": "Kellogg's raspberry cereal bars, 8 bars, 295 g",
+   "size": "295 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kellogg_bars_blueberry",
+   "product": "Kellogg's blueberry cereal bars, 8 bars, 295 g",
+   "size": "295 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nv_ss_almond",
+   "product": "Nature Valley sweet & salty almond granola bars, 5 bars, 175 g",
+   "size": "175 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tetley_bold_72",
+   "product": "Tetley Bold orange pekoe tea, 72 bags",
+   "size": "72 bags",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bobs_mbs_cup_61",
+   "product": "Bob's Red Mill gluten free oatmeal cup, maple brown sugar, 61 g",
+   "size": "61 g",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bobs_apple_cup_67",
+   "product": "Bob's Red Mill gluten free oatmeal cup, apple cinnamon, 67 g",
+   "size": "67 g",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "remedy_rasp_4",
+   "product": "Remedy organic kombucha, raspberry lemonade, 4 x 355 ml cans",
+   "size": "4 x 355 ml",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "remedy_wildberry_4",
+   "product": "Remedy organic kombucha, wild berry, 4 x 355 ml cans",
+   "size": "4 x 355 ml",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "remedy_ginger_4",
+   "product": "Remedy organic kombucha, ginger lemon, 4 x 355 ml cans",
+   "size": "4 x 355 ml",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "remedy_mango_4",
+   "product": "Remedy organic kombucha, mango passion, 4 x 355 ml cans",
+   "size": "4 x 355 ml",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_gingerade_480",
+   "product": "GT's Synergy kombucha, gingerade, 480 ml",
+   "size": "480 ml",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_grape_480",
+   "product": "GT's Synergy kombucha, divine grape, 480 ml",
+   "size": "480 ml",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_trilogy_480",
+   "product": "GT's Synergy kombucha, trilogy, 480 ml",
+   "size": "480 ml",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_mango_480",
+   "product": "GT's Synergy kombucha, mystic mango, 480 ml",
+   "size": "480 ml",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_gingerade_1400",
+   "product": "GT's Synergy kombucha, gingerade, big bottle, 1.4 L",
+   "size": "1.4 L",
+   "price": 11.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gts_trilogy_1400",
+   "product": "GT's Synergy kombucha, trilogy, big bottle, 1.4 L",
+   "size": "1.4 L",
+   "price": 11.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stok_black_unsweet",
+   "product": "SToK cold brew coffee, black, unsweetened, 1.42 L",
+   "size": "1.42 L",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stok_lightly_sweet",
+   "product": "SToK cold brew coffee, black, lightly sweetened, 1.42 L",
+   "size": "1.42 L",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stok_extra_bold",
+   "product": "SToK cold brew coffee, extra bold, black, 1.42 L",
+   "size": "1.42 L",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_smoked_turkey_kit",
+   "product": "Schneiders hardwood smoked turkey breast snack kit, 75 g",
+   "size": "75 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ml_turkey_protein_kit",
+   "product": "Maple Leaf Natural Selections oven roasted turkey protein kit, 88 g",
+   "size": "88 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cl_tuna_salad_kit",
+   "product": "Clover Leaf tuna salad kit, classic, 90 g",
+   "size": "90 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gl_nordica_2_500",
+   "product": "Gay Lea Nordica 2% cottage cheese, 500 g",
+   "size": "500 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gl_nordica_ff_500",
+   "product": "Gay Lea Nordica fat free cottage cheese, 500 g",
+   "size": "500 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gl_nordica_1_500",
+   "product": "Gay Lea Nordica light 1% cottage cheese, 500 g",
+   "size": "500 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gl_nordica_2_750",
+   "product": "Gay Lea Nordica 2% cottage cheese, 750 g",
+   "size": "750 g",
+   "price": 8.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gl_cottage_lf_450",
+   "product": "Gay Lea lactose free cottage cheese, 450 g",
+   "size": "450 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "excel_spear_18x3",
+   "product": "Excel sugar free gum, spearmint, 3 packs of 18 pieces",
+   "size": "3 x 18 pieces",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "excel_pepper_18x3",
+   "product": "Excel sugar free gum, peppermint, 3 packs of 18 pieces",
+   "size": "3 x 18 pieces",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "excel_spear_60",
+   "product": "Excel sugar free gum, spearmint, 60 piece bottle",
+   "size": "60 pieces",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "excel_polar_60",
+   "product": "Excel sugar free gum, polar ice, 60 piece bottle",
+   "size": "60 pieces",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "excel_softchew_40",
+   "product": "Excel soft chew sugar free gum, spearmint, 40 piece bottle",
+   "size": "40 pieces",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "five_cobalt_3",
+   "product": "5 Gum sugar free gum, Peppermint Cobalt, 3 packs",
+   "size": "3 packs",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "five_rain_3",
+   "product": "5 Gum sugar free gum, Spearmint Rain, 3 packs",
+   "size": "3 packs",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dentyne_intense_4",
+   "product": "Dentyne Ice sugar free gum, Intense, 4 pack",
+   "size": "4 pack",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eo_almond_unsw_189",
+   "product": "Earth's Own almond milk, unsweetened original, 1.89 L",
+   "size": "1.89 L",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eo_almond_unsw_van_189",
+   "product": "Earth's Own almond milk, unsweetened vanilla, 1.89 L",
+   "size": "1.89 L",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eo_almond_orig_189",
+   "product": "Earth's Own almond milk, original, 1.89 L",
+   "size": "1.89 L",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eo_almond_van_189",
+   "product": "Earth's Own almond milk, vanilla, 1.89 L",
+   "size": "1.89 L",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_unsw_189",
+   "product": "Silk almond milk, unsweetened, 1.89 L",
+   "size": "1.89 L",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_unsw_van_189",
+   "product": "Silk almond milk, unsweetened vanilla, 1.89 L",
+   "size": "1.89 L",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_orig_189",
+   "product": "Silk almond milk, original, 1.89 L",
+   "size": "1.89 L",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_van_189",
+   "product": "Silk almond milk, vanilla, 1.89 L",
+   "size": "1.89 L",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_darkchoc_189",
+   "product": "Silk almond milk, dark chocolate, 1.89 L",
+   "size": "1.89 L",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_unsw_946",
+   "product": "Silk almond milk, unsweetened, shelf-stable, 946 ml",
+   "size": "946 ml",
+   "price": 4.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ab_unsw_189",
+   "product": "Almond Breeze almond milk, unsweetened original, 1.89 L",
+   "size": "1.89 L",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tf_caesar_316",
+   "product": "Taylor Farms Caesar chopped salad kit, 316 g",
+   "size": "316 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tf_maple_bacon_315",
+   "product": "Taylor Farms Maple Bourbon Bacon chopped salad kit, 315 g",
+   "size": "315 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "furlani_parm_breadsticks",
+   "product": "Furlani parmesan garlic breadsticks, 12 x 55 g",
+   "size": "12 x 55 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pfchang_teriyaki",
+   "product": "P.F. Chang's teriyaki sauce, 350 ml",
+   "size": "350 ml",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_chunk_440",
+   "product": "Betty Crocker chocolate chunk brownie mix, 440 g",
+   "size": "440 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_frosting_550",
+   "product": "Betty Crocker chocolate brownie mix with frosting, 550 g",
+   "size": "550 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_caramel_521",
+   "product": "Betty Crocker salted caramel brownie mix, 521 g",
+   "size": "521 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_reeses_453",
+   "product": "Betty Crocker Reese's brownie mix with peanut butter chips, 453 g",
+   "size": "453 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_cookie_brownie_521",
+   "product": "Betty Crocker cookie brownie mix, 521 g",
+   "size": "521 g",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_oreo_385",
+   "product": "Betty Crocker Oreo brownie mix, 385 g",
+   "size": "385 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_brownie_gf_454",
+   "product": "Betty Crocker gluten free chocolate brownie mix, 454 g",
+   "size": "454 g",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tabasco_sriracha_256",
+   "product": "Tabasco sriracha hot pepper sauce, 256 ml",
+   "size": "256 ml",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lkk_sriracha_mayo_445",
+   "product": "Lee Kum Kee sriracha mayo dressing, 445 ml",
+   "size": "445 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "firebarns_sriracha_250",
+   "product": "Fire Barns sriracha hot sauce, 250 ml",
+   "size": "250 ml",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "firebarns_sriracha_500",
+   "product": "Fire Barns sriracha, 500 ml",
+   "size": "500 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "firebarns_black_garlic_500",
+   "product": "Fire Barns sriracha, black garlic, 500 ml",
+   "size": "500 ml",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ushia_sriracha_300",
+   "product": "Ushia sriracha hot chili sauce, 300 ml",
+   "size": "300 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "twobite_iced_donuts",
+   "product": "two-bite iced donuts variety pack, 227 g",
+   "size": "227 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "moishes_coleslaw_454",
+   "product": "Moishes famous coleslaw, 454 g",
+   "size": "454 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kraft_coleslaw_dressing",
+   "product": "Kraft coleslaw dressing, 425 ml",
+   "size": "425 ml",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "renees_coleslaw_dressing",
+   "product": "Renée's all purpose coleslaw dressing, 355 ml",
+   "size": "355 ml",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tide_pods_spring_76",
+   "product": "Tide PODS laundry pacs, Spring Meadow, 76 count",
+   "size": "76 count",
+   "price": 28.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tide_pods_free_76",
+   "product": "Tide PODS Free & Gentle laundry pacs, 76 count",
+   "size": "76 count",
+   "price": 28.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tide_pods_orig_76",
+   "product": "Tide PODS laundry pacs, original, 76 count",
+   "size": "76 count",
+   "price": 28.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gain_flings_moon_76",
+   "product": "Gain Flings laundry pacs, Moonlight Breeze, 76 count",
+   "size": "76 count",
+   "price": 27.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beyond_burger_6",
+   "product": "Beyond Burger plant-based patties, 6 count, 678 g",
+   "size": "678 g",
+   "price": 23.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beyond_burger_2",
+   "product": "Beyond Burger plant-based patties, 2 count, 226 g",
+   "size": "226 g",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "impossible_burger_340",
+   "product": "Impossible plant-based burger, 340 g",
+   "size": "340 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "big_mountain_orig_400",
+   "product": "Big Mountain original veggie patties, 400 g",
+   "size": "400 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ah_baking_soda_2kg",
+   "product": "Arm & Hammer baking soda, 2 kg",
+   "size": "2 kg",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "fleisch_baking_soda_400",
+   "product": "Fleischmann's baking soda, 400 g",
+   "size": "400 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bobs_baking_soda_454",
+   "product": "Bob's Red Mill baking soda, 454 g",
+   "size": "454 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_syrup_orig",
+   "product": "Pearl Milling Company syrup, original, 710 ml",
+   "size": "710 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_syrup_butter",
+   "product": "Pearl Milling Company syrup, butter, 710 ml",
+   "size": "710 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pearl_syrup_lite",
+   "product": "Pearl Milling Company syrup, lite, 710 ml",
+   "size": "710 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "purell_pump_236",
+   "product": "Purell Advanced hand sanitizer pump, 236 ml",
+   "size": "236 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "purell_aloe_236",
+   "product": "Purell Advanced hand sanitizer with aloe, 236 ml",
+   "size": "236 ml",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_noflip_600",
+   "product": "McCain 9 Minute No Flip potato patties, 600 g",
+   "size": "600 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_noflip_herb_600",
+   "product": "McCain 9 Minute No Flip savoury herb potato patties, 600 g",
+   "size": "600 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_homefries_650",
+   "product": "McCain homefries, 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_savoury_homefries_650",
+   "product": "McCain savoury homefries, 650 g",
+   "size": "650 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_diced_800",
+   "product": "McCain diced hashbrowns, 800 g",
+   "size": "800 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_hashbrown_600",
+   "product": "Cavendish Farms All-Day Breakfast classic hash brown patties, 600 g",
+   "size": "600 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_hashbrown_12",
+   "product": "Cavendish Farms All-Day Breakfast classic hash brown patties, 1.2 kg",
+   "size": "1.2 kg",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_hashbrown_onion_600",
+   "product": "Cavendish Farms All-Day Breakfast onion hash brown patties, 600 g",
+   "size": "600 g",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_hashbrown_club",
+   "product": "Cavendish Farms classic hash brown patties, club pack, 2.25 kg",
+   "size": "2.25 kg",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cav_mini_hashbrowns_625",
+   "product": "Cavendish Farms Quick Crisp mini hash brown patties, 625 g",
+   "size": "625 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinet_lunch_125",
+   "product": "Royal Chinet luncheon plates, 125 count",
+   "size": "125 count",
+   "price": 23.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinet_lunch_40",
+   "product": "Royal Chinet luncheon plates, 40 count",
+   "size": "40 count",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinet_dinner_40",
+   "product": "Royal Chinet dinner plates, 40 count",
+   "size": "40 count",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinet_dinner_125",
+   "product": "Royal Chinet dinner plates, 10.38 inch, 125 count",
+   "size": "125 count",
+   "price": 31.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinet_dessert_40",
+   "product": "Royal Chinet dessert plates, 40 count",
+   "size": "40 count",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oralb_satin_2pk",
+   "product": "Oral-B Satin dental floss, mint, 2 pack (50 m each)",
+   "size": "2 pack (50 m each)",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oralb_satin_complete_50",
+   "product": "Oral-B Pro-Health Complete SatinFloss, mint, 50 m",
+   "size": "50 m",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oralb_essential_50",
+   "product": "Oral-B EssentialFloss dental floss, 50 m",
+   "size": "50 m",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chapmans_lolly_fruity_28",
+   "product": "Chapman's Lil Lolly ice bars, fruity",
+   "size": "28 x 50 ml",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chapmans_lolly_triple_28",
+   "product": "Chapman's Lil Lolly ice bars, triple treat",
+   "size": "28 x 50 ml",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "popsicle_firecracker_18",
+   "product": "Popsicle Firecracker ice pops",
+   "size": "18 x 50 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "popsicle_ocg_18",
+   "product": "Popsicle ice pops, orange, cherry, grape",
+   "size": "18 pops",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "delmonte_strawberry_bars_10",
+   "product": "Del Monte strawberry frozen fruit bars",
+   "size": "10 x 50 ml",
+   "price": 8.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "id_hazelnut_946",
+   "product": "International Delight coffee creamer, hazelnut",
+   "size": "946 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "id_peppermint_mocha_946",
+   "product": "International Delight coffee creamer, peppermint mocha",
+   "size": "946 ml",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "id_cookie_dough_946",
+   "product": "International Delight coffee creamer, chocolate chip cookie dough",
+   "size": "946 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_almond_creamer_vanilla",
+   "product": "Silk almond coffee creamer, vanilla",
+   "size": "890 ml",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "silk_oat_cinnamon_cake_450",
+   "product": "Silk oat coffee creamer, cinnamon coffee cake",
+   "size": "450 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "paperchef_cups_60",
+   "product": "PaperChef parchment baking cups, large",
+   "size": "60 pack",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "fancy_feast_gravy_12",
+   "product": "Fancy Feast Gravy Lovers wet cat food variety pack, 12 cans",
+   "size": "12 x 85 g",
+   "price": 13.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_vanilla",
+   "product": "iÖGO Nanö vanilla drinkable yogurt",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_raspberry",
+   "product": "iÖGO Nanö raspberry drinkable yogurt",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_peach",
+   "product": "iÖGO Nanö peach drinkable yogurt",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_banana",
+   "product": "iÖGO Nanö banana drinkable yogurt",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_lf_sb",
+   "product": "iÖGO Nanö lactose-free drinkable yogurt, strawberry-banana",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "iogo_nano_lf_vanilla",
+   "product": "iÖGO Nanö lactose-free drinkable yogurt, vanilla",
+   "size": "6 x 93 ml",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "yop_12_straw_van",
+   "product": "Yoplait YOP drinkable yogurt, strawberry and vanilla",
+   "size": "12 x 200 ml",
+   "price": 14.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "allens_cleaning_vinegar_25",
+   "product": "Allen's double strength cleaning vinegar",
+   "size": "2.5 L",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_berry_blue_85",
+   "product": "Jell-O jelly powder, berry blue",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_strawberry_85",
+   "product": "Jell-O jelly powder, strawberry",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_orange_85",
+   "product": "Jell-O jelly powder, orange",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_lime_85",
+   "product": "Jell-O jelly powder, lime",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_raspberry_85",
+   "product": "Jell-O jelly powder, raspberry",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_cherry_85",
+   "product": "Jell-O jelly powder, cherry",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_lemon_85",
+   "product": "Jell-O jelly powder, lemon",
+   "size": "85 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_light_cherry",
+   "product": "Jell-O sugar-free jelly powder, cherry",
+   "size": "11.2 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_light_strawberry",
+   "product": "Jell-O sugar-free jelly powder, strawberry",
+   "size": "10.1 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_light_raspberry",
+   "product": "Jell-O sugar-free jelly powder, raspberry",
+   "size": "10 g",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sp_juicy_gels_rasp",
+   "product": "Snack Pack Juicy Gels, raspberry and mixed berry",
+   "size": "4 x 99 g",
+   "price": 3.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_cups_strawberry_nsa",
+   "product": "Jell-O no sugar added gel snack cups, strawberry",
+   "size": "4 x 89 g",
+   "price": 4.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "fleischmanns_cornstarch_454",
+   "product": "Fleischmann's corn starch",
+   "size": "454 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "honey_maid_400",
+   "product": "Christie Honey Maid graham wafers",
+   "size": "400 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "teddy_grahams_200",
+   "product": "Christie Teddy Grahams cookies, honey",
+   "size": "200 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "annies_bunny_grahams_213",
+   "product": "Annie's honey bunny graham snacks",
+   "size": "213 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "goldfish_graham_vanilla_180",
+   "product": "Goldfish graham snacks, vanilla cupcake",
+   "size": "180 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "goldfish_graham_snoopy_170",
+   "product": "Goldfish graham snacks, Snoopy peppermint cocoa",
+   "size": "170 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jetpuffed_400",
+   "product": "Jet-Puffed marshmallows",
+   "size": "400 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jetpuffed_mini_400",
+   "product": "Jet-Puffed mini marshmallows",
+   "size": "400 g",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jetpuffed_fruit_250",
+   "product": "Jet-Puffed fruit flavoured mini marshmallows",
+   "size": "250 g",
+   "price": 4.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dandies_mini_283",
+   "product": "Dandies vanilla mini marshmallows (vegan)",
+   "size": "283 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "giuseppe_pep_720",
+   "product": "Dr. Oetker Giuseppe rising crust pizza, pepperoni",
+   "size": "720 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gg_niblets_341",
+   "product": "Green Giant Niblets whole kernel corn",
+   "size": "341 ml",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gg_peaches_cream_341",
+   "product": "Green Giant peaches & cream corn",
+   "size": "341 ml",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gg_niblets_less_salt_341",
+   "product": "Green Giant Niblets corn, less salt",
+   "size": "341 ml",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gg_cream_corn_398",
+   "product": "Green Giant cream style corn",
+   "size": "398 ml",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "delmonte_corn_mexican_398",
+   "product": "Del Monte corn medley, Mexican style",
+   "size": "398 ml",
+   "price": 3.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "delmonte_corn_southwest_398",
+   "product": "Del Monte corn medley, Southwest style",
+   "size": "398 ml",
+   "price": 3.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_pudding_vanilla_102",
+   "product": "Jell-O instant pudding mix, vanilla",
+   "size": "102 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_pudding_choc_113",
+   "product": "Jell-O instant pudding mix, chocolate",
+   "size": "113 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_pudding_ff_choc_40",
+   "product": "Jell-O fat free instant pudding mix, chocolate",
+   "size": "40 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_pudding_butterscotch_99",
+   "product": "Jell-O instant pudding mix, butterscotch",
+   "size": "99 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jello_pudding_choc_170",
+   "product": "Jell-O instant pudding mix, chocolate, value size",
+   "size": "170 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "temptations_mixups_ccc_180",
+   "product": "Temptations Mix-Ups cat treats, chicken, catnip & cheddar",
+   "size": "180 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "temptations_chicken_180",
+   "product": "Temptations cat treats, tasty chicken",
+   "size": "180 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "temptations_mixups_ccc_454",
+   "product": "Temptations Mix-Ups cat treats, chicken, catnip & cheddar, big tub",
+   "size": "454 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "temptations_seafood_454",
+   "product": "Temptations cat treats, seafood medley, big tub",
+   "size": "454 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stovetop_turkey_120",
+   "product": "Stove Top turkey stuffing mix",
+   "size": "120 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stovetop_chicken_ls_120",
+   "product": "Stove Top chicken stuffing mix, low sodium",
+   "size": "120 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "villa_stuffing_croutons_567",
+   "product": "Villa Di Manno stuffing croutons",
+   "size": "567 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "butterball_stuffing_900",
+   "product": "Butterball frozen homestyle stuffing",
+   "size": "900 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotchbrite_dishwand",
+   "product": "Scotch-Brite heavy duty dishwand",
+   "size": "1 brush",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_pork_24",
+   "product": "Club House gravy mix, pork",
+   "size": "24 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_gravy_mushroom_21",
+   "product": "Club House gravy mix, mushroom",
+   "size": "21 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ch_au_jus_21",
+   "product": "Club House au jus dipping sauce mix",
+   "size": "21 g",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "twinkle_food_colour_40",
+   "product": "Twinkle food colour, 4 pack",
+   "size": "4 x 10 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "twinkle_neon_colour_40",
+   "product": "Twinkle neon food colour, 4 pack",
+   "size": "4 x 10 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "watkins_food_colour_4",
+   "product": "Watkins assorted food colouring, 4 pack",
+   "size": "4 bottles",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "drumstick_vanilla_caramel_4",
+   "product": "Nestle Drumstick cones, vanilla caramel",
+   "size": "4 x 140 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chapmans_super_cone_8",
+   "product": "Chapman's Super Cone, chocolate and vanilla with caramel centre",
+   "size": "8 x 120 ml",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cheemo_harvest_white_815",
+   "product": "Cheemo Heritage perogies, aged white cheddar",
+   "size": "815 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cheemo_variety_2kg",
+   "product": "Cheemo perogies, variety pack",
+   "size": "2 kg",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cheemo_potato_onion_907",
+   "product": "Cheemo potato & onion perogies",
+   "size": "907 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_mash_butter_herb_215",
+   "product": "Betty Crocker butter & herb mashed potatoes",
+   "size": "215 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_mash_garlic_215",
+   "product": "Betty Crocker roasted garlic mashed potatoes",
+   "size": "215 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bc_mash_homestyle_180",
+   "product": "Betty Crocker homestyle mashed potatoes",
+   "size": "180 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "idahoan_buttery_113",
+   "product": "Idahoan buttery homestyle mashed potatoes",
+   "size": "113 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "idahoan_garlic_113",
+   "product": "Idahoan roasted garlic mashed potatoes",
+   "size": "113 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "idahoan_butter_herb_113",
+   "product": "Idahoan butter & herb mashed potatoes",
+   "size": "113 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_skillet_gnocchi_700",
+   "product": "Olivieri skillet gnocchi",
+   "size": "700 g",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_classic_skillet_300",
+   "product": "Olivieri classic potato skillet gnocchi",
+   "size": "300 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_cheese_skillet_280",
+   "product": "Olivieri cheese filled skillet gnocchi",
+   "size": "280 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_potato_gnocchi_350",
+   "product": "Olivieri potato gnocchi",
+   "size": "350 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_pesto_mozz_280",
+   "product": "Olivieri basil pesto & mozzarella skillet gnocchi",
+   "size": "280 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_tomato_mozz_280",
+   "product": "Olivieri tomato mozzarella skillet gnocchi",
+   "size": "280 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pp_pep_bacon_760",
+   "product": "Pizza Pops, pepperoni & bacon, 8 pack",
+   "size": "760 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pp_pepperoni_30",
+   "product": "Pizza Pops, pepperoni, 30 pack",
+   "size": "2.85 kg",
+   "price": 25.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_pockets_pep_6",
+   "product": "McCain Pizza Pockets, pepperoni, 6 pack",
+   "size": "600 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_pockets_3cheese_6",
+   "product": "McCain Pizza Pockets, three cheese, 6 pack",
+   "size": "600 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_pockets_pep_12",
+   "product": "McCain Pizza Pockets, pepperoni, 12 pack",
+   "size": "1.2 kg",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccain_pockets_3cheese_12",
+   "product": "McCain Pizza Pockets, three cheese, 12 pack",
+   "size": "1.2 kg",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_bk_sausage_288",
+   "product": "Schneiders sausage breakfast sandwiches, 2 pack",
+   "size": "288 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_bk_bacon_232",
+   "product": "Schneiders bacon breakfast sandwiches, 2 pack",
+   "size": "232 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sch_bk_bacon_croissant_204",
+   "product": "Schneiders bacon croissant breakfast sandwiches, 2 pack",
+   "size": "204 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casbah_pearl_couscous_180",
+   "product": "Casbah pearl couscous",
+   "size": "180 g",
+   "price": 4.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casbah_garlic_couscous_198",
+   "product": "Casbah couscous, roasted garlic & olive oil",
+   "size": "198 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casbah_couscous_340",
+   "product": "Casbah couscous, original",
+   "size": "340 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clic_couscous_907",
+   "product": "Clic medium couscous",
+   "size": "907 g",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_rice_noodles_300",
+   "product": "Blue Dragon rice noodles",
+   "size": "300 g",
+   "price": 4.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "unico_tomato_paste_156",
+   "product": "Unico tomato paste",
+   "size": "156 ml",
+   "price": 1.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "hunts_tomato_paste_156",
+   "product": "Hunt's tomato paste",
+   "size": "156 ml",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mccormick_alfredo_30",
+   "product": "McCormick Alfredo sauce mix",
+   "size": "30 g",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olivieri_alfredo_300",
+   "product": "Olivieri classic Alfredo sauce",
+   "size": "300 ml",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cheetos_puffs_260",
+   "product": "Cheetos Puffs",
+   "size": "260 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cheetos_puffs_410",
+   "product": "Cheetos Puffs, value size",
+   "size": "410 g",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "angies_wc_puffs_170",
+   "product": "Angie's Boom Chicka Pop white cheddar puffs",
+   "size": "170 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kisses_candy_cane_180",
+   "product": "Hershey's Kisses candy cane",
+   "size": "180 g",
+   "price": 6.99,
    "regular": null,
    "unit": "each",
    "match": "exact",

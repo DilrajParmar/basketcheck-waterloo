@@ -5,7 +5,7 @@
 BasketCheck lets students in Waterloo Region build a grocery cart once and see what it costs at six grocery chains, along with how long the trip takes from their residence or address.
 
 ## What it does
-- Compares 1,728 grocery items across No Frills, Walmart, Your Independent Grocer, Zehrs, Sobeys and Real Canadian Superstore (31 stores)
+- Compares 3,026 grocery items across No Frills, Walmart, Your Independent Grocer, Zehrs, Sobeys and Real Canadian Superstore (31 stores)
 - Like for like only: an item counts at a store only if that store sells the same brand in the same size
 - Itemized receipt for each store, with sale prices marked, 13% HST on taxable items and the total
 - Ranks stores by lowest price, shortest trip, or a recommended balance of both
@@ -14,7 +14,7 @@ BasketCheck lets students in Waterloo Region build a grocery cart once and see w
 - Works on phones and computers; no account needed, and carts stay in your own browser
 
 ## How the prices stay current
-Prices are read from each chain's own website. Every week the prices most likely to have changed (sale prices first) are checked again, and each rechecked price keeps its source link and the date it was checked. Prices in this version were checked Oct 20 to Nov 25, 2026.
+Prices are read from each chain's own website. Every week the prices most likely to have changed (sale prices first) are checked again, and each rechecked price keeps its source link and the date it was checked. Prices in this version were checked Oct 20 to Dec 16, 2026.
 
 ## Built with
 - Plain HTML, CSS and JavaScript: no framework, no server, no build step for the site
@@ -32,6 +32,14 @@ node scripts/browser-tests.js
 
 ## Run it locally
 Open `index.html` in a browser. In VS Code, the recommended **Live Server** extension reloads the page as you edit (right-click `index.html`, **Open with Live Server**).
+
+You can also serve the site from the project folder with Python 3.
+
+```sh
+python3 -m http.server --bind 127.0.0.1 8000
+```
+
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) while the server is running.
 
 ## Project layout
 ```
