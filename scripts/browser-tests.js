@@ -85,14 +85,14 @@ async function checkReceipts(p, tag){
   await p.selectOption('#shopSort','aisle');
   // add / step / remove an each item and a per-kg item
   const qv = id => p.$eval(`#grid input[data-q="${id}"]`, e=>e.value);
-  const typeQ = async (sel, v) => { await p.click(sel); await p.keyboard.press('Control+A'); await p.keyboard.type(String(v)); await p.keyboard.press('Enter'); await p.waitForTimeout(30); };
+  const typeQ = async (sel, v) => { await p.click(sel); await p.keyboard.press('ControlOrMeta+A'); await p.keyboard.type(String(v)); await p.keyboard.press('Enter'); await p.waitForTimeout(30); };
   await p.fill('#q','lemon'); await p.click('#grid .card .foot button'); ok(await qv('lemon')==='1' && (await p.textContent('#grid .card .foot')).includes('in cart'), 'lemon add');
   await p.click('#grid [data-i="lemon"]'); ok(await qv('lemon')==='2', 'lemon +');
   await typeQ('#grid input[data-q="lemon"]', 12); ok(await qv('lemon')==='12' && await cartOf(p,'lemon')===12, 'type 12 lemons');
   await p.click('#grid [data-i="lemon"]'); ok(await qv('lemon')==='13', '+ after typing');
   await typeQ('#grid input[data-q="lemon"]', 2.6); ok(await qv('lemon')==='3', 'each items round to whole: '+await qv('lemon'));
   await typeQ('#grid input[data-q="lemon"]', 500); ok(await qv('lemon')==='99', 'capped at 99');
-  await p.click('#grid input[data-q="lemon"]'); await p.keyboard.press('Control+A'); await p.keyboard.type('5'); await p.keyboard.press('Escape'); await p.waitForTimeout(30); ok(await cartOf(p,'lemon')===99, 'Escape cancels typing');
+  await p.click('#grid input[data-q="lemon"]'); await p.keyboard.press('ControlOrMeta+A'); await p.keyboard.type('5'); await p.keyboard.press('Escape'); await p.waitForTimeout(30); ok(await cartOf(p,'lemon')===99, 'Escape cancels typing');
   await p.fill('#grid input[data-q="lemon"]','7'); await p.click('#q'); await p.waitForTimeout(30); ok(await cartOf(p,'lemon')===7, 'clicking away keeps typed amount');
   await p.fill('#grid input[data-q="lemon"]','20'); await p.click('#grid [data-i="lemon"]'); await p.waitForTimeout(30); ok(await qv('lemon')==='21', 'type then press + right away: '+await qv('lemon'));
   await typeQ('#grid input[data-q="lemon"]', 0); ok((await p.textContent('#grid .card .foot')).includes('Add'), 'typing 0 removes');
@@ -273,14 +273,14 @@ async function checkReceipts(p, tag){
   { const p2=await p.context().newPage(); await p2.goto(URL+'#checkout'); await p2.waitForTimeout(150); ok(!(await p2.textContent('#resSub')).includes('75 King'), 'address forgotten on a fresh open'); await p2.close(); }
   mode='one'; await p.fill('#addr','75 King St S Waterloo'); await p.press('#addr','Enter'); await p.waitForTimeout(450);
   ok((await p.textContent('#resSub')).includes('Waterloo') && await p.isHidden('#addrList'), 'Enter with a single match picks it');
-  mode='none'; await p.click('#addr'); await p.keyboard.press('Control+A'); await p.keyboard.type('zzzz', {delay:10}); await p.waitForTimeout(450);
+  mode='none'; await p.click('#addr'); await p.keyboard.press('ControlOrMeta+A'); await p.keyboard.type('zzzz', {delay:10}); await p.waitForTimeout(450);
   ok(/No matches/.test(await p.textContent('#addrList')), 'no-match note while typing');
   await p.press('#addr','Enter'); await p.waitForTimeout(300); ok(/No address in Waterloo Region/.test(await p.textContent('#addrMsg')), 'no match message');
-  mode='fail'; await p.click('#addr'); await p.keyboard.press('Control+A'); await p.keyboard.type('1 Main St', {delay:10}); await p.waitForTimeout(450);
+  mode='fail'; await p.click('#addr'); await p.keyboard.press('ControlOrMeta+A'); await p.keyboard.type('1 Main St', {delay:10}); await p.waitForTimeout(450);
   ok(/isn't available/.test(await p.textContent('#addrList')), 'search down note while typing');
   await p.press('#addr','Enter'); await p.waitForTimeout(300); ok(/isn't available/.test(await p.textContent('#addrMsg')), 'geocoder down message');
   ok((await p.textContent('#resSub')).includes('75 King Street South'), 'failed lookup keeps old start');
-  mode='many'; await p.click('#addr'); await p.keyboard.press('Control+A'); await p.keyboard.type('75 King', {delay:10}); await p.waitForTimeout(450); mode='one'; await p.keyboard.type(' S Waterloo'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
+  mode='many'; await p.click('#addr'); await p.keyboard.press('ControlOrMeta+A'); await p.keyboard.type('75 King', {delay:10}); await p.waitForTimeout(450); mode='one'; await p.keyboard.type(' S Waterloo'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
   ok(p.lastQ==='75 King S Waterloo' && (await p.textContent('#resSub')).includes('75 King Street South'), 'fast Enter searches the new text, not the old list');
   mode='many'; await p.fill('#addr','75 King'); await p.waitForTimeout(450); await p.keyboard.press('ArrowDown'); await p.press('#addr','Enter'); await p.waitForTimeout(100);
   ok((await p.textContent('#resSub')).includes('Kitchener'), 'Enter picks highlighted suggestion');
