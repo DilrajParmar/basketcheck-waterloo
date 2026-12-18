@@ -33,6 +33,14 @@ node scripts/browser-tests.js
 ## Run it locally
 Open `index.html` in a browser. In VS Code, the recommended **Live Server** extension reloads the page as you edit (right-click `index.html`, **Open with Live Server**).
 
+You can also serve the site from the project folder with Python 3.
+
+```sh
+python3 -m http.server --bind 127.0.0.1 8000
+```
+
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) while the server is running.
+
 ## Project layout
 ```
 index.html               page markup (Welcome, Shop, Checkout, Help)
