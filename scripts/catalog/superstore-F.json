@@ -25981,6 +25981,7126 @@
    "unit": "each",
    "match": "exact",
    "note": ""
+  },
+  {
+   "id": "cav_hashbrown_onion_600",
+   "product": "Cavendish Farms All-Day Breakfast onion hash brown patties",
+   "size": "600 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lays_sco",
+   "product": "Lay's sour cream & onion chips",
+   "size": "220 g",
+   "price": 2.75,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "maxwell_breakfast",
+   "product": "Maxwell House Breakfast Blend ground coffee",
+   "size": "900 g",
+   "price": 15.99,
+   "regular": 18.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kj_leek_pork",
+   "product": "KJ leek & pork dumplings",
+   "size": "380 g",
+   "price": 2.88,
+   "regular": 3.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bibigo_chicken_veg",
+   "product": "Bibigo steamed dumplings, chicken & vegetable",
+   "size": "187 g",
+   "price": 3.99,
+   "regular": 4.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "zucchini_green_perkg",
+   "product": "Zucchini, green",
+   "size": "per kg",
+   "price": 7.69,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "grey_zucchini_perkg",
+   "product": "Grey zucchini",
+   "size": "per kg",
+   "price": 7.69,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "acorn_squash_perkg",
+   "product": "Acorn squash",
+   "size": "per kg",
+   "price": 5.51,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "butternut_squash_perkg",
+   "product": "Butternut squash",
+   "size": "per kg",
+   "price": 4.39,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "opo_squash_perkg",
+   "product": "Opo squash",
+   "size": "per kg",
+   "price": 6.59,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chinese_long_beans_perkg",
+   "product": "Chinese long beans",
+   "size": "per kg",
+   "price": 15.41,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "okra_perkg",
+   "product": "Okra",
+   "size": "per kg",
+   "price": 8.82,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_cabbage_perkg",
+   "product": "Green cabbage",
+   "size": "per kg",
+   "price": 2.2,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "red_cabbage_perkg",
+   "product": "Red cabbage",
+   "size": "per kg",
+   "price": 3.28,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "taiwanese_flat_cabbage_perkg",
+   "product": "Taiwanese flat cabbage",
+   "size": "per kg",
+   "price": 3.95,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "napa_cabbage_perkg",
+   "product": "Napa cabbage",
+   "size": "per kg",
+   "price": 4.39,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "savoy_cabbage_perkg",
+   "product": "Savoy cabbage",
+   "size": "per kg",
+   "price": 4.39,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "baby_napa_cabbage_perkg",
+   "product": "Baby napa cabbage",
+   "size": "per kg",
+   "price": 6.15,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rutabaga_turnip_perkg",
+   "product": "Rutabaga (turnip)",
+   "size": "per kg",
+   "price": 2.62,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brussels_sprouts_perkg",
+   "product": "Brussels sprouts",
+   "size": "per kg",
+   "price": 6.61,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "artichoke_large_1each",
+   "product": "Artichoke, large",
+   "size": "1 each",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "fennel_1each",
+   "product": "Fennel",
+   "size": "1 each",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "red_swiss_chard_1bunch",
+   "product": "Red Swiss chard",
+   "size": "1 bunch",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_swiss_chard_1bunch",
+   "product": "Green Swiss chard",
+   "size": "1 bunch",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "asparagus_green_1bunch",
+   "product": "Asparagus, green",
+   "size": "1 bunch",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kale_bunch_1bunch",
+   "product": "Kale, bunch",
+   "size": "1 bunch",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_green_kale_1each",
+   "product": "Organic green kale",
+   "size": "1 each",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chopped_kale_230g",
+   "product": "Chopped kale",
+   "size": "230 g",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_chopped_kale_fresh_500g",
+   "product": "PC chopped kale, fresh",
+   "size": "500 g",
+   "price": 3.0,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_kale_slaw_340g",
+   "product": "PC kale slaw",
+   "size": "340 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eat_smart_sweet_kale_salad_kit_340g",
+   "product": "Eat Smart sweet kale salad kit",
+   "size": "340 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "taylor_farms_thai_chili_mango_chopped_salad_kit_319g",
+   "product": "Taylor Farms Thai Chili Mango chopped salad kit",
+   "size": "319 g",
+   "price": 3.99,
+   "regular": 6.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eggplant_purple_perkg",
+   "product": "Eggplant, purple",
+   "size": "per kg",
+   "price": 6.61,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "long_eggplant_perkg",
+   "product": "Long eggplant",
+   "size": "per kg",
+   "price": 6.61,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "indian_eggplant_perkg",
+   "product": "Indian eggplant",
+   "size": "per kg",
+   "price": 8.8,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "baby_eggplant_perkg",
+   "product": "Baby eggplant",
+   "size": "per kg",
+   "price": 11.0,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_naturally_imperfect_long_eggplants_907g",
+   "product": "No Name Naturally Imperfect long eggplants",
+   "size": "907 g",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "french_beans_400g",
+   "product": "French beans",
+   "size": "400 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "french_beans_large_bag_680g",
+   "product": "French beans, large bag",
+   "size": "680 g",
+   "price": 9.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_french_beans_350g",
+   "product": "Organic French beans",
+   "size": "350 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_beans_trimmed_380g",
+   "product": "Green beans, trimmed",
+   "size": "380 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_beans_loose_perkg",
+   "product": "Green beans, loose",
+   "size": "per kg",
+   "price": 11.0,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_green_beans_fresh_340g",
+   "product": "PC green beans, fresh",
+   "size": "340 g",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_celery_hearts_2pack",
+   "product": "PC Organics celery hearts",
+   "size": "2 pack",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "celery_hearts_2pack",
+   "product": "Celery hearts",
+   "size": "2 pack",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "celery_1each",
+   "product": "Celery",
+   "size": "1 each",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "duda_celery_sticks_454g",
+   "product": "Duda celery sticks",
+   "size": "454 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "celery_root_perkg",
+   "product": "Celery root",
+   "size": "per kg",
+   "price": 4.39,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "veggie_platter_small_741g",
+   "product": "Veggie platter, small",
+   "size": "741 g",
+   "price": 15.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "veggie_platter_large_13kg",
+   "product": "Veggie platter, large",
+   "size": "1.3 kg",
+   "price": 20.0,
+   "regular": 24.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "leeks_1bunch",
+   "product": "Leeks",
+   "size": "1 bunch",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_leeks_1bunch",
+   "product": "Organic leeks",
+   "size": "1 bunch",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kiwi_1each",
+   "product": "Kiwi",
+   "size": "1 each",
+   "price": 1.25,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sungold_golden_kiwi_454g",
+   "product": "Sungold golden kiwi",
+   "size": "454 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "farmers_market_kiwis_2_lb_908g",
+   "product": "Farmer's Market kiwis, 2 lb",
+   "size": "908 g",
+   "price": 10.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_green_kiwi_454g",
+   "product": "Organic green kiwi",
+   "size": "454 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mini_seedless_watermelon_1each",
+   "product": "Mini seedless watermelon",
+   "size": "1 each",
+   "price": 7.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "seedless_watermelon_1each",
+   "product": "Seedless watermelon",
+   "size": "1 each",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "honeydew_melon_1each",
+   "product": "Honeydew melon",
+   "size": "1 each",
+   "price": 7.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "santa_claus_melon_1each",
+   "product": "Santa Claus melon",
+   "size": "1 each",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cock_brand_fish_sauce_200ml",
+   "product": "Cock Brand fish sauce",
+   "size": "200 ml",
+   "price": 2.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_fish_sauce_150ml",
+   "product": "Blue Dragon fish sauce",
+   "size": "150 ml",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "squid_brand_fish_sauce_725ml",
+   "product": "Squid Brand fish sauce",
+   "size": "725 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cock_brand_fish_sauce_large_700ml",
+   "product": "Cock Brand fish sauce, large",
+   "size": "700 ml",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "thai_kitchen_fish_sauce_200ml",
+   "product": "Thai Kitchen fish sauce",
+   "size": "200 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "three_crabs_fish_sauce_682ml",
+   "product": "Three Crabs fish sauce",
+   "size": "682 ml",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bragg_liquid_soy_seasoning_473ml",
+   "product": "Bragg liquid soy seasoning",
+   "size": "473 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_panda_oyster_sauce_510ml",
+   "product": "Lee Kum Kee Panda oyster sauce",
+   "size": "510 ml",
+   "price": 4.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_oyster_sauce_150ml",
+   "product": "Blue Dragon oyster sauce",
+   "size": "150 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_panda_oyster_sauce_large_907g",
+   "product": "Lee Kum Kee Panda oyster sauce, large",
+   "size": "907 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_premium_oyster_sauce_510g",
+   "product": "Lee Kum Kee premium oyster sauce",
+   "size": "510 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_original_stir_fry_sauce_445ml",
+   "product": "Lee Kum Kee original stir-fry sauce",
+   "size": "445 ml",
+   "price": 4.99,
+   "regular": 5.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_hoisin_sauce_squeeze_bottle_445ml",
+   "product": "Lee Kum Kee hoisin sauce, squeeze bottle",
+   "size": "445 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "heinz_tartar_sauce_354ml",
+   "product": "Heinz tartar sauce",
+   "size": "354 ml",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_tartar_sauce_250ml",
+   "product": "PC tartar sauce",
+   "size": "250 ml",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_mild_seafood_sauce_250ml",
+   "product": "PC mild seafood sauce",
+   "size": "250 ml",
+   "price": 2.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_tangy_seafood_sauce_250ml",
+   "product": "PC tangy seafood sauce",
+   "size": "250 ml",
+   "price": 2.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_sesame_oil_185ml",
+   "product": "PC sesame oil",
+   "size": "185 ml",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "foreway_sesame_oil_370ml",
+   "product": "Foreway sesame oil",
+   "size": "370 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kadoya_sesame_oil_327ml",
+   "product": "Kadoya sesame oil",
+   "size": "327 ml",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_pure_sesame_oil_445ml",
+   "product": "Lee Kum Kee pure sesame oil",
+   "size": "445 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_stir_fry_oil_185ml",
+   "product": "PC stir-fry oil",
+   "size": "185 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_spicy_stir_fry_oil_185ml",
+   "product": "PC spicy stir-fry oil",
+   "size": "185 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_sesame_oil_150ml",
+   "product": "Blue Dragon sesame oil",
+   "size": "150 ml",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_black_sesame_oil_207ml",
+   "product": "Lee Kum Kee black sesame oil",
+   "size": "207 ml",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "spectrum_sesame_oil_473ml",
+   "product": "Spectrum sesame oil",
+   "size": "473 ml",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_extra_virgin_avocado_oil_500ml",
+   "product": "PC extra virgin avocado oil",
+   "size": "500 ml",
+   "price": 15.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chosen_foods_avocado_oil_750ml",
+   "product": "Chosen Foods avocado oil",
+   "size": "750 ml",
+   "price": 19.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chosen_foods_avocado_oil_small_250ml",
+   "product": "Chosen Foods avocado oil, small",
+   "size": "250 ml",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chosen_foods_avocado_oil_large_125l",
+   "product": "Chosen Foods avocado oil, large",
+   "size": "1.25 L",
+   "price": 27.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chosen_foods_avocado_oil_cooking_spray_134g",
+   "product": "Chosen Foods avocado oil cooking spray",
+   "size": "134 g",
+   "price": 8.0,
+   "regular": 8.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chosen_foods_avocado_oil_cooking_spray_large_383g",
+   "product": "Chosen Foods avocado oil cooking spray, large",
+   "size": "383 g",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_avocado_oil_spray_120ml",
+   "product": "PC avocado oil spray",
+   "size": "120 ml",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pam_avocado_oil_cooking_spray_141g",
+   "product": "Pam avocado oil cooking spray",
+   "size": "141 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_slivered_almonds_100g",
+   "product": "No Name slivered almonds",
+   "size": "100 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_sliced_blanched_almonds_100g",
+   "product": "No Name sliced blanched almonds",
+   "size": "100 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_sliced_blanched_almonds_large_400g",
+   "product": "No Name sliced blanched almonds, large",
+   "size": "400 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_avocado_oil_margarine_800g",
+   "product": "Becel avocado oil margarine",
+   "size": "800 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_avocado_oil_margarine_small_400g",
+   "product": "Becel avocado oil margarine, small",
+   "size": "400 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_olive_oil_margarine_800g",
+   "product": "Becel olive oil margarine",
+   "size": "800 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_olive_oil_margarine_small_400g",
+   "product": "Becel olive oil margarine, small",
+   "size": "400 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_feta_cheese_200g",
+   "product": "Saputo feta cheese",
+   "size": "200 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_feta_cheese_200g",
+   "product": "Tre Stelle feta cheese",
+   "size": "200 g",
+   "price": 6.0,
+   "regular": 7.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_finely_crumbled_feta_300g",
+   "product": "PC finely crumbled feta",
+   "size": "300 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_feta_cubes_200g",
+   "product": "Tre Stelle feta cubes",
+   "size": "200 g",
+   "price": 6.5,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_crumbled_goats_milk_feta_175g",
+   "product": "PC crumbled goat's milk feta",
+   "size": "175 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_feta_in_brine_400g",
+   "product": "PC feta in brine",
+   "size": "400 g",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_light_feta_in_brine_400g",
+   "product": "PC light feta in brine",
+   "size": "400 g",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_lactose_free_feta_200g",
+   "product": "Tre Stelle lactose-free feta",
+   "size": "200 g",
+   "price": 6.0,
+   "regular": 7.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_feta_twin_pack_280g",
+   "product": "Tre Stelle feta, twin pack",
+   "size": "280 g",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cracker_barrel_crumbled_feta_300g",
+   "product": "Cracker Barrel crumbled feta",
+   "size": "300 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "krinos_feta_cheese_400g",
+   "product": "Krinos feta cheese",
+   "size": "400 g",
+   "price": 13.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_traditional_feta_large_850g",
+   "product": "Tre Stelle traditional feta, large",
+   "size": "850 g",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "olympus_feta_cheese_1_kg_1kg",
+   "product": "Olympus feta cheese, 1 kg",
+   "size": "1 kg",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_pizza_mozzarella_400g",
+   "product": "No Name pizza mozzarella",
+   "size": "400 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_pizza_mozzarella_large_700g",
+   "product": "No Name pizza mozzarella, large",
+   "size": "700 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_pizza_mozzarella_small_200g",
+   "product": "No Name pizza mozzarella, small",
+   "size": "200 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_shredded_pizza_mozzarella_320g",
+   "product": "PC shredded pizza mozzarella",
+   "size": "320 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_shredded_mozzarella_club_size_900g",
+   "product": "No Name shredded mozzarella, club size",
+   "size": "900 g",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_mozzarellissima_mozzarella_500g",
+   "product": "Saputo Mozzarellissima mozzarella",
+   "size": "500 g",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_mozzarella_fresca_190g",
+   "product": "Saputo mozzarella fresca",
+   "size": "190 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tre_stelle_mozzarella_ball_340g",
+   "product": "Tre Stelle mozzarella ball",
+   "size": "340 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cracker_barrel_pizza_mozzarella_400g",
+   "product": "Cracker Barrel pizza mozzarella",
+   "size": "400 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cracker_barrel_shredded_mozzarella_320g",
+   "product": "Cracker Barrel shredded mozzarella",
+   "size": "320 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kraft_grated_parmesan_125g",
+   "product": "Kraft grated parmesan",
+   "size": "125 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kraft_grated_parmesan_large_500g",
+   "product": "Kraft grated parmesan, large",
+   "size": "500 g",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_shredded_parmesan_250g",
+   "product": "PC shredded parmesan",
+   "size": "250 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_very_fine_shredded_parmesan_140g",
+   "product": "Saputo very fine shredded parmesan",
+   "size": "140 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_parmesan_petals_large_300g",
+   "product": "Saputo parmesan petals, large",
+   "size": "300 g",
+   "price": 10.0,
+   "regular": 12.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "saputo_parmesan_petals_125g",
+   "product": "Saputo parmesan petals",
+   "size": "125 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kraft_100_shredded_parmesan_200g",
+   "product": "Kraft 100% shredded parmesan",
+   "size": "200 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "zerto_shredded_parmesan_140g",
+   "product": "Zerto shredded parmesan",
+   "size": "140 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_splendido_parmigiano_reggiano_24_months_250g",
+   "product": "PC Splendido Parmigiano Reggiano, 24 months",
+   "size": "250 g",
+   "price": 14.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_splendido_grana_padano_250g",
+   "product": "PC Splendido Grana Padano",
+   "size": "250 g",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gran_formaggio_italiano_hard_cheese_200g",
+   "product": "Gran Formaggio Italiano hard cheese",
+   "size": "200 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lean_ground_pork_450g",
+   "product": "Lean ground pork",
+   "size": "450 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_mild_italian_sausage_meat_375g",
+   "product": "Marcangelo mild Italian sausage meat",
+   "size": "375 g",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_hot_italian_sausage_meat_375g",
+   "product": "Marcangelo hot Italian sausage meat",
+   "size": "375 g",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "maple_leaf_ground_pork_sausage_meat_500g",
+   "product": "Maple Leaf ground pork sausage meat",
+   "size": "500 g",
+   "price": 6.99,
+   "regular": 8.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_italian_pork_meatballs_1kg",
+   "product": "Marcangelo Italian pork meatballs",
+   "size": "1 kg",
+   "price": 16.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lean_ground_beef_pork_450g",
+   "product": "Lean ground beef & pork",
+   "size": "450 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lean_ground_beef_pork_club_pack_perkg",
+   "product": "Lean ground beef & pork, club pack",
+   "size": "per kg",
+   "price": 17.61,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_pork_souvlaki_value_pack_640g",
+   "product": "Marcangelo pork souvlaki, value pack",
+   "size": "640 g",
+   "price": 12.0,
+   "regular": 14.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tc_foods_chinese_burgers_pork_green_onion_460g",
+   "product": "TC Foods Chinese burgers, pork & green onion",
+   "size": "460 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_whole_almonds_1_kg_1kg",
+   "product": "No Name whole almonds, 1 kg",
+   "size": "1 kg",
+   "price": 24.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_raw_almonds_large_907g",
+   "product": "PC raw almonds, large",
+   "size": "907 g",
+   "price": 21.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_unsalted_dry_roasted_almonds_375g",
+   "product": "PC unsalted dry roasted almonds",
+   "size": "375 g",
+   "price": 11.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_raw_almonds_400g",
+   "product": "PC raw almonds",
+   "size": "400 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "farmers_market_raw_almonds_400g",
+   "product": "Farmer's Market raw almonds",
+   "size": "400 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "elan_organic_raw_almonds_200g",
+   "product": "Elan organic raw almonds",
+   "size": "200 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_milk_chocolate_covered_almonds_340g",
+   "product": "PC milk chocolate covered almonds",
+   "size": "340 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_diamond_honey_roasted_almonds_170g",
+   "product": "Blue Diamond honey roasted almonds",
+   "size": "170 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_diamond_spicy_dill_pickle_almonds_170g",
+   "product": "Blue Diamond spicy dill pickle almonds",
+   "size": "170 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jacksons_avocado_oil_sweet_potato_chips_sea_salt_142g",
+   "product": "Jackson's avocado oil sweet potato chips, sea salt",
+   "size": "142 g",
+   "price": 5.49,
+   "regular": 5.75,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "core_power_chocolate_protein_shake_414ml",
+   "product": "Core Power chocolate protein shake",
+   "size": "414 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "core_power_strawberry_banana_protein_shake_414ml",
+   "product": "Core Power strawberry banana protein shake",
+   "size": "414 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "core_power_vanilla_protein_shake_414ml",
+   "product": "Core Power vanilla protein shake",
+   "size": "414 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "core_power_elite_chocolate_protein_shake_414ml",
+   "product": "Core Power Elite chocolate protein shake",
+   "size": "414 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beatrice_vanilla_high_protein_shake_460ml",
+   "product": "Beatrice vanilla high protein shake",
+   "size": "460 ml",
+   "price": 3.97,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "milk_2_go_chocolate_protein_shake_325ml",
+   "product": "Milk 2 Go chocolate protein shake",
+   "size": "325 ml",
+   "price": 2.69,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "alani_cookies_cream_protein_shake_355ml",
+   "product": "Alani cookies & cream protein shake",
+   "size": "355 ml",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "boost_high_protein_drink_chocolate_6_pack_6x237ml",
+   "product": "Boost high protein drink, chocolate, 6 pack",
+   "size": "6 x 237 ml",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "boost_high_protein_drink_vanilla_6_pack_6x237ml",
+   "product": "Boost high protein drink, vanilla, 6 pack",
+   "size": "6 x 237 ml",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oikos_strawberry_yogurt_drink_190ml",
+   "product": "Oikos strawberry yogurt drink",
+   "size": "190 ml",
+   "price": 2.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vega_protein_greens_chocolate_521g",
+   "product": "Vega Protein & Greens, chocolate",
+   "size": "521 g",
+   "price": 32.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vega_protein_greens_vanilla_526g",
+   "product": "Vega Protein & Greens, vanilla",
+   "size": "526 g",
+   "price": 32.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "good_protein_plant_protein_powder_vanilla_milkshake_440g",
+   "product": "Good Protein plant protein powder, vanilla milkshake",
+   "size": "440 g",
+   "price": 32.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "good_protein_plant_protein_powder_chocolate_fudge_440g",
+   "product": "Good Protein plant protein powder, chocolate fudge",
+   "size": "440 g",
+   "price": 32.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "six_star_whey_protein_double_chocolate_907g",
+   "product": "Six Star whey protein, double chocolate",
+   "size": "907 g",
+   "price": 38.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "revolution_high_whey_protein_vanilla_cake_908g",
+   "product": "Revolution High Whey protein, vanilla cake",
+   "size": "908 g",
+   "price": 44.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "leanfit_whey_protein_vanilla_825g",
+   "product": "Leanfit whey protein, vanilla",
+   "size": "825 g",
+   "price": 69.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "diesel_whey_protein_vanilla_ice_cream_908g",
+   "product": "Diesel whey protein, vanilla ice cream",
+   "size": "908 g",
+   "price": 69.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "diesel_whey_protein_chocolate_obsession_908g",
+   "product": "Diesel whey protein, chocolate obsession",
+   "size": "908 g",
+   "price": 69.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "perfect_sports_protein_drink_mix_chocolate_milkshake_570g",
+   "product": "Perfect Sports protein drink mix, chocolate milkshake",
+   "size": "570 g",
+   "price": 49.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "perfect_sports_protein_drink_mix_vanilla_milkshake_570g",
+   "product": "Perfect Sports protein drink mix, vanilla milkshake",
+   "size": "570 g",
+   "price": 49.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "boost_just_protein_powder_227g",
+   "product": "Boost Just Protein powder",
+   "size": "227 g",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nestle_instant_breakfast_chocolate_880g",
+   "product": "Nestlé instant breakfast, chocolate",
+   "size": "880 g",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "advil_extra_strength_liqui_gels_24_count_24count",
+   "product": "Advil Extra Strength Liqui-Gels, 24 count",
+   "size": "24 count",
+   "price": 13.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "advil_liqui_gels_72_count_72count",
+   "product": "Advil Liqui-Gels, 72 count",
+   "size": "72 count",
+   "price": 15.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_acetaminophen_325_mg_120_tablets_120count",
+   "product": "Life Brand acetaminophen 325 mg, 120 tablets",
+   "size": "120 count",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tylenol_extra_strength_500_mg_ez_tabs_100_count_100count",
+   "product": "Tylenol Extra Strength 500 mg EZ tabs, 100 count",
+   "size": "100 count",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tylenol_regular_strength_325_mg_24_count_24count",
+   "product": "Tylenol Regular Strength 325 mg, 24 count",
+   "size": "24 count",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ricola_honey_lemon_echinacea_cough_drops_19_count_19count",
+   "product": "Ricola honey lemon echinacea cough drops, 19 count",
+   "size": "19 count",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_cherry_cough_drops_9_count_9count",
+   "product": "Halls cherry cough drops, 9 count",
+   "size": "9 count",
+   "price": 1.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_honey_lemon_cough_drops_30_count_30count",
+   "product": "Halls honey lemon cough drops, 30 count",
+   "size": "30 count",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_cherry_cough_drops_30_count_30count",
+   "product": "Halls cherry cough drops, 30 count",
+   "size": "30 count",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_vitamin_c_citrus_drops_30_count_30count",
+   "product": "Halls vitamin C citrus drops, 30 count",
+   "size": "30 count",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_vitamin_c_strawberry_lemonade_drops_30_count_30count",
+   "product": "Halls vitamin C strawberry lemonade drops, 30 count",
+   "size": "30 count",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "halls_extra_strong_cough_drops_30_count_30count",
+   "product": "Halls Extra Strong cough drops, 30 count",
+   "size": "30 count",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_vitamin_b12_1200_mcg_80_tablets_80count",
+   "product": "Jamieson vitamin B12 1200 mcg, 80 tablets",
+   "size": "80 count",
+   "price": 16.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_vitamin_d3_2500_iu_180_tablets_180count",
+   "product": "Jamieson vitamin D3 2500 IU, 180 tablets",
+   "size": "180 count",
+   "price": 10.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_oil_of_oregano_90_softgels_90count",
+   "product": "Nature's Bounty oil of oregano, 90 softgels",
+   "size": "90 count",
+   "price": 17.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_gentle_iron_90_capsules_90count",
+   "product": "Nature's Bounty gentle iron, 90 capsules",
+   "size": "90 count",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_turmeric_90_capsules_90count",
+   "product": "Nature's Bounty turmeric, 90 capsules",
+   "size": "90 count",
+   "price": 18.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_vitamin_e_200_softgels_200count",
+   "product": "Nature's Bounty vitamin E, 200 softgels",
+   "size": "200 count",
+   "price": 22.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_calcium_vitamin_d3_200_softgels_200count",
+   "product": "Nature's Bounty calcium + vitamin D3, 200 softgels",
+   "size": "200 count",
+   "price": 28.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "centrum_women_multivitamin_90_tablets_90count",
+   "product": "Centrum Women multivitamin, 90 tablets",
+   "size": "90 count",
+   "price": 19.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "centrum_men_multivitamin_90_tablets_90count",
+   "product": "Centrum Men multivitamin, 90 tablets",
+   "size": "90 count",
+   "price": 19.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "centrum_women_multivitamin_gummies_130_count_130count",
+   "product": "Centrum Women multivitamin gummies, 130 count",
+   "size": "130 count",
+   "price": 22.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_classic_lubricated_condoms_12_pack_12count",
+   "product": "Trojan classic lubricated condoms, 12 pack",
+   "size": "12 count",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "durex_sensi_thin_condoms_12_pack_12count",
+   "product": "Durex Sensi-Thin condoms, 12 pack",
+   "size": "12 count",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_classic_lubricated_condoms_30_pack_30count",
+   "product": "Trojan classic lubricated condoms, 30 pack",
+   "size": "30 count",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "skyn_original_latex_free_condoms_24_pack_24count",
+   "product": "Skyn original latex-free condoms, 24 pack",
+   "size": "24 count",
+   "price": 15.59,
+   "regular": 20.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "skyn_elite_latex_free_condoms_22_pack_22count",
+   "product": "Skyn Elite latex-free condoms, 22 pack",
+   "size": "22 count",
+   "price": 15.59,
+   "regular": 20.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "durex_close_fit_condoms_36_pack_36count",
+   "product": "Durex Close Fit condoms, 36 pack",
+   "size": "36 count",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "durex_sensi_thin_condoms_36_pack_36count",
+   "product": "Durex Sensi-Thin condoms, 36 pack",
+   "size": "36 count",
+   "price": 26.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "durex_pleasure_mix_condoms_36_pack_36count",
+   "product": "Durex Pleasure Mix condoms, 36 pack",
+   "size": "36 count",
+   "price": 26.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_pleasure_pack_condoms_34_pack_34count",
+   "product": "Trojan Pleasure Pack condoms, 34 pack",
+   "size": "34 count",
+   "price": 25.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_magnum_condoms_12_pack_12count",
+   "product": "Trojan Magnum condoms, 12 pack",
+   "size": "12 count",
+   "price": 15.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_ultra_ribbed_condoms_12_pack_12count",
+   "product": "Trojan Ultra Ribbed condoms, 12 pack",
+   "size": "12 count",
+   "price": 15.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "trojan_bareskin_studded_condoms_10_pack_10count",
+   "product": "Trojan Bareskin Studded condoms, 10 pack",
+   "size": "10 count",
+   "price": 15.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nixit_lubricated_condoms_12_pack_12count",
+   "product": "Nixit lubricated condoms, 12 pack",
+   "size": "12 count",
+   "price": 11.24,
+   "regular": 14.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nixit_lubricated_condoms_24_pack_24count",
+   "product": "Nixit lubricated condoms, 24 pack",
+   "size": "24 count",
+   "price": 19.49,
+   "regular": 25.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pepcid_ac_maximum_strength_10_tablets_10count",
+   "product": "Pepcid AC Maximum Strength, 10 tablets",
+   "size": "10 count",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tums_extra_strength_antacid_peppermint_100_tablets_100count",
+   "product": "Tums Extra Strength antacid, peppermint, 100 tablets",
+   "size": "100 count",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "band_aid_flexible_fabric_bandages_80_pack_80count",
+   "product": "Band-Aid flexible fabric bandages, 80 pack",
+   "size": "80 count",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "elastoplast_360_care_guard_fabric_strips_80_pack_80count",
+   "product": "Elastoplast 360 Care-Guard fabric strips, 80 pack",
+   "size": "80 count",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_extra_large_fabric_bandages_10_pack_10count",
+   "product": "Life Brand extra large fabric bandages, 10 pack",
+   "size": "10 count",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_large_adhesive_pads_10_pack_10count",
+   "product": "Life Brand large adhesive pads, 10 pack",
+   "size": "10 count",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_fabric_bandages_100_pack_100count",
+   "product": "Life Brand fabric bandages, 100 pack",
+   "size": "100 count",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_assorted_plastic_bandages_60_pack_60count",
+   "product": "Life Brand assorted plastic bandages, 60 pack",
+   "size": "60 count",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "band_aid_flexible_fabric_bandages_50_pack_50count",
+   "product": "Band-Aid flexible fabric bandages, 50 pack",
+   "size": "50 count",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "band_aid_wet_flex_bandages_60_pack_60count",
+   "product": "Band-Aid Wet-Flex bandages, 60 pack",
+   "size": "60 count",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_flexible_fabric_bandages_20_pack_20count",
+   "product": "Life Brand flexible fabric bandages, 20 pack",
+   "size": "20 count",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_self_adhering_elastic_bandage_wrap_1each",
+   "product": "Life Brand self-adhering elastic bandage wrap",
+   "size": "1 each",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_waterproof_shower_shields_4_pack_4count",
+   "product": "Life Brand waterproof shower shields, 4 pack",
+   "size": "4 count",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "elastoplast_knee_elbow_bandages_10_pack_10count",
+   "product": "Elastoplast knee & elbow bandages, 10 pack",
+   "size": "10 count",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tomo_kawaii_plush_journal_1each",
+   "product": "Tomo Kawaii plush journal",
+   "size": "1 each",
+   "price": 3.5,
+   "regular": 5.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tomo_kawaii_click_pens_4_pack_4pack",
+   "product": "Tomo Kawaii click pens, 4 pack",
+   "size": "4 pack",
+   "price": 2.8,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "everyday_essentials_notebook_3_subject_300_pages_300pages",
+   "product": "Everyday Essentials notebook, 3 subject, 300 pages",
+   "size": "300 pages",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "everyday_essentials_notebook_200_pages_200pages",
+   "product": "Everyday Essentials notebook, 200 pages",
+   "size": "200 pages",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "post_it_super_sticky_lined_notes_4_x_6_in_1pack",
+   "product": "Post-it Super Sticky lined notes, 4 x 6 in",
+   "size": "1 pack",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "post_it_super_sticky_notes_3_x_3_in_1pack",
+   "product": "Post-it Super Sticky notes, 3 x 3 in",
+   "size": "1 pack",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "post_it_notes_cube_bright_colours_1each",
+   "product": "Post-it notes cube, bright colours",
+   "size": "1 each",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "merangue_index_cards_4_x_6_in_50_pack_50count",
+   "product": "Merangue index cards, 4 x 6 in, 50 pack",
+   "size": "50 count",
+   "price": 2.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "post_it_flags_purple_beige_green_1pack",
+   "product": "Post-it flags, purple, beige & green",
+   "size": "1 pack",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "notebooks_3_pack_3pack",
+   "product": "Notebooks, 3 pack",
+   "size": "3 pack",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sharpie_permanent_markers_assorted_colours_1pack",
+   "product": "Sharpie permanent markers, assorted colours",
+   "size": "1 pack",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "crayola_super_tips_washable_markers_20_pack_20count",
+   "product": "Crayola Super Tips washable markers, 20 pack",
+   "size": "20 count",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sharpie_fine_tip_pens_black_2_pack_2pack",
+   "product": "Sharpie fine tip pens, black, 2 pack",
+   "size": "2 pack",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bic_cristal_stick_pens_assorted_10_pack_10count",
+   "product": "Bic Cristal stick pens, assorted, 10 pack",
+   "size": "10 count",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bic_velocity_bold_pens_black_4_pack_4pack",
+   "product": "Bic Velocity bold pens, black, 4 pack",
+   "size": "4 pack",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bic_velocity_bold_pens_blue_4_pack_4pack",
+   "product": "Bic Velocity bold pens, blue, 4 pack",
+   "size": "4 pack",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "paper_mate_profile_retractable_pens_blue_4_pack_4pack",
+   "product": "Paper Mate Profile retractable pens, blue, 4 pack",
+   "size": "4 pack",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sharpie_s_gel_retractable_gel_pens_assorted_4_pack_4pack",
+   "product": "Sharpie S-Gel retractable gel pens, assorted, 4 pack",
+   "size": "4 pack",
+   "price": 9.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "zebra_z_grip_flight_pens_black_4_pack_4pack",
+   "product": "Zebra Z-Grip Flight pens, black, 4 pack",
+   "size": "4 pack",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_glass_food_container_set_10_piece_10pieces",
+   "product": "PC glass food container set, 10 piece",
+   "size": "10 pieces",
+   "price": 26.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_food_containers_50_pack_50count",
+   "product": "No Name food containers, 50 pack",
+   "size": "50 count",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_rectangular_meal_prep_containers_10_piece_10pieces",
+   "product": "No Name rectangular meal prep containers, 10 piece",
+   "size": "10 pieces",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rubbermaid_takealongs_square_containers_4_pack_4pack",
+   "product": "Rubbermaid TakeAlongs square containers, 4 pack",
+   "size": "4 pack",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sistema_klip_it_containers_18_piece_set_18pieces",
+   "product": "Sistema Klip It containers, 18 piece set",
+   "size": "18 pieces",
+   "price": 21.0,
+   "regular": 24.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_twist_lock_containers_1_l_3_pack_3x1l",
+   "product": "No Name twist & lock containers, 1 L, 3 pack",
+   "size": "3 x 1 L",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_rectangular_containers_1_l_4_pack_4x1l",
+   "product": "No Name rectangular containers, 1 L, 4 pack",
+   "size": "4 x 1 L",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rubbermaid_takealongs_twist_seal_containers_3_pack_3pack",
+   "product": "Rubbermaid TakeAlongs Twist & Seal containers, 3 pack",
+   "size": "3 pack",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_click_n_store_pantry_container_1_l_1each",
+   "product": "PC Click-N-Store pantry container, 1 L",
+   "size": "1 each",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_click_n_store_pantry_container_800_ml_1each",
+   "product": "PC Click-N-Store pantry container, 800 ml",
+   "size": "1 each",
+   "price": 9.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_glass_silicone_container_set_2_piece_2pieces",
+   "product": "PC glass & silicone container set, 2 piece",
+   "size": "2 pieces",
+   "price": 18.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rubbermaid_takealongs_rectangular_containers_2_pack_2pack",
+   "product": "Rubbermaid TakeAlongs rectangular containers, 2 pack",
+   "size": "2 pack",
+   "price": 7.0,
+   "regular": 8.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rubbermaid_takealongs_square_container_set_20_piece_20pieces",
+   "product": "Rubbermaid TakeAlongs square container set, 20 piece",
+   "size": "20 pieces",
+   "price": 7.0,
+   "regular": 9.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_large_square_containers_930_ml_6_pack_6x930ml",
+   "product": "No Name large square containers, 930 ml, 6 pack",
+   "size": "6 x 930 ml",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "premier_protein_chocolate_protein_shakes_4_pack_4x325ml",
+   "product": "Premier Protein chocolate protein shakes, 4 pack",
+   "size": "4 x 325 ml",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "premier_protein_vanilla_protein_shakes_4_pack_4x325ml",
+   "product": "Premier Protein vanilla protein shakes, 4 pack",
+   "size": "4 x 325 ml",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "premier_protein_cafe_latte_protein_shakes_4_pack_4x325ml",
+   "product": "Premier Protein café latte protein shakes, 4 pack",
+   "size": "4 x 325 ml",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "premier_protein_chocolate_peanut_butter_protein_shakes_4_pac_4x325ml",
+   "product": "Premier Protein chocolate peanut butter protein shakes, 4 pack",
+   "size": "4 x 325 ml",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_chopped_kale_frozen_300g",
+   "product": "PC Organics chopped kale, frozen",
+   "size": "300 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_whole_green_beans_frozen_750g",
+   "product": "No Name whole green beans, frozen",
+   "size": "750 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_cut_green_beans_frozen_750g",
+   "product": "No Name cut green beans, frozen",
+   "size": "750 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_extra_fine_whole_green_beans_frozen_500g",
+   "product": "PC extra fine whole green beans, frozen",
+   "size": "500 g",
+   "price": 3.0,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_whole_green_beans_frozen_500g",
+   "product": "PC Organics whole green beans, frozen",
+   "size": "500 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_strawberry_banana_kiwi_fruit_blend_frozen_600g",
+   "product": "PC strawberry, banana & kiwi fruit blend, frozen",
+   "size": "600 g",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_eggplant_parmesan_907g",
+   "product": "PC eggplant parmesan",
+   "size": "907 g",
+   "price": 15.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_roasted_vegetable_lasagna_300g",
+   "product": "PC Blue Menu roasted vegetable lasagna",
+   "size": "300 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_giant_garlic_parmesan_green_beans_340g",
+   "product": "Green Giant garlic parmesan green beans",
+   "size": "340 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_vegetable_yakisoba_entree_300g",
+   "product": "PC vegetable yakisoba entrée",
+   "size": "300 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_cut_green_beans_canned_398ml",
+   "product": "No Name cut green beans, canned",
+   "size": "398 ml",
+   "price": 1.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_giant_cut_green_beans_canned_398ml",
+   "product": "Green Giant cut green beans, canned",
+   "size": "398 ml",
+   "price": 1.49,
+   "regular": 1.75,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_giant_french_style_green_beans_canned_398ml",
+   "product": "Green Giant French style green beans, canned",
+   "size": "398 ml",
+   "price": 1.49,
+   "regular": 1.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clic_pindjur_eggplant_pepper_spread_500ml",
+   "product": "Clic Pindjur eggplant & pepper spread",
+   "size": "500 ml",
+   "price": 4.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oasis_hydrafruit_strawberry_kiwi_juice_boxes_8_pack_8x200ml",
+   "product": "Oasis HydraFruit strawberry kiwi juice boxes, 8 pack",
+   "size": "8 x 200 ml",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "minute_maid_watermelon_drink_1l",
+   "product": "Minute Maid watermelon drink",
+   "size": "1 L",
+   "price": 2.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tropicana_refreshers_watermelon_drink_136l",
+   "product": "Tropicana Refreshers watermelon drink",
+   "size": "1.36 L",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oasis_green_activ_smoothies_4_pack_4x300ml",
+   "product": "Oasis Green Activ smoothies, 4 pack",
+   "size": "4 x 300 ml",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bolthouse_green_goodness_smoothie_946ml",
+   "product": "Bolthouse Green Goodness smoothie",
+   "size": "946 ml",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bolthouse_green_goodness_smoothie_large_154l",
+   "product": "Bolthouse Green Goodness smoothie, large",
+   "size": "1.54 L",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sunrype_fruit_to_go_bites_sour_watermelon_112g",
+   "product": "SunRype Fruit to Go Bites, sour watermelon",
+   "size": "112 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "hanamaruki_white_miso_paste_500g",
+   "product": "Hanamaruki white miso paste",
+   "size": "500 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "hikari_miso_organic_white_miso_paste_500g",
+   "product": "Hikari Miso organic white miso paste",
+   "size": "500 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marukome_instant_miso_soup_tofu_29g",
+   "product": "Marukome instant miso soup, tofu",
+   "size": "29 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marukome_instant_miso_soup_green_onion_27g",
+   "product": "Marukome instant miso soup, green onion",
+   "size": "27 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ajinomoto_bonito_fish_stock_powder_65g",
+   "product": "Ajinomoto bonito fish stock powder",
+   "size": "65 g",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_miso_vegetable_hot_maki_444g",
+   "product": "PC miso vegetable hot maki",
+   "size": "444 g",
+   "price": 11.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_sous_chef_sides_miso_glazed_carrots_400g",
+   "product": "PC Sous-Chef Sides miso glazed carrots",
+   "size": "400 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "len_xiang_rice_paper_wrappers_400g",
+   "product": "Len Xiang rice paper wrappers",
+   "size": "400 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_spring_roll_rice_wrappers_134g",
+   "product": "Blue Dragon spring roll rice wrappers",
+   "size": "134 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "blue_dragon_sushi_nori_seaweed_22g",
+   "product": "Blue Dragon sushi nori seaweed",
+   "size": "22 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "don_don_instant_udon_noodles_800g",
+   "product": "Don Don instant udon noodles",
+   "size": "800 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "heiwa_sanuki_style_udon_125kg",
+   "product": "Heiwa Sanuki-style udon",
+   "size": "1.25 kg",
+   "price": 4.88,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_udon_noodles_800g",
+   "product": "PC udon noodles",
+   "size": "800 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "t_t_udon_noodles_363g",
+   "product": "T&T udon noodles",
+   "size": "363 g",
+   "price": 1.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nongshim_udon_premium_noodle_soup_276g",
+   "product": "Nongshim Udon Premium noodle soup",
+   "size": "276 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nongshim_tempura_udon_cup_noodles_75g",
+   "product": "Nongshim tempura udon cup noodles",
+   "size": "75 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nongshim_neoguri_spicy_seafood_ramyun_4_pack_480g",
+   "product": "Nongshim Neoguri spicy seafood ramyun, 4 pack",
+   "size": "480 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nongshim_neoguri_mild_seafood_ramyun_4_pack_480g",
+   "product": "Nongshim Neoguri mild seafood ramyun, 4 pack",
+   "size": "480 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kim_lam_miso_udon_soup_chicken_380g",
+   "product": "Kim Lam miso udon soup, chicken",
+   "size": "380 g",
+   "price": 9.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "shanghai_noodles_with_chicken_bowl_298g",
+   "product": "Shanghai noodles with chicken bowl",
+   "size": "298 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pran_frozen_samosas_400g",
+   "product": "Pran frozen samosas",
+   "size": "400 g",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brars_mini_samosas_624g",
+   "product": "Brar's mini samosas",
+   "size": "624 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brars_spinach_paneer_samosas_624g",
+   "product": "Brar's spinach paneer samosas",
+   "size": "624 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "suraj_potato_pea_samosas_400g",
+   "product": "Suraj potato & pea samosas",
+   "size": "400 g",
+   "price": 7.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_mini_vegetable_samosas_345g",
+   "product": "PC mini vegetable samosas",
+   "size": "345 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_mini_chicken_samosas_288g",
+   "product": "PC mini chicken samosas",
+   "size": "288 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "haldirams_punjabi_samosas_460g",
+   "product": "Haldiram's Punjabi samosas",
+   "size": "460 g",
+   "price": 5.99,
+   "regular": 6.79,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "handi_classic_beef_samosas_900g",
+   "product": "Handi classic beef samosas",
+   "size": "900 g",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "chef_bombay_mini_chicken_tikka_samosas_with_tamarind_sauce_290g",
+   "product": "Chef Bombay mini chicken tikka samosas with tamarind sauce",
+   "size": "290 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "casbah_falafel_mix_284g",
+   "product": "Casbah falafel mix",
+   "size": "284 g",
+   "price": 4.49,
+   "regular": 4.79,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_crunchy_taco_shells_large_191g",
+   "product": "Old El Paso crunchy taco shells, large",
+   "size": "191 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_crunchy_taco_shells_125g",
+   "product": "Old El Paso crunchy taco shells",
+   "size": "125 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_stand_n_stuff_taco_shells_cheesy_blasted_153g",
+   "product": "Old El Paso Stand 'n Stuff taco shells, Cheesy Blasted",
+   "size": "153 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_stand_n_stuff_taco_shells_ranch_blasted_153g",
+   "product": "Old El Paso Stand 'n Stuff taco shells, Ranch Blasted",
+   "size": "153 g",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "neilson_35_whipping_cream_473ml",
+   "product": "Neilson 35% whipping cream",
+   "size": "473 ml",
+   "price": 5.08,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "neilson_35_whipping_cream_large_1l",
+   "product": "Neilson 35% whipping cream, large",
+   "size": "1 L",
+   "price": 8.39,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "neilson_35_whipping_cream_small_237ml",
+   "product": "Neilson 35% whipping cream, small",
+   "size": "237 ml",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_meadow_organic_35_whipping_cream_500ml",
+   "product": "Organic Meadow organic 35% whipping cream",
+   "size": "500 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gay_lea_chocolate_whipped_cream_225g",
+   "product": "Gay Lea chocolate whipped cream",
+   "size": "225 g",
+   "price": 4.29,
+   "regular": 5.29,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_tzatziki_yogurt_dip_227g",
+   "product": "PC tzatziki yogurt dip",
+   "size": "227 g",
+   "price": 3.0,
+   "regular": 3.5,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dr_oetker_whip_it_whipped_cream_stabilizer_20g",
+   "product": "Dr. Oetker Whip It whipped cream stabilizer",
+   "size": "20 g",
+   "price": 0.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cedar_lebanese_style_white_pita_330g",
+   "product": "Cedar Lebanese-style white pita",
+   "size": "330 g",
+   "price": 1.25,
+   "regular": 1.5,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "seaquest_wild_pacific_cod_fillets_400g",
+   "product": "Seaquest wild Pacific cod fillets",
+   "size": "400 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "basa_fillets_frozen_908g",
+   "product": "Basa fillets, frozen",
+   "size": "908 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "seaquest_tilapia_fillets_400g",
+   "product": "Seaquest tilapia fillets",
+   "size": "400 g",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "high_liner_catch_of_the_day_fish_in_english_style_batter_350g",
+   "product": "High Liner Catch of the Day fish in English style batter",
+   "size": "350 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "seaquest_wild_haddock_fillets_400g",
+   "product": "Seaquest wild haddock fillets",
+   "size": "400 g",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "seaquest_sole_fillets_400g",
+   "product": "Seaquest sole fillets",
+   "size": "400 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "high_liner_signature_cuts_english_style_haddock_425g",
+   "product": "High Liner Signature Cuts English style haddock",
+   "size": "425 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pollock_fillets_skinless_boneless_800g",
+   "product": "Pollock fillets, skinless & boneless",
+   "size": "800 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "janes_pub_style_chicken_burgers_700g",
+   "product": "Janes Pub Style chicken burgers",
+   "size": "700 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_homestyle_buttermilk_crispy_chicken_breasts_560g",
+   "product": "PC homestyle buttermilk crispy chicken breasts",
+   "size": "560 g",
+   "price": 17.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_thick_crispy_breaded_chicken_burgers_700g",
+   "product": "PC thick & crispy breaded chicken burgers",
+   "size": "700 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_breaded_chicken_burgers_908g",
+   "product": "No Name breaded chicken burgers",
+   "size": "908 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_breaded_chicken_burgers_club_pack_181kg",
+   "product": "No Name breaded chicken burgers, club pack",
+   "size": "1.81 kg",
+   "price": 11.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_thick_juicy_chicken_burgers_113kg",
+   "product": "PC Thick & Juicy chicken burgers",
+   "size": "1.13 kg",
+   "price": 20.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "breaded_chicken_burgers_fully_cooked_15kg",
+   "product": "Breaded chicken burgers, fully cooked",
+   "size": "1.5 kg",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_gluten_free_chicken_burgers_600g",
+   "product": "PC gluten-free chicken burgers",
+   "size": "600 g",
+   "price": 9.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "zabiha_halal_chicken_burgers_908g",
+   "product": "Zabiha Halal chicken burgers",
+   "size": "908 g",
+   "price": 14.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sufra_halal_breaded_chicken_burgers_828g",
+   "product": "Sufra halal breaded chicken burgers",
+   "size": "828 g",
+   "price": 12.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kebab_factory_tandoori_chicken_burgers_678g",
+   "product": "Kebab Factory tandoori chicken burgers",
+   "size": "678 g",
+   "price": 9.99,
+   "regular": 10.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cavendish_farms_quick_crisp_onion_rings_400g",
+   "product": "Cavendish Farms Quick Crisp onion rings",
+   "size": "400 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cavendish_farms_sweet_crispy_onion_rings_value_pack_1kg",
+   "product": "Cavendish Farms Sweet & Crispy onion rings, value pack",
+   "size": "1 kg",
+   "price": 8.99,
+   "regular": 10.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_corn_ring_puffs_sour_cream_onion_142g",
+   "product": "PC Organics corn ring puffs, sour cream & onion",
+   "size": "142 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pringles_sour_cream_onion_chips_156g",
+   "product": "Pringles sour cream & onion chips",
+   "size": "156 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_loads_of_sour_cream_onion_rippled_chips_200g",
+   "product": "PC Loads of Sour Cream & Onion rippled chips",
+   "size": "200 g",
+   "price": 2.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_garden_stix_french_onion_sour_cream_142g",
+   "product": "PC Garden Stix, French onion & sour cream",
+   "size": "142 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "life_brand_timed_release_melatonin_10_mg_60_tablets_60count",
+   "product": "Life Brand timed release melatonin 10 mg, 60 tablets",
+   "size": "60 count",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_melatonin_3_mg_90_tablets_90count",
+   "product": "Webber Naturals melatonin 3 mg, 90 tablets",
+   "size": "90 count",
+   "price": 7.11,
+   "regular": 9.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_melatonin_5_mg_144_tablets_144count",
+   "product": "Webber Naturals melatonin 5 mg, 144 tablets",
+   "size": "144 count",
+   "price": 11.99,
+   "regular": 15.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_melatonin_1_mg_90_tablets_90count",
+   "product": "Webber Naturals melatonin 1 mg, 90 tablets",
+   "size": "90 count",
+   "price": 7.11,
+   "regular": 9.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_timed_release_melatonin_10_mg_60_caplets_60count",
+   "product": "Jamieson timed release melatonin 10 mg, 60 caplets",
+   "size": "60 count",
+   "price": 13.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_fast_dissolving_melatonin_1_mg_60_tablets_60count",
+   "product": "Jamieson fast dissolving melatonin 1 mg, 60 tablets",
+   "size": "60 count",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_melatonin_gummies_5_mg_90_count_90count",
+   "product": "Webber Naturals melatonin gummies 5 mg, 90 count",
+   "size": "90 count",
+   "price": 11.99,
+   "regular": 15.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_fast_dissolving_melatonin_3_mg_100_tablets_100count",
+   "product": "Jamieson fast dissolving melatonin 3 mg, 100 tablets",
+   "size": "100 count",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_melatonin_gummies_10_mg_45_count_45count",
+   "product": "Jamieson melatonin gummies 10 mg, 45 count",
+   "size": "45 count",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "natures_bounty_melatonin_2_5_mg_gummies_120_count_120count",
+   "product": "Nature's Bounty melatonin 2.5 mg gummies, 120 count",
+   "size": "120 count",
+   "price": 23.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jamieson_melatonin_gummies_10_mg_60_count_60count",
+   "product": "Jamieson melatonin gummies 10 mg, 60 count",
+   "size": "60 count",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_melatonin_10_mg_150_tablets_150count",
+   "product": "Webber Naturals melatonin 10 mg, 150 tablets",
+   "size": "150 count",
+   "price": 16.49,
+   "regular": 21.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "webber_naturals_timed_release_melatonin_5_mg_60_tablets_60count",
+   "product": "Webber Naturals timed release melatonin 5 mg, 60 tablets",
+   "size": "60 count",
+   "price": 7.11,
+   "regular": 9.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drops_lemon_lime_48ml",
+   "product": "MiO Hydrate electrolyte drops, lemon lime",
+   "size": "48 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drops_berry_burst_48ml",
+   "product": "MiO Hydrate electrolyte drops, berry burst",
+   "size": "48 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drops_orange_48ml",
+   "product": "MiO Hydrate electrolyte drops, orange",
+   "size": "48 ml",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drink_mix_lemon_lime_45g",
+   "product": "MiO Hydrate electrolyte drink mix, lemon lime",
+   "size": "45 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drink_mix_berry_burst_38g",
+   "product": "MiO Hydrate electrolyte drink mix, berry burst",
+   "size": "38 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drink_mix_arctic_grape_45g",
+   "product": "MiO Hydrate electrolyte drink mix, arctic grape",
+   "size": "45 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mio_hydrate_electrolyte_drink_mix_orange_45g",
+   "product": "MiO Hydrate electrolyte drink mix, orange",
+   "size": "45 g",
+   "price": 4.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gatorade_glacier_freeze_sports_drink_powder_560g",
+   "product": "Gatorade Glacier Freeze sports drink powder",
+   "size": "560 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gatorade_zero_berry_6_pack_6x591ml",
+   "product": "Gatorade Zero Berry, 6 pack",
+   "size": "6 x 591 ml",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gatorade_zero_icebergs_6_pack_6x591ml",
+   "product": "Gatorade Zero Icebergs, 6 pack",
+   "size": "6 x 591 ml",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organika_electrolytes_powder_pink_lemonade_70g",
+   "product": "Organika electrolytes powder, pink lemonade",
+   "size": "70 g",
+   "price": 34.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "roar_organic_electrolyte_drink_mix_berry_lemonade_502g",
+   "product": "Roar Organic electrolyte drink mix, berry lemonade",
+   "size": "50.2 g",
+   "price": 11.99,
+   "regular": 13.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "garnier_structure_sculpting_hair_gel_200ml",
+   "product": "Garnier Structure sculpting hair gel",
+   "size": "200 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dippity_do_sport_hair_gel_strong_hold_unscented_350ml",
+   "product": "Dippity-Do Sport hair gel, strong hold, unscented",
+   "size": "350 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dippity_do_sport_hair_gel_ultimate_hold_350ml",
+   "product": "Dippity-Do Sport hair gel, ultimate hold",
+   "size": "350 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "garnier_fructis_style_pure_clean_hair_gel_200ml",
+   "product": "Garnier Fructis Style Pure Clean hair gel",
+   "size": "200 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "garnier_fructis_style_ultimate_hold_hair_gel_600ml",
+   "product": "Garnier Fructis Style ultimate hold hair gel",
+   "size": "600 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "schwarzkopf_got2b_glued_spiking_hair_glue_175ml",
+   "product": "Schwarzkopf Got2b Glued spiking hair glue",
+   "size": "175 ml",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "schwarzkopf_got2b_ultra_glued_invincible_hair_gel_170g",
+   "product": "Schwarzkopf Got2b Ultra Glued invincible hair gel",
+   "size": "170 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "not_your_mothers_curl_talk_sculpting_hair_gel_177ml",
+   "product": "Not Your Mother's Curl Talk sculpting hair gel",
+   "size": "177 ml",
+   "price": 11.07,
+   "regular": 11.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dove_volumizing_hair_gel_195ml",
+   "product": "Dove volumizing hair gel",
+   "size": "195 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "aussie_instant_freeze_sculpting_hair_gel_198g",
+   "product": "Aussie Instant Freeze sculpting hair gel",
+   "size": "198 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "loreal_paris_studio_line_mineral_fx_modeling_gel_creme_150ml",
+   "product": "L'Oréal Paris Studio Line Mineral FX modeling gel-crème",
+   "size": "150 ml",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "garnier_fructis_flexi_curls_styling_gel_370ml",
+   "product": "Garnier Fructis Flexi Curls styling gel",
+   "size": "370 ml",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_shelled_pistachios_roasted_lightly_salted_170g",
+   "product": "Wonderful shelled pistachios, roasted & lightly salted",
+   "size": "170 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_pistachios_roasted_salted_225g",
+   "product": "Wonderful pistachios, roasted & salted",
+   "size": "225 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_salted_california_pistachios_225g",
+   "product": "PC salted California pistachios",
+   "size": "225 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_salted_california_pistachios_large_454g",
+   "product": "PC salted California pistachios, large",
+   "size": "454 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_shelled_pistachios_honey_roasted_155g",
+   "product": "Wonderful shelled pistachios, honey roasted",
+   "size": "155 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_dry_roasted_sea_salt_shelled_pistachios_170g",
+   "product": "PC dry-roasted sea salt shelled pistachios",
+   "size": "170 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_pistachios_sweet_chili_200g",
+   "product": "Wonderful pistachios, sweet chili",
+   "size": "200 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_pistachios_salt_pepper_200g",
+   "product": "Wonderful pistachios, salt & pepper",
+   "size": "200 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_shelled_pistachios_chili_roasted_155g",
+   "product": "Wonderful shelled pistachios, chili roasted",
+   "size": "155 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dan_d_pak_pistachios_sea_salt_800g",
+   "product": "Dan D Pak pistachios, sea salt",
+   "size": "800 g",
+   "price": 16.99,
+   "regular": 19.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_unsalted_california_pistachios_large_454g",
+   "product": "PC Blue Menu unsalted California pistachios, large",
+   "size": "454 g",
+   "price": 13.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_unsalted_california_pistachios_225g",
+   "product": "PC Blue Menu unsalted California pistachios",
+   "size": "225 g",
+   "price": 6.0,
+   "regular": 7.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wonderful_pistachios_roasted_unsalted_225g",
+   "product": "Wonderful pistachios, roasted & unsalted",
+   "size": "225 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_vegan_margarine_800g",
+   "product": "Becel vegan margarine",
+   "size": "800 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_virgin_coconut_oil_860ml",
+   "product": "PC Organics virgin coconut oil",
+   "size": "860 ml",
+   "price": 15.99,
+   "regular": 18.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_virgin_coconut_oil_cold_pressed_16l",
+   "product": "PC virgin coconut oil, cold-pressed",
+   "size": "1.6 L",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_liquid_coconut_oil_250ml",
+   "product": "PC liquid coconut oil",
+   "size": "250 ml",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "suraj_coconut_oil_500ml",
+   "product": "Suraj coconut oil",
+   "size": "500 ml",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "suraj_coconut_oil_small_250ml",
+   "product": "Suraj coconut oil, small",
+   "size": "250 ml",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nutiva_organic_virgin_coconut_oil_444ml",
+   "product": "Nutiva organic virgin coconut oil",
+   "size": "444 ml",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_fields_virgin_coconut_oil_16l",
+   "product": "Organic Fields virgin coconut oil",
+   "size": "1.6 L",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "british_class_coconut_oil_500ml",
+   "product": "British Class coconut oil",
+   "size": "500 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beets_red_loose_perkg",
+   "product": "Beets, red, loose",
+   "size": "per kg",
+   "price": 5.49,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beets_bunched_1bunch",
+   "product": "Beets, bunched",
+   "size": "1 bunch",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_beets_bunch_699g",
+   "product": "Organic beets, bunch",
+   "size": "699 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beets_10_lb_bag_454kg",
+   "product": "Beets, 10 lb bag",
+   "size": "4.54 kg",
+   "price": 9.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beets_2_lb_bag_907g",
+   "product": "Beets, 2 lb bag",
+   "size": "907 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "beetology_red_beets_ready_to_eat_500g",
+   "product": "Beetology red beets, ready to eat",
+   "size": "500 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "italian_parsley_bunch_1bunch",
+   "product": "Italian parsley, bunch",
+   "size": "1 bunch",
+   "price": 2.75,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "curly_parsley_bunch_1bunch",
+   "product": "Curly parsley, bunch",
+   "size": "1 bunch",
+   "price": 2.75,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_fresh_parsley_leaves_8g",
+   "product": "PC fresh parsley leaves",
+   "size": "8 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_fresh_poultry_herb_blend_28g",
+   "product": "PC fresh poultry herb blend",
+   "size": "28 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_fresh_italian_herb_blend_28g",
+   "product": "PC fresh Italian herb blend",
+   "size": "28 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_fresh_soup_stew_herb_blend_28g",
+   "product": "PC fresh soup & stew herb blend",
+   "size": "28 g",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gourmet_garden_italian_herbs_paste_80g",
+   "product": "Gourmet Garden Italian herbs paste",
+   "size": "80 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gourmet_garden_lightly_dried_parsley_10g",
+   "product": "Gourmet Garden lightly dried parsley",
+   "size": "10 g",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_sliced_red_beets_frozen_500g",
+   "product": "PC sliced red beets, frozen",
+   "size": "500 g",
+   "price": 3.0,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "del_monte_diced_beets_canned_398ml",
+   "product": "Del Monte diced beets, canned",
+   "size": "398 ml",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bicks_pickled_sliced_beets_750ml",
+   "product": "Bick's pickled sliced beets",
+   "size": "750 ml",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_pickled_beet_chunks_750ml",
+   "product": "No Name pickled beet chunks",
+   "size": "750 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_sliced_pickled_beets_750ml",
+   "product": "No Name sliced pickled beets",
+   "size": "750 ml",
+   "price": 4.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kuhne_whole_pickled_baby_beets_500ml",
+   "product": "Kühne whole pickled baby beets",
+   "size": "500 ml",
+   "price": 4.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_parsley_flakes_15g",
+   "product": "No Name parsley flakes",
+   "size": "15 g",
+   "price": 2.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_parsley_flakes_large_55g",
+   "product": "No Name parsley flakes, large",
+   "size": "55 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "herbamare_original_herbed_sea_salt_250g",
+   "product": "Herbamare original herbed sea salt",
+   "size": "250 g",
+   "price": 6.25,
+   "regular": 6.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lakewood_organic_cold_pressed_beet_juice_blend_946ml",
+   "product": "Lakewood organic cold pressed beet juice blend",
+   "size": "946 ml",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "boursin_garlic_herbs_plant_based_spread_170g",
+   "product": "Boursin garlic & herbs plant-based spread",
+   "size": "170 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "boursin_gourmet_trio_cheese_240g",
+   "product": "Boursin Gourmet Trio cheese",
+   "size": "240 g",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_original_140g",
+   "product": "PC soft goat's cheese, original",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_original_large_300g",
+   "product": "PC soft goat's cheese, original, large",
+   "size": "300 g",
+   "price": 8.0,
+   "regular": 9.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_soft_goats_cheese_140g",
+   "product": "PC Blue Menu soft goat's cheese",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_soft_goats_cheese_large_300g",
+   "product": "PC Blue Menu soft goat's cheese, large",
+   "size": "300 g",
+   "price": 8.0,
+   "regular": 9.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_cranberry_140g",
+   "product": "PC soft goat's cheese, cranberry",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_cranberry_large_300g",
+   "product": "PC soft goat's cheese, cranberry, large",
+   "size": "300 g",
+   "price": 8.0,
+   "regular": 9.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_garlic_herb_140g",
+   "product": "PC soft goat's cheese, garlic & herb",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_chili_honey_140g",
+   "product": "PC soft goat's cheese, chili & honey",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soft_goats_cheese_fig_140g",
+   "product": "PC soft goat's cheese, fig",
+   "size": "140 g",
+   "price": 6.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_crumbled_goats_milk_chevre_165g",
+   "product": "PC crumbled goat's milk chèvre",
+   "size": "165 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_the_g_o_a_t_goats_cheese_variety_pack_420g",
+   "product": "PC The G.O.A.T. goat's cheese variety pack",
+   "size": "420 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_air_freshener_gel_fresh_170g",
+   "product": "No Name air freshener gel, fresh",
+   "size": "170 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_air_freshener_gel_lavender_170g",
+   "product": "No Name air freshener gel, lavender",
+   "size": "170 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_air_freshener_gel_raspberry_170g",
+   "product": "No Name air freshener gel, raspberry",
+   "size": "170 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_air_freshener_gel_tropical_170g",
+   "product": "No Name air freshener gel, tropical",
+   "size": "170 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_air_freshener_gel_apple_spice_170g",
+   "product": "No Name air freshener gel, apple spice",
+   "size": "170 g",
+   "price": 1.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_air_freshener_spray_linen_sky_230g",
+   "product": "Febreze air freshener spray, Linen & Sky",
+   "size": "230 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_air_freshener_spray_cherry_blossom_230g",
+   "product": "Febreze air freshener spray, cherry blossom",
+   "size": "230 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_air_freshener_spray_lavender_dreams_230g",
+   "product": "Febreze air freshener spray, lavender dreams",
+   "size": "230 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_air_freshener_spray_crisp_clean_230g",
+   "product": "Febreze air freshener spray, crisp clean",
+   "size": "230 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_bathroom_air_freshener_moonlight_breeze_75ml",
+   "product": "Febreze bathroom air freshener, Moonlight Breeze",
+   "size": "7.5 ml",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_bathroom_air_freshener_lavender_75ml",
+   "product": "Febreze bathroom air freshener, lavender",
+   "size": "7.5 ml",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_bathroom_air_freshener_cherry_blossom_8ml",
+   "product": "Febreze bathroom air freshener, cherry blossom",
+   "size": "8 ml",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_bathroom_air_freshener_soothe_restore_75ml",
+   "product": "Febreze bathroom air freshener, Soothe & Restore",
+   "size": "7.5 ml",
+   "price": 5.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "febreze_bathroom_air_freshener_linen_sky_2_pack_2x75ml",
+   "product": "Febreze bathroom air freshener, Linen & Sky, 2 pack",
+   "size": "2 x 7.5 ml",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_april_fresh_190_loads_416l",
+   "product": "Downy fabric softener, April Fresh, 190 loads",
+   "size": "4.16 L",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_april_fresh_120_loads_263l",
+   "product": "Downy fabric softener, April Fresh, 120 loads",
+   "size": "2.63 L",
+   "price": 9.99,
+   "regular": 11.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_free_gentle_120_loads_263l",
+   "product": "Downy fabric softener, Free & Gentle, 120 loads",
+   "size": "2.63 L",
+   "price": 9.99,
+   "regular": 11.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_purifying_fabric_rinse_cool_cotton_90_loads_18l",
+   "product": "Downy Purifying fabric rinse, Cool Cotton, 90 loads",
+   "size": "1.8 L",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_fabric_softener_fresh_scent_club_size_35l",
+   "product": "No Name fabric softener, fresh scent, club size",
+   "size": "3.5 L",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_cool_cotton_120_loads_263l",
+   "product": "Downy fabric softener, Cool Cotton, 120 loads",
+   "size": "2.63 L",
+   "price": 9.99,
+   "regular": 11.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_april_fresh_60_loads_131l",
+   "product": "Downy fabric softener, April Fresh, 60 loads",
+   "size": "1.31 L",
+   "price": 6.99,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_fabric_softener_free_gentle_60_loads_131l",
+   "product": "Downy fabric softener, Free & Gentle, 60 loads",
+   "size": "1.31 L",
+   "price": 6.99,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "downy_ultra_fabric_softener_lavender_vanilla_bean_83_loads_166l",
+   "product": "Downy Ultra fabric softener, lavender & vanilla bean, 83 loads",
+   "size": "1.66 L",
+   "price": 9.99,
+   "regular": 11.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eco_max_hypoallergenic_fabric_softener_3l",
+   "product": "Eco-Max hypoallergenic fabric softener",
+   "size": "3 L",
+   "price": 15.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_disinfectant_toilet_bowl_cleaner_710ml",
+   "product": "No Name disinfectant toilet bowl cleaner",
+   "size": "710 ml",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_power_toilet_bowl_cleaner_710ml",
+   "product": "Lysol Power toilet bowl cleaner",
+   "size": "710 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_toilet_cleaning_gel_lavender_jasmine_709ml",
+   "product": "Clorox toilet cleaning gel, lavender & jasmine",
+   "size": "709 ml",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scrubbing_bubbles_extra_power_toilet_bowl_cleaner_citrus_710ml",
+   "product": "Scrubbing Bubbles Extra Power toilet bowl cleaner, citrus",
+   "size": "710 ml",
+   "price": 5.29,
+   "regular": 5.79,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eco_max_toilet_bowl_cleaner_tea_tree_1l",
+   "product": "Eco-Max toilet bowl cleaner, tea tree",
+   "size": "1 L",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_power_toilet_bowl_cleaner_2_pack_2x710ml",
+   "product": "Lysol Power toilet bowl cleaner, 2 pack",
+   "size": "2 x 710 ml",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_power_toilet_bowl_cleaner_4_pack_4x946ml",
+   "product": "Lysol Power toilet bowl cleaner, 4 pack",
+   "size": "4 x 946 ml",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scrubbing_bubbles_toilet_cleaning_gel_stamp_rainshower_1pack",
+   "product": "Scrubbing Bubbles toilet cleaning gel stamp, Rainshower",
+   "size": "1 pack",
+   "price": 5.29,
+   "regular": 5.79,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_works_toilet_bowl_cleaner_709ml",
+   "product": "Green Works toilet bowl cleaner",
+   "size": "709 ml",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_oskar_broom_with_dustpan_1each",
+   "product": "Vileda Oskar broom with dustpan",
+   "size": "1 each",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_jumbo_angle_broom_with_dustpan_1each",
+   "product": "No Name jumbo angle broom with dustpan",
+   "size": "1 each",
+   "price": 11.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_3action_broom_1each",
+   "product": "Vileda 3Action broom",
+   "size": "1 each",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_super_angle_pet_pro_broom_with_step_on_dustpan_1each",
+   "product": "Vileda Super Angle Pet Pro broom with step-on dustpan",
+   "size": "1 each",
+   "price": 24.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_super_angle_one_sweep_broom_with_dustpan_1each",
+   "product": "Vileda Super Angle One Sweep broom with dustpan",
+   "size": "1 each",
+   "price": 23.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_h2pro_flat_mop_system_1each",
+   "product": "Vileda H2prO flat mop system",
+   "size": "1 each",
+   "price": 69.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_easywring_spin_mop_bucket_1each",
+   "product": "Vileda EasyWring spin mop & bucket",
+   "size": "1 each",
+   "price": 51.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_dustpan_set_1each",
+   "product": "Vileda dustpan set",
+   "size": "1 each",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "swiffer_sweep_mop_starter_kit_1kit",
+   "product": "Swiffer Sweep + Mop starter kit",
+   "size": "1 kit",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_microfibre_yacht_mop_1each",
+   "product": "No Name microfibre yacht mop",
+   "size": "1 each",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_bee_mop_classic_roller_mop_1each",
+   "product": "Vileda Bee Mop Classic roller mop",
+   "size": "1 each",
+   "price": 29.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_promist_max_spray_mop_1each",
+   "product": "Vileda ProMist Max spray mop",
+   "size": "1 each",
+   "price": 34.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vileda_supermop_1each",
+   "product": "Vileda SuperMop",
+   "size": "1 each",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_basket_coffee_filters_250_pack_250count",
+   "product": "No Name basket coffee filters, 250 pack",
+   "size": "250 count",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_basket_coffee_filters_100_pack_100count",
+   "product": "No Name basket coffee filters, 100 pack",
+   "size": "100 count",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_no_4_cone_coffee_filters_100_pack_100count",
+   "product": "No Name No. 4 cone coffee filters, 100 pack",
+   "size": "100 count",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_no_2_cone_coffee_filters_100_pack_100count",
+   "product": "No Name No. 2 cone coffee filters, 100 pack",
+   "size": "100 count",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "melitta_no_4_bamboo_coffee_filters_80_pack_80count",
+   "product": "Melitta No. 4 bamboo coffee filters, 80 pack",
+   "size": "80 count",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "melitta_basket_coffee_filters_100_pack_100count",
+   "product": "Melitta basket coffee filters, 100 pack",
+   "size": "100 count",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "keurig_reusable_coffee_filter_1each",
+   "product": "Keurig reusable coffee filter",
+   "size": "1 each",
+   "price": 25.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "batiste_dry_shampoo_original_200ml",
+   "product": "Batiste dry shampoo, original",
+   "size": "200 ml",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "batiste_dry_shampoo_beautiful_brunette_200ml",
+   "product": "Batiste dry shampoo, Beautiful Brunette",
+   "size": "200 ml",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "batiste_dry_shampoo_dark_hair_200ml",
+   "product": "Batiste dry shampoo, dark hair",
+   "size": "200 ml",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dove_dry_shampoo_fresh_coconut_142g",
+   "product": "Dove dry shampoo, fresh coconut",
+   "size": "142 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dove_dry_shampoo_flat_hair_142g",
+   "product": "Dove dry shampoo, flat hair",
+   "size": "142 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "dove_dry_shampoo_invisible_finish_142g",
+   "product": "Dove dry shampoo, invisible finish",
+   "size": "142 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "monday_haircare_original_dry_shampoo_with_keratin_200ml",
+   "product": "Monday Haircare original dry shampoo with keratin",
+   "size": "200 ml",
+   "price": 10.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "head_shoulders_classic_clean_2_in_1_shampoo_conditioner_370ml",
+   "product": "Head & Shoulders Classic Clean 2-in-1 shampoo + conditioner",
+   "size": "370 ml",
+   "price": 6.36,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "head_shoulders_clinical_oil_control_shampoo_400ml",
+   "product": "Head & Shoulders Clinical Oil Control shampoo",
+   "size": "400 ml",
+   "price": 13.16,
+   "regular": 15.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "head_shoulders_tea_tree_oil_2_in_1_shampoo_conditioner_370ml",
+   "product": "Head & Shoulders Tea Tree Oil 2-in-1 shampoo + conditioner",
+   "size": "370 ml",
+   "price": 6.36,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "head_shoulders_clinical_itch_relief_2_in_1_shampoo_400ml",
+   "product": "Head & Shoulders Clinical Itch Relief 2-in-1 shampoo",
+   "size": "400 ml",
+   "price": 13.16,
+   "regular": 15.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pantene_abundant_shampoo_400ml",
+   "product": "Pantene Abundant shampoo",
+   "size": "400 ml",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "claritin_allergy_eye_drops_10ml",
+   "product": "Claritin allergy eye drops",
+   "size": "10 ml",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "claritin_24_hour_non_drowsy_allergy_tablets_10_count_10count",
+   "product": "Claritin 24-hour non-drowsy allergy tablets, 10 count",
+   "size": "10 count",
+   "price": 13.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "drixoral_no_drip_original_nasal_spray_15ml",
+   "product": "Drixoral No Drip original nasal spray",
+   "size": "15 ml",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "a_vogel_pollinosan_allergy_tablets_120_count_120count",
+   "product": "A.Vogel Pollinosan allergy tablets, 120 count",
+   "size": "120 count",
+   "price": 15.99,
+   "regular": 18.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ufc_100_coconut_water_1l",
+   "product": "UFC 100% coconut water",
+   "size": "1 L",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kosa_coconut_water_1l",
+   "product": "Kosa coconut water",
+   "size": "1 L",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "vita_coco_coconut_water_1l",
+   "product": "Vita Coco coconut water",
+   "size": "1 L",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_coconut_water_1l",
+   "product": "PC Organics coconut water",
+   "size": "1 L",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ufc_100_coconut_water_6_pack_6x500ml",
+   "product": "UFC 100% coconut water, 6 pack",
+   "size": "6 x 500 ml",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "grace_coconut_water_500ml",
+   "product": "Grace coconut water",
+   "size": "500 ml",
+   "price": 1.5,
+   "regular": 2.19,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rubicon_organic_coconut_water_1l",
+   "product": "Rubicon organic coconut water",
+   "size": "1 L",
+   "price": 2.5,
+   "regular": 4.79,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "elan_organic_japanese_matcha_powder_250g",
+   "product": "Elan organic Japanese matcha powder",
+   "size": "250 g",
+   "price": 29.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "roynest_premium_organic_matcha_powder_50g",
+   "product": "Roynest premium organic matcha powder",
+   "size": "50 g",
+   "price": 11.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gold_kili_instant_matcha_latte_10_sachets_250g",
+   "product": "Gold Kili instant matcha latte, 10 sachets",
+   "size": "250 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tazo_matcha_latte_concentrate_946ml",
+   "product": "Tazo matcha latte concentrate",
+   "size": "946 ml",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tetley_super_green_matcha_tea_20_bags_20bags",
+   "product": "Tetley Super Green matcha tea, 20 bags",
+   "size": "20 bags",
+   "price": 4.0,
+   "regular": 4.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "davidstea_organic_vanilla_matcha_65g",
+   "product": "DavidsTea organic vanilla matcha",
+   "size": "65 g",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "davidstea_matcha_drink_mix_78g",
+   "product": "DavidsTea matcha drink mix",
+   "size": "78 g",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "davidstea_organic_strawberry_matcha_65g",
+   "product": "DavidsTea organic strawberry matcha",
+   "size": "65 g",
+   "price": 15.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "aiya_ceremonial_grade_organic_matcha_30g",
+   "product": "Aiya ceremonial grade organic matcha",
+   "size": "30 g",
+   "price": 42.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "organic_traditions_matcha_latte_mix_150g",
+   "product": "Organic Traditions matcha latte mix",
+   "size": "150 g",
+   "price": 19.0,
+   "regular": 20.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "roynest_vanilla_matcha_latte_mix_150g",
+   "product": "Roynest vanilla matcha latte mix",
+   "size": "150 g",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "roynest_strawberry_matcha_latte_mix_150g",
+   "product": "Roynest strawberry matcha latte mix",
+   "size": "150 g",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oatly_matcha_oat_drink_1l",
+   "product": "Oatly matcha oat drink",
+   "size": "1 L",
+   "price": 6.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "daiya_dairy_free_cheesecake_bites_original_170g",
+   "product": "Daiya dairy-free cheesecake bites, original",
+   "size": "170 g",
+   "price": 8.25,
+   "regular": 8.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "daiya_dairy_free_cheesecake_bites_strawberry_170g",
+   "product": "Daiya dairy-free cheesecake bites, strawberry",
+   "size": "170 g",
+   "price": 8.25,
+   "regular": 8.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_new_york_style_cheesecake_original_600g",
+   "product": "PC New York-style cheesecake, original",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_new_york_style_cheesecake_double_decker_600g",
+   "product": "PC New York-style cheesecake, double decker",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_new_york_style_cheesecake_cherry_topped_600g",
+   "product": "PC New York-style cheesecake, cherry-topped",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_new_york_style_cheesecake_wild_blueberry_600g",
+   "product": "PC New York-style cheesecake, wild blueberry",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_basque_cheesecake_600g",
+   "product": "PC Basque cheesecake",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_chocolate_basque_cheesecake_600g",
+   "product": "PC chocolate Basque cheesecake",
+   "size": "600 g",
+   "price": 12.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_sliced_cheesecake_selection_1kg",
+   "product": "PC sliced cheesecake selection",
+   "size": "1 kg",
+   "price": 20.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brownie_chocolate_cheesecake_8_inch_12kg",
+   "product": "Brownie chocolate cheesecake, 8 inch",
+   "size": "1.2 kg",
+   "price": 26.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "jell_o_no_bake_cheesecake_kit_314g",
+   "product": "Jell-O No Bake cheesecake kit",
+   "size": "314 g",
+   "price": 5.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "liberte_mediterranee_yogurt_salted_caramel_cheesecake_500g",
+   "product": "Liberté Méditerranée yogurt, salted caramel cheesecake",
+   "size": "500 g",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marie_morin_salted_caramel_cheesecake_single_100g",
+   "product": "Marie Morin salted caramel cheesecake, single",
+   "size": "100 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "la_rocca_brownie_chocolate_cheesecake_slice_149g",
+   "product": "La Rocca brownie chocolate cheesecake slice",
+   "size": "149 g",
+   "price": 3.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gold_seal_sardines_in_spring_water_125g",
+   "product": "Gold Seal sardines in spring water",
+   "size": "125 g",
+   "price": 2.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "gold_seal_sardines_in_soy_oil_125g",
+   "product": "Gold Seal sardines in soy oil",
+   "size": "125 g",
+   "price": 2.19,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_sardines_in_spring_water_106g",
+   "product": "Brunswick sardines in spring water",
+   "size": "106 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_golden_smoked_sardine_fillets_92g",
+   "product": "Brunswick golden smoked sardine fillets",
+   "size": "92 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_sardines_with_hot_peppers_106g",
+   "product": "Brunswick sardines with hot peppers",
+   "size": "106 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_sardines_in_tomato_sauce_106g",
+   "product": "Brunswick sardines in tomato sauce",
+   "size": "106 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_sardine_fillets_in_spring_water_100g",
+   "product": "Brunswick sardine fillets in spring water",
+   "size": "100 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brunswick_sardines_in_soy_oil_106g",
+   "product": "Brunswick sardines in soy oil",
+   "size": "106 g",
+   "price": 2.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_sardines_106g",
+   "product": "No Name sardines",
+   "size": "106 g",
+   "price": 1.89,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "millionnaires_mediterranean_sardines_106g",
+   "product": "Millionnaires Mediterranean sardines",
+   "size": "106 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clover_leaf_boneless_sardine_fillets_in_olive_oil_106g",
+   "product": "Clover Leaf boneless sardine fillets in olive oil",
+   "size": "106 g",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clover_leaf_brisling_sardines_in_olive_oil_106g",
+   "product": "Clover Leaf brisling sardines in olive oil",
+   "size": "106 g",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mega_sardines_in_tomato_sauce_155g",
+   "product": "Mega sardines in tomato sauce",
+   "size": "155 g",
+   "price": 1.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mega_sardines_in_tomato_sauce_chili_155g",
+   "product": "Mega sardines in tomato sauce, chili",
+   "size": "155 g",
+   "price": 1.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_smooth_almond_butter_340g",
+   "product": "PC Blue Menu smooth almond butter",
+   "size": "340 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_crunchy_almond_butter_340g",
+   "product": "PC Blue Menu crunchy almond butter",
+   "size": "340 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nuts_to_you_smooth_almond_butter_365g",
+   "product": "Nuts to You smooth almond butter",
+   "size": "365 g",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ofood_gochujang_chili_sauce_215g",
+   "product": "O'Food gochujang chili sauce",
+   "size": "215 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ofood_gochujang_hot_pepper_paste_500g",
+   "product": "O'Food gochujang hot pepper paste",
+   "size": "500 g",
+   "price": 6.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sempio_gochujang_hot_pepper_paste_500g",
+   "product": "Sempio gochujang hot pepper paste",
+   "size": "500 g",
+   "price": 7.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_gochujang_wing_sauce_350ml",
+   "product": "PC gochujang wing sauce",
+   "size": "350 ml",
+   "price": 4.0,
+   "regular": 4.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_memories_of_seoul_gochujang_chili_sauce_350ml",
+   "product": "PC Memories of Seoul gochujang chili sauce",
+   "size": "350 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lee_kum_kee_chiu_chow_style_chili_crisp_oil_205g",
+   "product": "Lee Kum Kee Chiu Chow style chili crisp oil",
+   "size": "205 g",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "arih_king_cup_gochujang_butter_noodles_125g",
+   "product": "Arih King Cup gochujang butter noodles",
+   "size": "125 g",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "arih_modern_noodle_gochujang_butter_540g",
+   "product": "Arih Modern Noodle gochujang butter",
+   "size": "540 g",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_gochujang_caramel_popcorn_220g",
+   "product": "PC gochujang caramel popcorn",
+   "size": "220 g",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_gochujang_sweet_spicy_chicken_bites_700g",
+   "product": "PC gochujang sweet & spicy chicken bites",
+   "size": "700 g",
+   "price": 18.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_gochujang_sweet_spicy_chicken_wings_907g",
+   "product": "PC gochujang sweet & spicy chicken wings",
+   "size": "907 g",
+   "price": 18.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "wong_wing_honey_garlic_pork_400g",
+   "product": "Wong Wing honey garlic pork",
+   "size": "400 g",
+   "price": 7.0,
+   "regular": 8.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_refried_pinto_beans_398ml",
+   "product": "Old El Paso refried pinto beans",
+   "size": "398 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "old_el_paso_refried_beans_with_green_chilies_398ml",
+   "product": "Old El Paso refried beans with green chilies",
+   "size": "398 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "la_costena_refried_pinto_beans_546ml",
+   "product": "La Costeña refried pinto beans",
+   "size": "546 ml",
+   "price": 3.0,
+   "regular": 3.69,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "la_costena_refried_black_beans_546ml",
+   "product": "La Costeña refried black beans",
+   "size": "546 ml",
+   "price": 3.0,
+   "regular": 3.69,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_refried_pinto_beans_398ml",
+   "product": "No Name refried pinto beans",
+   "size": "398 ml",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_refried_pinto_beans_with_green_chilies_398ml",
+   "product": "No Name refried pinto beans with green chilies",
+   "size": "398 ml",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "siete_vegan_refried_pinto_beans_454g",
+   "product": "Siete vegan refried pinto beans",
+   "size": "454 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "siete_vegan_refried_black_beans_454g",
+   "product": "Siete vegan refried black beans",
+   "size": "454 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nanak_desi_ghee_small_400g",
+   "product": "Nanak desi ghee, small",
+   "size": "400 g",
+   "price": 8.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nanak_desi_ghee_medium_800g",
+   "product": "Nanak desi ghee, medium",
+   "size": "800 g",
+   "price": 16.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "nanak_desi_ghee_large_16kg",
+   "product": "Nanak desi ghee, large",
+   "size": "1.6 kg",
+   "price": 28.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brars_desi_ghee_800g",
+   "product": "Brar's desi ghee",
+   "size": "800 g",
+   "price": 17.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "brars_desi_ghee_large_16kg",
+   "product": "Brar's desi ghee, large",
+   "size": "1.6 kg",
+   "price": 28.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "becel_original_margarine_small_400g",
+   "product": "Becel original margarine, small",
+   "size": "400 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "talenti_roman_raspberry_sorbetto_473ml",
+   "product": "Talenti roman raspberry sorbetto",
+   "size": "473 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "talenti_alphonso_mango_sorbetto_473ml",
+   "product": "Talenti Alphonso mango sorbetto",
+   "size": "473 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "talenti_summer_strawberry_sorbetto_473ml",
+   "product": "Talenti Summer strawberry sorbetto",
+   "size": "473 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "island_way_sorbet_in_fruit_shells_700ml",
+   "product": "Island Way Sorbet in fruit shells",
+   "size": "700 ml",
+   "price": 17.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "righteous_strawberry_rhubarb_sorbetto_473ml",
+   "product": "Righteous strawberry rhubarb sorbetto",
+   "size": "473 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "righteous_lemon_lime_sorbetto_473ml",
+   "product": "Righteous lemon lime sorbetto",
+   "size": "473 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "righteous_blueberry_limeade_sorbetto_473ml",
+   "product": "Righteous blueberry limeade sorbetto",
+   "size": "473 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "righteous_raspberry_lime_sorbetto_bars_4_pack_4x88ml",
+   "product": "Righteous raspberry lime sorbetto bars, 4 pack",
+   "size": "4 x 88 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "righteous_mango_pineapple_sorbetto_bars_4_pack_4x88ml",
+   "product": "Righteous mango pineapple sorbetto bars, 4 pack",
+   "size": "4 x 88 ml",
+   "price": 8.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "talenti_mediterranean_mint_gelato_473ml",
+   "product": "Talenti Mediterranean mint gelato",
+   "size": "473 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "talenti_caramel_cookie_crunch_gelato_473ml",
+   "product": "Talenti Caramel cookie crunch gelato",
+   "size": "473 ml",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_potato_egg_salad_large_125kg",
+   "product": "Reser's potato & egg salad, large",
+   "size": "1.25 kg",
+   "price": 7.0,
+   "regular": 8.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_potato_egg_salad_454g",
+   "product": "Reser's potato & egg salad",
+   "size": "454 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_potato_salad_large_125kg",
+   "product": "Reser's potato salad, large",
+   "size": "1.25 kg",
+   "price": 7.0,
+   "regular": 8.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_potato_salad_454g",
+   "product": "Reser's potato salad",
+   "size": "454 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_gourmet_red_skin_potato_salad_136kg",
+   "product": "Reser's gourmet red skin potato salad",
+   "size": "1.36 kg",
+   "price": 8.0,
+   "regular": 10.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resers_red_skin_potato_salad_181kg",
+   "product": "Reser's red skin potato salad",
+   "size": "1.81 kg",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "summer_fresh_dill_pickle_potato_salad_700g",
+   "product": "Summer Fresh dill pickle potato salad",
+   "size": "700 g",
+   "price": 9.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "swiss_chalet_loaded_potato_salad_400g",
+   "product": "Swiss Chalet loaded potato salad",
+   "size": "400 g",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_little_gems_mixed_mini_potatoes_680g",
+   "product": "PC Little Gems mixed mini potatoes",
+   "size": "680 g",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "kraft_maple_dijon_dressing_marinade_355ml",
+   "product": "Kraft Maple & Dijon dressing & marinade",
+   "size": "355 ml",
+   "price": 3.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_egg_whites_1_kg_1kg",
+   "product": "PC Blue Menu egg whites, 1 kg",
+   "size": "1 kg",
+   "price": 9.0,
+   "regular": 9.5,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "burnbrae_farms_naturegg_simply_egg_whites_500ml",
+   "product": "Burnbrae Farms Naturegg Simply Egg Whites",
+   "size": "500 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_free_run_egg_whites_500g",
+   "product": "PC Blue Menu free-run egg whites",
+   "size": "500 g",
+   "price": 5.25,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "burnbrae_farms_naturegg_free_run_egg_whites_500g",
+   "product": "Burnbrae Farms Naturegg free run egg whites",
+   "size": "500 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_free_range_egg_whites_500g",
+   "product": "PC Organics free-range egg whites",
+   "size": "500 g",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "burnbrae_farms_egg_creations_liquid_egg_original_500g",
+   "product": "Burnbrae Farms Egg Creations liquid egg, original",
+   "size": "500 g",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "egglife_egg_white_wraps_original_170g",
+   "product": "Egglife egg white wraps, original",
+   "size": "170 g",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_yolks_extra_broad_egg_white_noodles_340g",
+   "product": "No Yolks extra broad egg white noodles",
+   "size": "340 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_yolks_dumpling_egg_white_noodles_340g",
+   "product": "No Yolks dumpling egg white noodles",
+   "size": "340 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "schneiders_egg_white_cheddar_breakfast_sandwiches_248g",
+   "product": "Schneiders egg white & cheddar breakfast sandwiches",
+   "size": "248 g",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "schneiders_egg_white_cottage_cheese_chive_breakfast_bites_224g",
+   "product": "Schneiders egg white, cottage cheese & chive breakfast bites",
+   "size": "224 g",
+   "price": 7.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "veggies_made_great_spinach_egg_white_frittatas_340g",
+   "product": "Veggies Made Great spinach egg white frittatas",
+   "size": "340 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "eggbakes_spinach_ricotta_quiche_bakes_4_pack_340g",
+   "product": "EggBakes! spinach & ricotta quiche bakes, 4 pack",
+   "size": "340 g",
+   "price": 8.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_meringue_nests_96g",
+   "product": "PC meringue nests",
+   "size": "96 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "rxbar_blueberry_protein_bar_52g",
+   "product": "RXBAR blueberry protein bar",
+   "size": "52 g",
+   "price": 2.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pork_tenderloin_2_pack_perkg",
+   "product": "Pork tenderloin, 2 pack",
+   "size": "per kg",
+   "price": 11.88,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pork_tenderloin_single_perkg",
+   "product": "Pork tenderloin, single",
+   "size": "per kg",
+   "price": 15.41,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pork_back_ribs_2_pack_perkg",
+   "product": "Pork back ribs, 2 pack",
+   "size": "per kg",
+   "price": 17.64,
+   "regular": null,
+   "unit": "per_kg",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_pork_tenderloin_herbs_parmesan_600g",
+   "product": "Marcangelo pork tenderloin, herbs & parmesan",
+   "size": "600 g",
+   "price": 11.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_seasoned_pork_loin_roast_maple_apple_730g",
+   "product": "PC seasoned pork loin roast, maple apple",
+   "size": "730 g",
+   "price": 13.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_magic_tape_3_4_in_x_18_yd_1roll",
+   "product": "Scotch magic tape, 3/4 in x 18 yd",
+   "size": "1 roll",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_magic_tape_3_pack_3pack",
+   "product": "Scotch magic tape, 3 pack",
+   "size": "3 pack",
+   "price": 11.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_super_hold_tape_with_dispenser_1roll",
+   "product": "Scotch Super-Hold tape with dispenser",
+   "size": "1 roll",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_heavy_duty_shipping_tape_1roll",
+   "product": "Scotch heavy duty shipping tape",
+   "size": "1 roll",
+   "price": 9.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_masking_tape_24_mm_x_55_m_1roll",
+   "product": "Scotch masking tape, 24 mm x 55 m",
+   "size": "1 roll",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_gift_wrap_tape_3_4_in_x_650_in_1roll",
+   "product": "Scotch Gift-Wrap tape, 3/4 in x 650 in",
+   "size": "1 roll",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_packaging_tape_1roll",
+   "product": "Scotch packaging tape",
+   "size": "1 roll",
+   "price": 9.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "scotch_wall_safe_tape_19_mm_x_16_5_m_1roll",
+   "product": "Scotch Wall-Safe tape, 19 mm x 16.5 m",
+   "size": "1 roll",
+   "price": 4.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "3m_multi_surface_painters_tape_1roll",
+   "product": "3M multi-surface painter's tape",
+   "size": "1 roll",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sharpie_pocket_highlighters_4_pack_4pack",
+   "product": "Sharpie pocket highlighters, 4 pack",
+   "size": "4 pack",
+   "price": 5.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "sharpie_highlighters_4_pack_4pack",
+   "product": "Sharpie highlighters, 4 pack",
+   "size": "4 pack",
+   "price": 4.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bic_brite_liner_grip_pastel_highlighters_6_pack_6pack",
+   "product": "Bic Brite Liner Grip pastel highlighters, 6 pack",
+   "size": "6 pack",
+   "price": 6.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_disinfectant_wipes_lemon_75wipes",
+   "product": "No Name disinfectant wipes, lemon",
+   "size": "75 wipes",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_disinfectant_wipes_fresh_scent_75wipes",
+   "product": "No Name disinfectant wipes, fresh scent",
+   "size": "75 wipes",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_disinfectant_wipes_lemon_small_35wipes",
+   "product": "No Name disinfectant wipes, lemon, small",
+   "size": "35 wipes",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_citrus_3_pack_3x110wip",
+   "product": "Lysol disinfecting wipes, citrus, 3 pack",
+   "size": "3 x 110 wipes",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_value_pack_3_pack_3x110wip",
+   "product": "Lysol disinfecting wipes, value pack, 3 pack",
+   "size": "3 x 110 wipes",
+   "price": 19.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_citrus_75wipes",
+   "product": "Lysol disinfecting wipes, citrus",
+   "size": "75 wipes",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_citrus_2_pack_2x110wip",
+   "product": "Lysol disinfecting wipes, citrus, 2 pack",
+   "size": "2 x 110 wipes",
+   "price": 14.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_spring_waterfall_75wipes",
+   "product": "Lysol disinfecting wipes, Spring Waterfall",
+   "size": "75 wipes",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "lysol_disinfecting_wipes_mango_hibiscus_75wipes",
+   "product": "Lysol disinfecting wipes, mango & hibiscus",
+   "size": "75 wipes",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "green_works_cleaning_wipes_unscented_75wipes",
+   "product": "Green Works cleaning wipes, unscented",
+   "size": "75 wipes",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_disinfecting_wipes_coconut_waterlily_75wipes",
+   "product": "Clorox disinfecting wipes, coconut & waterlily",
+   "size": "75 wipes",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_disinfecting_wipes_grapefruit_orange_blossom_75wipes",
+   "product": "Clorox disinfecting wipes, grapefruit & orange blossom",
+   "size": "75 wipes",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_disinfecting_wipes_lemon_fresh_75wipes",
+   "product": "Clorox disinfecting wipes, lemon fresh",
+   "size": "75 wipes",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_disinfecting_wipes_fresh_scent_75wipes",
+   "product": "Clorox disinfecting wipes, fresh scent",
+   "size": "75 wipes",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "clorox_disinfecting_wipes_lavender_75wipes",
+   "product": "Clorox disinfecting wipes, lavender",
+   "size": "75 wipes",
+   "price": 6.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oxiclean_max_force_stain_remover_spray_354ml",
+   "product": "OxiClean Max Force stain remover spray",
+   "size": "354 ml",
+   "price": 5.99,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oxiclean_laundry_stain_remover_spray_650ml",
+   "product": "OxiClean laundry stain remover spray",
+   "size": "650 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "shout_laundry_stain_remover_spray_650ml",
+   "product": "Shout laundry stain remover spray",
+   "size": "650 ml",
+   "price": 5.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "tide_rescue_laundry_stain_remover_22oz",
+   "product": "Tide Rescue laundry stain remover",
+   "size": "22 oz",
+   "price": 5.99,
+   "regular": 7.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_soil_stain_laundry_stain_remover_650ml",
+   "product": "PC soil & stain laundry stain remover",
+   "size": "650 ml",
+   "price": 3.29,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resolve_gold_oxi_action_pre_treat_375ml",
+   "product": "Resolve Gold Oxi-Action pre-treat",
+   "size": "375 ml",
+   "price": 9.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resolve_spray_n_wash_stain_remover_946ml",
+   "product": "Resolve Spray 'n Wash stain remover",
+   "size": "946 ml",
+   "price": 7.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "resolve_oxi_action_laundry_stain_remover_650ml",
+   "product": "Resolve Oxi-Action laundry stain remover",
+   "size": "650 ml",
+   "price": 7.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "shout_laundry_stain_remover_refill_38l",
+   "product": "Shout laundry stain remover refill",
+   "size": "3.8 L",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "oxiclean_max_force_stain_remover_gel_stick_183ml",
+   "product": "OxiClean Max Force stain remover gel stick",
+   "size": "183 ml",
+   "price": 5.99,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_stainless_steel_to_go_cutlery_set_1set",
+   "product": "PC stainless steel to-go cutlery set",
+   "size": "1 set",
+   "price": 10.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_to_go_cutlery_set_1set",
+   "product": "PC To-go cutlery set",
+   "size": "1 set",
+   "price": 7.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "no_name_birch_cutlery_set_150_pack_150count",
+   "product": "No Name birch cutlery set, 150 pack",
+   "size": "150 count",
+   "price": 9.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_planet_first_paper_cutlery_24_pack_24count",
+   "product": "PC Planet First paper cutlery, 24 pack",
+   "size": "24 count",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_planet_first_paper_forks_25_pack_25count",
+   "product": "PC Planet First paper forks, 25 pack",
+   "size": "25 count",
+   "price": 3.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "everyday_essentials_stainless_steel_flatware_set_50_piece_50pieces",
+   "product": "Everyday Essentials stainless steel flatware set, 50 piece",
+   "size": "50 pieces",
+   "price": 24.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "otasty_vegetable_chicken_dumplings_567g",
+   "product": "O'Tasty vegetable & chicken dumplings",
+   "size": "567 g",
+   "price": 5.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "t_t_pork_leek_potstickers_567g",
+   "product": "T&T pork & leek potstickers",
+   "size": "567 g",
+   "price": 5.0,
+   "regular": 5.5,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bibigo_mini_wontons_chicken_vegetable_680g",
+   "product": "Bibigo mini wontons, chicken & vegetable",
+   "size": "680 g",
+   "price": 7.99,
+   "regular": 8.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "samyang_carbonara_spicy_chicken_dumplings_700g",
+   "product": "Samyang carbonara spicy chicken dumplings",
+   "size": "700 g",
+   "price": 10.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "bibigo_steamed_dumplings_pork_vegetable_187g",
+   "product": "Bibigo steamed dumplings, pork & vegetable",
+   "size": "187 g",
+   "price": 3.99,
+   "regular": 4.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_double_cream_brie_200g",
+   "product": "PC double cream brie",
+   "size": "200 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_double_cream_brie_large_450g",
+   "product": "PC double cream brie, large",
+   "size": "450 g",
+   "price": 12.0,
+   "regular": 14.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "ziggys_double_cream_brie_450g",
+   "product": "Ziggy's double cream brie",
+   "size": "450 g",
+   "price": 12.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "alexis_de_portneuf_brise_du_matin_brie_125g",
+   "product": "Alexis de Portneuf Brise du Matin brie",
+   "size": "125 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_blue_menu_light_brie_175g",
+   "product": "PC Blue Menu light brie",
+   "size": "175 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "agropur_notre_dame_brie_170g",
+   "product": "Agropur Notre-Dame brie",
+   "size": "170 g",
+   "price": 7.0,
+   "regular": 7.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_camembert_170g",
+   "product": "PC camembert",
+   "size": "170 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "monsieur_gustav_double_cream_brie_125g",
+   "product": "Monsieur Gustav double cream brie",
+   "size": "125 g",
+   "price": 5.0,
+   "regular": 6.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "alexis_de_portneuf_lactose_free_brie_125g",
+   "product": "Alexis de Portneuf lactose-free brie",
+   "size": "125 g",
+   "price": 6.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "entremont_double_cream_brie_227g",
+   "product": "Entremont double cream brie",
+   "size": "227 g",
+   "price": 7.0,
+   "regular": 8.49,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "entremont_camembert_227g",
+   "product": "Entremont camembert",
+   "size": "227 g",
+   "price": 7.0,
+   "regular": 8.99,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "alexis_de_portneuf_saint_honore_triple_cream_brie_200g",
+   "product": "Alexis de Portneuf Saint-Honoré triple cream brie",
+   "size": "200 g",
+   "price": 10.49,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mastro_genoa_salami_150g",
+   "product": "Mastro Genoa salami",
+   "size": "150 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mastro_genoa_salami_large_600g",
+   "product": "Mastro Genoa salami, large",
+   "size": "600 g",
+   "price": 12.5,
+   "regular": 14.5,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mastro_italian_style_charcuterie_trio_100g",
+   "product": "Mastro Italian style charcuterie trio",
+   "size": "100 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mastro_signature_flavours_charcuterie_trio_100g",
+   "product": "Mastro Signature Flavours charcuterie trio",
+   "size": "100 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "mastro_hot_genoa_salami_150g",
+   "product": "Mastro Hot Genoa salami",
+   "size": "150 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pillers_hungarian_salami_150g",
+   "product": "Piller's Hungarian salami",
+   "size": "150 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pillers_dry_cured_smoked_german_salami_150g",
+   "product": "Piller's Dry cured smoked German salami",
+   "size": "150 g",
+   "price": 6.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "marcangelo_antipasto_misto_85g",
+   "product": "Marcangelo Antipasto misto",
+   "size": "85 g",
+   "price": 7.5,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cedar_valley_pita_chips_garlic_herb_180g",
+   "product": "Cedar Valley pita chips, garlic & herb",
+   "size": "180 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cedar_valley_pita_chips_everything_bagel_180g",
+   "product": "Cedar Valley pita chips, everything bagel",
+   "size": "180 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "cedar_valley_pita_chips_zaatar_180g",
+   "product": "Cedar Valley pita chips, za'atar",
+   "size": "180 g",
+   "price": 4.99,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stacys_simply_naked_pita_chips_227g",
+   "product": "Stacy's Simply Naked pita chips",
+   "size": "227 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "stacys_parmesan_garlic_herb_pita_chips_227g",
+   "product": "Stacy's parmesan garlic & herb pita chips",
+   "size": "227 g",
+   "price": 5.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "keebler_pita_crackers_sea_salt_247g",
+   "product": "Keebler pita crackers, sea salt",
+   "size": "247 g",
+   "price": 3.79,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_mini_pita_crackers_sea_salt_142g",
+   "product": "PC mini pita crackers, sea salt",
+   "size": "142 g",
+   "price": 3.0,
+   "regular": null,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_pita_crackers_garlic_parmesan_herb_142g",
+   "product": "PC pita crackers, garlic, parmesan & herb",
+   "size": "142 g",
+   "price": 2.5,
+   "regular": 3.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
+  },
+  {
+   "id": "pc_organics_baked_pita_crackers_sea_salt_142g",
+   "product": "PC Organics baked pita crackers, sea salt",
+   "size": "142 g",
+   "price": 3.75,
+   "regular": 4.0,
+   "unit": "each",
+   "match": "exact",
+   "note": ""
   }
  ]
 }

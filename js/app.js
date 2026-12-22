@@ -41,18 +41,36 @@ function wireBrand(root, rerender){ root.querySelectorAll("select[data-b]").forE
 
 /* ---------- state */
 const START_PRESETS = [
-  {id:"dc", name:"UW campus (Davis Centre)", lat:43.4728, lon:-80.5422},
-  {id:"v1", name:"UW Village 1 (V1)", lat:43.4705, lon:-80.5505},
-  /* residences below: Esri geocoder, Nov 10 2026 (REV by name; UWP and CLV by the postal codes on UW Campus Housing's mailing-address page; CMH by its street address) */
-  {id:"rev", name:"UW Ron Eydt Village (REV)", lat:43.47025, lon:-80.55399},
-  {id:"mkv", name:"UW Mackenzie King Village (MKV)", lat:43.4704, lon:-80.5523}, /* between REV and V1, as Sifio described */
-  {id:"uwp", name:"UW Place (UWP)", lat:43.47038, lon:-80.53382},
-  {id:"cmh", name:"UW Claudette Millar Hall (CMH)", lat:43.47024, lon:-80.53601},
-  {id:"clv", name:"UW Columbia Lake Village", lat:43.47097, lon:-80.55933},
-  {id:"lau", name:"Laurier campus", lat:43.4738, lon:-80.5275},
-  {id:"lester", name:"Lester & Sunview (student housing)", lat:43.4765, lon:-80.5355},
-  {id:"up", name:"Uptown Waterloo", lat:43.4655, lon:-80.5225},
-  {id:"dtk", name:"Downtown Kitchener", lat:43.451, lon:-80.4925}
+  {id:"dc", name:"UW campus (Davis Centre)", lat:43.4728, lon:-80.5422, g:"Campuses and areas"},
+  {id:"lau", name:"Laurier campus", lat:43.4738, lon:-80.5275, g:"Campuses and areas"},
+  {id:"lester", name:"Lester & Sunview (student housing)", lat:43.4765, lon:-80.5355, g:"Campuses and areas"},
+  {id:"up", name:"Uptown Waterloo", lat:43.4655, lon:-80.5225, g:"Campuses and areas"},
+  {id:"dtk", name:"Downtown Kitchener", lat:43.451, lon:-80.4925, g:"Campuses and areas"},
+  {id:"v1", name:"UW Village 1 (V1)", lat:43.4705, lon:-80.5505, g:"UW residences"},
+  /* UW residences below: Esri geocoder, Nov 10 2026 (REV by name; UWP and CLV by the postal codes on UW Campus Housing's mailing-address page; CMH by its street address) */
+  {id:"rev", name:"UW Ron Eydt Village (REV)", lat:43.47025, lon:-80.55399, g:"UW residences"},
+  {id:"mkv", name:"UW Mackenzie King Village (MKV)", lat:43.4704, lon:-80.5523, g:"UW residences"}, /* between REV and V1, as Sifio described */
+  {id:"uwp", name:"UW Place (UWP)", lat:43.47038, lon:-80.53382, g:"UW residences"},
+  {id:"cmh", name:"UW Claudette Millar Hall (CMH)", lat:43.47024, lon:-80.53601, g:"UW residences"},
+  {id:"clv", name:"UW Columbia Lake Village", lat:43.47097, lon:-80.55933, g:"UW residences"},
+  /* Laurier residences: the list on students.wlu.ca, Dec 21 2026. Buildings with a street address: Esri geocoder (score 100). Halls on campus: OpenStreetMap by name. Leupold Residence couldn't be located, so it isn't listed. */
+  {id:"l-bouckaert", name:"Laurier Bouckaert Hall", lat:43.47291, lon:-80.52716, g:"Laurier residences"},
+  {id:"l-bricker", name:"Laurier Bricker Residence", lat:43.47246, lon:-80.52725, g:"Laurier residences"},
+  {id:"l-conrad", name:"Laurier Clara Conrad Hall", lat:43.47488, lon:-80.52708, g:"Laurier residences"},
+  {id:"l-euler", name:"Laurier Euler Residence", lat:43.47294, lon:-80.52796, g:"Laurier residences"},
+  {id:"l-king", name:"Laurier King Street Residence", lat:43.47448, lon:-80.5241, g:"Laurier residences"},
+  {id:"l-little", name:"Laurier Little House", lat:43.47332, lon:-80.52764, g:"Laurier residences"},
+  {id:"l-macdonald", name:"Laurier Macdonald House", lat:43.47372, lon:-80.52804, g:"Laurier residences"},
+  {id:"l-regina", name:"Laurier Regina Residence", lat:43.4749, lon:-80.52345, g:"Laurier residences"},
+  {id:"l-wch", name:"Laurier Waterloo College Hall", lat:43.47144, lon:-80.532, g:"Laurier residences"},
+  {id:"l-willison", name:"Laurier Willison Hall", lat:43.47368, lon:-80.52669, g:"Laurier residences"},
+  {id:"l-marshall", name:"Laurier Marshall Street Apartments", lat:43.47366, lon:-80.52143, g:"Laurier residences"},
+  {id:"l-181lester", name:"Laurier 181 Lester St Apartments", lat:43.4711, lon:-80.53242, g:"Laurier residences"},
+  {id:"l-201lester", name:"Laurier 201 Lester St Apartments", lat:43.47197, lon:-80.53345, g:"Laurier residences"},
+  {id:"l-260regina", name:"Laurier 260 Regina St Apartments", lat:43.47745, lon:-80.52359, g:"Laurier residences"},
+  {id:"l-32univ", name:"Laurier 32 University Ave Apartments", lat:43.47736, lon:-80.52289, g:"Laurier residences"},
+  {id:"l-308king", name:"Laurier 308 King St Apartments", lat:43.47869, lon:-80.52512, g:"Laurier residences"},
+  {id:"l-53bricker", name:"Laurier 53 Bricker Ave Apartments", lat:43.4716, lon:-80.52799, g:"Laurier residences"}
 ];
 const S = { cart:{}, start:{...START_PRESETS[0]}, pending:null, mode:"walk", zoom:"near", sort:"rec", aisle:"All", q:"", shopSort:"aisle", open:null, cmp:{}, gmap:null };
 const QMAX = 99;
@@ -492,7 +510,7 @@ function renderSplit(R){
 /* ---------- checkout: start + mode */
 function renderStart(){
   const custom = !START_PRESETS.some(p=>p.id===S.start.id);
-  $("#startSel").innerHTML = START_PRESETS.map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join("") + (custom?`<option value="pin">${S.start.id==="addr" ? "Your address: "+esc(S.start.name) : `Pin on map (${S.start.lat.toFixed(4)}, ${S.start.lon.toFixed(4)})`}</option>`:"");
+  $("#startSel").innerHTML = [...new Set(START_PRESETS.map(p=>p.g))].map(g=>`<optgroup label="${esc(g)}">${START_PRESETS.filter(p=>p.g===g).map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join("")}</optgroup>`).join("") + (custom?`<option value="pin">${S.start.id==="addr" ? "Your address: "+esc(S.start.name) : `Pin on map (${S.start.lat.toFixed(4)}, ${S.start.lon.toFixed(4)})`}</option>`:"");
   $("#startSel").value = custom ? "pin" : S.start.id;
 }
 $("#startSel").addEventListener("change", e=>{ const p=START_PRESETS.find(x=>x.id===e.target.value); if(!p) return; setStart({...p}); });
@@ -731,6 +749,42 @@ function whyTrade(top, cheapest, fastest){
   if (fastest!==top && fastest.tr.min<top.tr.min && fastest.b.full>top.b.full+0.005) out.push(`${esc(fastest.s.name)} is ${top.tr.min-fastest.tr.min} min closer but ${money(fastest.b.full-top.b.full)} more, so the lower price wins.`);
   return out.join(" ");
 }
+/* ---------- store hours: s.hrs = {w: Sunday..Saturday as [open, close] in 24-hour time, x: dated exceptions (null = closed), u: weekdays not confirmed} */
+const DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const clock = h => { if (h===0||h===24) return "midnight"; const m=Math.round((h%1)*60), t=Math.floor(h); return `${t%12||12}${m?":"+String(m).padStart(2,"0"):""} ${t<12?"AM":"PM"}`; };
+/* the time in Waterloo, whatever the visitor's device is set to */
+function storeNow(){ const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Toronto",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value])); return {d:new Date(Date.UTC(+p.year,p.month-1,+p.day)), min:+p.hour*60+ +p.minute}; }
+const addDays=(d,n)=>new Date(d.getTime()+n*864e5), iso=d=>d.toISOString().slice(0,10);
+/* days when stores often change their hours: Ontario public holidays, Easter Sunday, and the days around Christmas and New Year */
+function isHoliday(d){
+  const y=d.getUTCFullYear(), md=iso(d).slice(5), m=d.getUTCMonth()+1, day=d.getUTCDate(), w=d.getUTCDay();
+  if (["01-01","07-01","12-24","12-25","12-26","12-31"].includes(md)) return true;
+  if (w===1 && ((m===2&&day>14&&day<22) || (m===5&&day>17&&day<25) || (m===9&&day<8) || (m===10&&day>7&&day<15))) return true;
+  const a=y%19,b=Math.floor(y/100),c=y%100,h=(19*a+b-Math.floor(b/4)-Math.floor((b-Math.floor((b+8)/25)+1)/3)+15)%30,l=(32+2*(b%4)+2*Math.floor(c/4)-h-c%4)%7,k=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*k+114)/31),da=(h+l-7*k+114)%31+1, e=Date.UTC(y,mo-1,da);
+  return d.getTime()===e || d.getTime()===e-2*864e5;
+}
+function hoursOn(s,d){ const k=iso(d), w=d.getUTCDay(); if (k in s.hrs.x) return {h:s.hrs.x[k], sure:true}; const hol=isHoliday(d); return {h:s.hrs.w[w], hol, sure:!hol && !s.hrs.u.includes(w)}; }
+/* one short line: open, closed, or closing before (or just after) you'd get there */
+function openInfo(s, trip){
+  if (!s.hrs) return null;
+  const {d,min}=storeNow(), t=hoursOn(s,d), about=t.sure?"":" (check first)";
+  if (t.hol) return {k:"warn", t:"Holiday today, check the hours"};
+  if (t.h && min<t.h[0]*60) return {k:"shut", t:`Closed now, opens ${clock(t.h[0])}${about}`};
+  if (t.h && min<t.h[1]*60){ const left=t.h[1]*60-min-trip;
+    if (left<=0) return {k:"warn", t:`Closes ${clock(t.h[1])}, before you'd get there${about}`};
+    if (left<30) return {k:"warn", t:`Closes ${clock(t.h[1])}, soon after you'd get there${about}`};
+    return {k:"open", t:`Open until ${clock(t.h[1])}${about}`}; }
+  for (let i=1;i<8;i++){ const n=hoursOn(s,addDays(d,i)), day=i===1?"tomorrow":DAYS[(d.getUTCDay()+i)%7]; if (n.hol) return {k:"shut", t:`Closed now, holiday hours ${day}`}; if (n.h) return {k:"shut", t:`Closed now, opens ${clock(n.h[0])} ${day}`}; }
+  return {k:"shut", t:"Closed now"};
+}
+const hrsHtml = o => `<span class="hrs-dot" aria-hidden="true"></span>${esc(o.t)}`;
+const hrsTag = (s, trip) => { const o=openInfo(s,trip); return o ? `<span class="hrs ${o.k}" data-hrs="${s.i}" data-trip="${trip}">${hrsHtml(o)}</span>` : ""; };
+/* the next seven days, inside an open receipt */
+function hoursBox(s){ if (!s.hrs) return ""; const {d}=storeNow();
+  return `<details class="hrsbox"><summary>Store hours this week</summary><dl>${[0,1,2,3,4,5,6].map(i=>{ const x=addDays(d,i), o=hoursOn(s,x), date=x.toLocaleDateString("en-CA",{timeZone:"UTC",month:"short",day:"numeric"}); return `<div><dt>${i?DAYS[x.getUTCDay()]:"Today"} <span>${date}</span></dt><dd>${o.hol?"Holiday, check with the store":o.h?`${clock(o.h[0])} to ${clock(o.h[1])}${o.sure?"":" (not confirmed)"}`:"Closed"}</dd></div>`; }).join("")}</dl></details>`; }
+/* keep "open until" right while the page stays open */
+function tickHours(){ document.querySelectorAll("[data-hrs]").forEach(el=>{ const o=openInfo(STORES[+el.dataset.hrs], +el.dataset.trip); if (o && el.textContent!==o.t){ el.className="hrs "+o.k; el.innerHTML=hrsHtml(o); } }); }
+setInterval(tickHours, 60000); document.addEventListener("visibilitychange", ()=>{ if (!document.hidden) tickHours(); });
 function whyRec(top, cheapest, fastest, pMin, tMin, R){
   const m=top.b.missing.length, cost = top.b.full-pMin<0.005 ? "the cheapest basket" : `a basket ${money(top.b.full-pMin)} more than the cheapest`, trip = top.tr.min-tMin===0 ? "the shortest trip" : `a trip ${top.tr.min-tMin} min longer each way than the shortest`;
   const parts = [`<b>Why ${esc(top.s.name)} is recommended:</b>`, m ? `It has ${cost} and ${trip}, but it's missing ${m} of your item${m===1?"":"s"}.` : `It has everything in your cart, ${cost} and ${trip}.`, whyTrade(top, cheapest, fastest)];
@@ -750,7 +804,7 @@ function renderAnswer(R){
     : best===cheapest || diff<0.005 ? "Lowest price for your whole cart."
     : faster>0 ? `${money(diff)} more than the lowest price, but ${fmtMin(faster)} closer each way.` : `${money(diff)} more than the lowest price.`;
   card.innerHTML = `<div><span class="label">Best pick for you</span><div class="ans-name"><i class="dot" style="background:${c.color}"></i>${esc(best.s.name)}</div>
-    <div class="ans-facts"><b class="mono">${money(best.b.t)}</b> with HST · <b class="mono">${fmtMin(best.tr.min)}</b> ${MODE_WORD[S.mode]} each way from ${esc(S.start.name)}</div><p class="ans-why">${esc(why)}</p></div>
+    <div class="ans-facts"><b class="mono">${money(best.b.t)}</b> with HST · <b class="mono">${fmtMin(best.tr.min)}</b> ${MODE_WORD[S.mode]} each way from ${esc(S.start.name)}</div><div class="ans-hrs">${hrsTag(best.s, best.tr.min)}</div><p class="ans-why">${esc(why)}</p></div>
     <div class="ans-acts"><a class="btn" href="${dirUrl(best.s)}" target="_blank" rel="noopener">${DIR_WORD[S.mode]} directions</a><button class="btn ghost small" type="button" id="seeBest">See receipt</button></div>`;
   card.hidden=false;
   $("#seeBest").onclick=()=>{ S.open=best.s.i; renderResults(); const el=$("#r-"+best.s.i); if (el) el.scrollIntoView({block:"start"}); };
@@ -816,6 +870,7 @@ function renderResults(){
       ${r.b.missing.map(m=>`<tr class="missrow" style="color:var(--muted)"><td>${esc(m.it.name)}<span class="prod">${esc(m.it.cat)}</span></td><td colspan="3"><span class="chip" style="background:var(--surface-2);color:var(--sale)">Not available at ${esc(c.short)}</span>${(()=>{ const alt=nearestFor(m.it, r.s); return alt ? `<span class="prod" style="color:var(--ink)">Nearest place to get it: <b>${esc(alt.s.name)}</b>, ${fmtMin(alt.there)} ${MODE_WORD[S.mode]} from ${esc(c.short)}, then ${fmtMin(alt.home)} back to ${esc(S.start.name)}.</span>` : ""; })()}</td><td class="n">n/a</td></tr>`).join("")}
       </tbody><tfoot><tr class="subrow"><td colspan="4">Subtotal</td><td class="n">${money(r.b.sub)}<span class="hflag"></span></td></tr><tr class="subrow"><td colspan="4">HST 13% on items marked H${r.b.lines.some(l=>l.it.tax===0.05)?", 5% on items marked G":""}</td><td class="n">${money(r.b.tax)}<span class="hflag"></span></td></tr><tr><td colspan="4">Total with HST${miss?` · ${r.b.lines.length} of ${r.b.lines.length+miss} items`:""}</td><td class="n">${money(r.b.t)}<span class="hflag"></span></td></tr>${r.b.sale>0.005?`<tr><td colspan="4" style="font-weight:500;color:var(--muted)">Includes sale savings of</td><td class="n" style="font-weight:500;color:var(--sale)">${money(r.b.sale)}<span class="hflag"></span></td></tr>`:""}</tfoot></table></div>
       ${(()=>{ const n=r.b.lines.filter(l=>l.p.regular&&l.p.regular>l.p.price).length; return `<div class="flyer"><span>${n?`<b>${n} ${n===1?"item":"items"} in your cart ${n===1?"is":"are"} on sale this week</b> (highlighted above).`:"Nothing in your cart is on sale here this week."} Check the flyer for more deals.</span>${c.flyer?`<a href="${esc(c.flyer)}" target="_blank" rel="noopener">This week's ${esc(c.short)} flyer</a>`:""}</div>`; })()}
+      ${hoursBox(r.s)}
       ${pickupBox(c)}
       ${r.s.chain==="walmart" ? `<p class="limited">Walmart's website blocks automated price checks, so only ${ITEMS.filter(it=>it.prices.walmart).length.toLocaleString()} of our ${ITEMS.length.toLocaleString()} items have a Walmart price. Items marked "not available" here may still be on the shelf.</p>` : ""}
       <p class="rmeta" style="margin:8px 0 0">Prices from ${esc(c.site)}${r.s.approx?" · map pin approximate":""} · <a href="${reportUrl(r.s)}">Report a wrong price</a></p></div>` : "";
@@ -824,7 +879,7 @@ function renderResults(){
         <span class="rank">${idx+1}</span>
         <div><div class="rname"><i class="dot" style="background:${c.color}"></i>${esc(r.s.name)} ${chips}</div>
           <div class="rmeta">${esc(r.s.addr)}, ${esc(r.s.city)}</div>
-          <div class="facts"><span><b class="mono">${r.tr.d.toFixed(1)} km</b> away</span><span><b class="mono">${fmtMin(r.tr.min)}</b> ${MODE_WORD[S.mode]} each way</span><span><b class="mono">${fmtMin(2*r.tr.min)}</b> total there and back</span><span class="mono" style="color:var(--muted)">${open?"Hide":"Show"} receipt</span></div></div>
+          <div class="facts"><span><b class="mono">${r.tr.d.toFixed(1)} km</b> away</span><span><b class="mono">${fmtMin(r.tr.min)}</b> ${MODE_WORD[S.mode]} each way</span><span><b class="mono">${fmtMin(2*r.tr.min)}</b> total there and back</span>${hrsTag(r.s, r.tr.min)}<span class="mono" style="color:var(--muted)">${open?"Hide":"Show"} receipt</span></div></div>
         <div class="rtotal"><span class="price">${money(r.b.t)}</span><small>${miss?`<span style="color:var(--sale)">missing ${miss} item${miss>1?"s":""}</span>`:(diff>0.005?"+"+money(diff)+" vs lowest":"lowest basket")}</small></div>
       </div>${body}</article>`;
   }).join("");

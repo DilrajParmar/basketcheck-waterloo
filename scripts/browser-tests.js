@@ -105,7 +105,7 @@ async function checkReceipts(p, tag){
   await p.click('#grid [data-cmp="apple"]'); ok((await p.$$eval('#grid .cmp > div', e=>e.length))===6, 'compare shows 6 chains');
   ok(!(await p.isHidden('#cartbar')), 'cart bar visible on shop');
   ok(/^\s*\d+ items? in cart/.test(await p.textContent('#cartbar')) && !/\b1 items\b/.test(await p.textContent('#cartbar')), 'cart bar wording: '+await p.textContent('#cartbar'));
-  await p.fill('#q','eggs'); await p.waitForTimeout(30); { const n=await p.$$eval('#grid .card .name', e=>e.map(x=>x.textContent)); ok(/egg/i.test(n[0]) && n.length<=3, 'eggs search shows egg items, not the aisle: '+n.join(', ')); }
+  await p.fill('#q','eggs'); await p.waitForTimeout(30); { const n=await p.$$eval('#grid .card .name', e=>e.map(x=>x.textContent)); ok(/egg/i.test(n[0]) && n.filter(x=>!/egg/i.test(x)).length<=1 && n.length<=12, 'eggs search shows egg items, not the aisle: '+n.join(', ')); }
   await p.fill('#q','dairy'); await p.waitForTimeout(30); ok((await p.$$eval('#grid .card', e=>e.length))>=5, 'dairy search falls back to the aisle');
   await p.fill('#q','lemon'); await p.click('#grid .card .foot button'); await p.fill('#grid input[data-q="lemon"]','4'); await p.press('#grid input[data-q="lemon"]','Enter');
   await p.fill('#grid input[data-q="lemon"]','-3'); await p.press('#grid input[data-q="lemon"]','Enter'); await p.waitForTimeout(20); ok(await cartOf(p,'lemon')===4 && await p.$eval('#grid input[data-q="lemon"]', e=>e.value)==='4', 'negative amount ignored');
