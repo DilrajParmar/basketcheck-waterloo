@@ -5,16 +5,17 @@
 BasketCheck lets students in Waterloo Region build a grocery cart once and see what it costs at six grocery chains, along with how long the trip takes from their residence or address.
 
 ## What it does
-- Compares 3,026 grocery items across No Frills, Walmart, Your Independent Grocer, Zehrs, Sobeys and Real Canadian Superstore (31 stores)
+- Compares 3,784 items across 31 stores from No Frills, Walmart, Your Independent Grocer, Zehrs, Sobeys and Real Canadian Superstore
 - Like for like only: an item counts at a store only if that store sells the same brand in the same size
 - Itemized receipt for each store, with sale prices marked, 13% HST on taxable items and the total
 - Ranks stores by lowest price, shortest trip, or a recommended balance of both
-- Real walking, biking and driving times from OpenStreetMap street routes, with presets for the UW campus and residences
+- Walking, biking and driving times from OpenStreetMap street routes, with starting points for University of Waterloo and Wilfrid Laurier University campuses and residences
+- Shows store hours in Waterloo local time and flags stores that may close before you arrive
 - Meal starters, a budget mode with cheaper swaps, split the bill, shareable cart links and saved carts
 - Works on phones and computers; no account needed, and carts stay in your own browser
 
 ## How the prices stay current
-Prices are read from each chain's own website. Every week the prices most likely to have changed (sale prices first) are checked again, and each rechecked price keeps its source link and the date it was checked. Prices in this version were checked Oct 20 to Dec 16, 2026.
+Prices are read from each chain's own website. Every week the prices most likely to have changed (sale prices first) are checked again, and each rechecked price keeps its source link and the date it was checked. Prices in this version were checked between October 20 and December 22, 2026.
 
 ## Built with
 - Plain HTML, CSS and JavaScript: no framework, no server, no build step for the site
@@ -45,12 +46,12 @@ Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) while the server is runnin
 ```
 index.html               page markup (Welcome, Shop, Checkout, Help)
 css/styles.css           all styling
-js/app.js                cart, totals, HST, map, ranking, routes
+js/app.js                cart, totals, HST, map, ranking, routes, store hours
 js/art.js                product illustrations (inline SVG)
 data/data.js             prices and stores used by the page (generated)
 data/prices.json         same data as plain JSON
 scripts/build_data.py    rebuilds data/ from scripts/catalog/
-scripts/catalog/         price lists per chain, item list, store locations
+scripts/catalog/         prices, items, store locations and store hours
 scripts/browser-tests.js automated browser tests
 ```
 
@@ -64,3 +65,4 @@ python3 scripts/build_data.py
 - Walmart's site blocks automated reading, so only some items have a Walmart price.
 - Bus and ION times are estimates until GRT timetable data is added.
 - Chains post one online price per region, so a particular store's shelf price can differ slightly.
+- Store hours can change, especially around holidays. Confirm them with the store before travelling.

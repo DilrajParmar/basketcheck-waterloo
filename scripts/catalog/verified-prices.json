@@ -1,6 +1,6 @@
 {
  "note": "Prices re-checked against each chain's own search page. build.py applies these on top of the catalog files.",
- "checked": "2026-12-16",
+ "checked": "2026-12-22",
  "prices": {
   "nofrills": {
    "eggs": {
@@ -23,11 +23,11 @@
     "checked": "2026-11-18"
    },
    "mozza": {
-    "price": 5.79,
+    "price": 5.5,
     "regular": null,
     "product": "No Name Shredded Mozzarella",
-    "source": "https://www.nofrills.ca/en/shredded-mozzarella/p/21082491_EA",
-    "checked": "2026-11-18"
+    "source": "https://www.nofrills.ca/search?search-bar=shredded%20mozzarella",
+    "checked": "2026-12-22"
    },
    "cream_cheese": {
     "price": 3.0,
@@ -212,11 +212,11 @@
     "checked": "2026-11-18"
    },
    "choc_milk": {
-    "price": 5.75,
-    "regular": null,
+    "price": 3.99,
+    "regular": 5.99,
     "product": "Neilson Chocolate Milk",
-    "source": "https://www.nofrills.ca/en/chocolate-milk/p/20187292_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.nofrills.ca/search?search-bar=chocolate%20milk",
+    "checked": "2026-12-22"
    },
    "pita": {
     "price": 1.0,
@@ -249,7 +249,7 @@
    "ice_cream_bars": {
     "price": 4.99,
     "regular": 5.5,
-    "product": "Nestl\u00e9 Drumstick Vanilla Caramel Cones",
+    "product": "Nestlé Drumstick Vanilla Caramel Cones",
     "source": "https://www.nofrills.ca/en/drumstick-vanilla-caramel-cones/p/20322380001_EA",
     "checked": "2026-11-25"
    },
@@ -347,7 +347,7 @@
    "doritos_jalapeno": {
     "price": 4.5,
     "regular": null,
-    "product": "Doritos Jalape\u00f1o & Cheddar flavoured tortilla chips",
+    "product": "Doritos Jalapeño & Cheddar flavoured tortilla chips",
     "source": "https://www.nofrills.ca/en/jalape-o-cheddar-flavoured-tortilla-chips/p/21369080_EA",
     "checked": "2026-11-25"
    },
@@ -642,8 +642,8 @@
     "price": 3.99,
     "regular": null,
     "product": "Old El Paso Stand 'n Stuff taco shells, 10 ct",
-    "source": "https://www.nofrills.ca/en/stand-n-stuff-taco-shells-gluten-free-10-ct/p/20306992001_EA",
-    "checked": "2026-12-09"
+    "source": "https://www.nofrills.ca/search?search-bar=stand%20%27n%20stuff%20taco%20shells",
+    "checked": "2026-12-22"
    },
    "tostitos_rounds": {
     "price": 4.49,
@@ -802,7 +802,7 @@
    "haagen_almond_bars": {
     "price": 5.5,
     "regular": null,
-    "product": "H\u00e4agen-Dazs Vanilla Almond bars, 3 pack",
+    "product": "Häagen-Dazs Vanilla Almond bars, 3 pack",
     "source": "https://www.nofrills.ca/en/vanilla-almond-ice-cream-bars/p/20302298001_EA",
     "checked": "2026-12-16"
    },
@@ -816,9 +816,471 @@
    "haagen_maple_toffee": {
     "price": 5.5,
     "regular": null,
-    "product": "H\u00e4agen-Dazs EXTR\u00c4AZ Maple Almond Toffee",
+    "product": "Häagen-Dazs EXTRÄAZ Maple Almond Toffee",
     "source": "https://www.nofrills.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
     "checked": "2026-12-16"
+   },
+   "nn_teriyaki_350": {
+    "price": 2.99,
+    "regular": null,
+    "product": "No Name teriyaki sauce, 350 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_ls_591": {
+    "price": 8.49,
+    "regular": null,
+    "product": "Kikkoman less sodium soy sauce",
+    "source": "https://www.nofrills.ca/search?search-bar=less%20sodium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_soy_591": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Kikkoman soy sauce",
+    "source": "https://www.nofrills.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_soy_450": {
+    "price": 2.29,
+    "regular": null,
+    "product": "No Name Soy Sauce 450 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_light_soy_450": {
+    "price": 2.29,
+    "regular": null,
+    "product": "No Name Light Soy Sauce 450 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=light%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_premium_500": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Lee Kum Kee Soy Sauce Premium 500 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=premium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_stirfry": {
+    "price": 6.79,
+    "regular": null,
+    "product": "Kikkoman stir fry sauce",
+    "source": "https://www.nofrills.ca/search?search-bar=stir-fry%20sauce",
+    "checked": "2026-12-22"
+   },
+   "parmesan": {
+    "price": 7.5,
+    "regular": 7.99,
+    "product": "Kraft Grated Parmesan Cheese",
+    "source": "https://www.nofrills.ca/search?search-bar=grated%20parmesan",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon": {
+    "price": 7.0,
+    "regular": null,
+    "product": "PC bacon",
+    "source": "https://www.nofrills.ca/search?search-bar=bacon",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon_less_salt": {
+    "price": 7.0,
+    "regular": null,
+    "product": "PC reduced salt bacon",
+    "source": "https://www.nofrills.ca/search?search-bar=reduced%20salt%20bacon",
+    "checked": "2026-12-22"
+   },
+   "nn_mirepoix": {
+    "price": 3.0,
+    "regular": null,
+    "product": "No Name Mirepoix 750 g",
+    "source": "https://www.nofrills.ca/search?search-bar=mirepoix",
+    "checked": "2026-12-22"
+   },
+   "oceanshalo_nori": {
+    "price": 4.79,
+    "regular": null,
+    "product": "Ocean's Halo organic sushi nori seaweed sheets, 28 g",
+    "source": "https://www.nofrills.ca/search?search-bar=organic%20sushi%20nori",
+    "checked": "2026-12-22"
+   },
+   "erawan_rice_stick_454": {
+    "price": 2.49,
+    "regular": null,
+    "product": "Erawan rice stick, medium",
+    "source": "https://www.nofrills.ca/search?search-bar=rice%20stick%20noodles",
+    "checked": "2026-12-22"
+   },
+   "rooster_vermicelli_400": {
+    "price": 2.0,
+    "regular": null,
+    "product": "Rooster Kongmoon rice stick vermicelli",
+    "source": "https://www.nofrills.ca/search?search-bar=kongmoon%20rice%20vermicelli",
+    "checked": "2026-12-22"
+   },
+   "rooster_thick_rice_250": {
+    "price": 1.5,
+    "regular": null,
+    "product": "Rooster thick rice noodles",
+    "source": "https://www.nofrills.ca/search?search-bar=thick%20rice%20noodles",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_10m": {
+    "price": 2.99,
+    "regular": null,
+    "product": "No Name parchment paper",
+    "source": "https://www.nofrills.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "reynolds_parchment_35ft": {
+    "price": 4.99,
+    "regular": null,
+    "product": "Reynolds Kitchens parchment paper",
+    "source": "https://www.nofrills.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_club": {
+    "price": 11.49,
+    "regular": null,
+    "product": "No Name parchment paper, club size",
+    "source": "https://www.nofrills.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "quaker_rc_original": {
+    "price": 2.5,
+    "regular": null,
+    "product": "Quaker Crispy Minis Large Brown Rice Cakes, Original 127 g",
+    "source": "https://www.nofrills.ca/search?search-bar=crispy%20minis%20large%20brown%20rice%20cakes",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_225": {
+    "price": 3.75,
+    "regular": 4.0,
+    "product": "Gay Lea real whipped cream, regular",
+    "source": "https://www.nofrills.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_light_225": {
+    "price": 3.75,
+    "regular": 4.0,
+    "product": "Gay Lea real whipped cream, light",
+    "source": "https://www.nofrills.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_coconut_whipped_225": {
+    "price": 3.75,
+    "regular": 4.0,
+    "product": "Gay Lea real coconut whipped cream",
+    "source": "https://www.nofrills.ca/search?search-bar=coconut%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "pc_tzatziki_454": {
+    "price": 5.5,
+    "regular": 6.99,
+    "product": "President's Choice Traditional Tzatziki Yogurt Dip 454 g",
+    "source": "https://www.nofrills.ca/search?search-bar=traditional%20tzatziki%20yogurt%20dip",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_original_1l": {
+    "price": 4.0,
+    "regular": 5.49,
+    "product": "Kraft Cool Whip original frozen whipped topping",
+    "source": "https://www.nofrills.ca/search?search-bar=cool%20whip%20original%20topping",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_light_1l": {
+    "price": 4.0,
+    "regular": 5.49,
+    "product": "Kraft Cool Whip Light frozen whipped topping",
+    "source": "https://www.nofrills.ca/search?search-bar=cool%20whip%20light%20topping",
+    "checked": "2026-12-22"
+   },
+   "nn_light_whipped_1l": {
+    "price": 4.0,
+    "regular": null,
+    "product": "No Name light frozen whipped topping",
+    "source": "https://www.nofrills.ca/search?search-bar=light%20whipped%20topping",
+    "checked": "2026-12-22"
+   },
+   "dream_whip_170": {
+    "price": 5.79,
+    "regular": null,
+    "product": "Dream Whip whipped topping mix",
+    "source": "https://www.nofrills.ca/search?search-bar=whipped%20topping%20mix",
+    "checked": "2026-12-22"
+   },
+   "gts_grape_480": {
+    "price": 4.49,
+    "regular": null,
+    "product": "GT's Synergy kombucha, divine grape, 480 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=synergy%20kombucha",
+    "checked": "2026-12-22"
+   },
+   "pc_naan_dippers": {
+    "price": 3.0,
+    "regular": 3.5,
+    "product": "President's Choice Traditional Naan Dippers 200 g",
+    "source": "https://www.nofrills.ca/search?search-bar=traditional%20naan%20dippers",
+    "checked": "2026-12-22"
+   },
+   "hl_english": {
+    "price": 7.0,
+    "regular": 8.0,
+    "product": "High Liner English style battered fillets",
+    "source": "https://www.nofrills.ca/search?search-bar=english%20style%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_tempura": {
+    "price": 7.0,
+    "regular": 8.0,
+    "product": "High Liner tempura battered fish",
+    "source": "https://www.nofrills.ca/search?search-bar=tempura%20battered%20fish",
+    "checked": "2026-12-22"
+   },
+   "hl_beer_battered": {
+    "price": 7.0,
+    "regular": 8.0,
+    "product": "High Liner beer battered fillets",
+    "source": "https://www.nofrills.ca/search?search-bar=beer%20battered%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_fish_sticks": {
+    "price": 7.0,
+    "regular": 8.0,
+    "product": "High Liner crispy breaded fish sticks",
+    "source": "https://www.nofrills.ca/search?search-bar=crispy%20breaded%20fish%20sticks",
+    "checked": "2026-12-22"
+   },
+   "pc_haddock_fillets": {
+    "price": 15.0,
+    "regular": null,
+    "product": "President's Choice Breaded Wild Haddock Fillets 550 g",
+    "source": "https://www.nofrills.ca/search?search-bar=breaded%20wild%20haddock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_pollock_350": {
+    "price": 4.0,
+    "regular": 6.0,
+    "product": "High Liner Crispy Breaded Pollock Fillets 350 g",
+    "source": "https://www.nofrills.ca/search?search-bar=crispy%20breaded%20pollock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "cav_hashbrown_onion_600": {
+    "price": 3.5,
+    "regular": 4.5,
+    "product": "Cavendish Farms All-Day Breakfast onion hash brown patties, 600 g",
+    "source": "https://www.nofrills.ca/search?search-bar=all-day%20breakfast%20onion%20hash%20brown%20patties",
+    "checked": "2026-12-22"
+   },
+   "pringles_party_sco": {
+    "price": 2.5,
+    "regular": 3.49,
+    "product": "Pringles Party Stack Sour Cream & Onion",
+    "source": "https://www.nofrills.ca/search?search-bar=party%20stack%20sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "lays_sco": {
+    "price": 2.75,
+    "regular": 3.25,
+    "product": "Lay's Sour Cream & Onion Flavoured Potato Chips",
+    "source": "https://www.nofrills.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "nn_sco_chips": {
+    "price": 1.5,
+    "regular": null,
+    "product": "No Name sour cream & onion potato chips, 200 g",
+    "source": "https://www.nofrills.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "onion": {
+    "price": 2.99,
+    "regular": null,
+    "product": "Farmer's Market Yellow Onions",
+    "source": "https://www.nofrills.ca/search?search-bar=yellow%20onions",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_variety_24": {
+    "price": 24.0,
+    "regular": null,
+    "product": "Gatorade Zero Sugar variety pack, 24 x 591 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=zero%20variety%20pack",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_cherry": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Gatorade Zero Glacier Cherry, 6 pack",
+    "source": "https://www.nofrills.ca/search?search-bar=zero%20glacier%20cherry",
+    "checked": "2026-12-22"
+   },
+   "boursin_garlic": {
+    "price": 4.67,
+    "regular": 6.79,
+    "product": "Boursin Garlic & Fine Herbs Spreadable Cheese",
+    "source": "https://www.nofrills.ca/search?search-bar=garlic%20%26%20fine%20herbs%20cheese",
+    "checked": "2026-12-22"
+   },
+   "bounce_200": {
+    "price": 12.0,
+    "regular": null,
+    "product": "Bounce dryer sheets, Outdoor Fresh",
+    "source": "https://www.nofrills.ca/search?search-bar=dryer%20sheets",
+    "checked": "2026-12-22"
+   },
+   "nabob_trad": {
+    "price": 25.99,
+    "regular": null,
+    "product": "Nabob Traditional Fine Grind Ground Coffee",
+    "source": "https://www.nofrills.ca/search?search-bar=traditional%20fine%20grind%20ground%20coffee",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_salted": {
+    "price": 3.99,
+    "regular": 4.5,
+    "product": "Becel Chef's Signature with butter, salted",
+    "source": "https://www.nofrills.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_unsalted": {
+    "price": 3.99,
+    "regular": 4.5,
+    "product": "Becel Chef's Signature with butter, unsalted",
+    "source": "https://www.nofrills.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_unsalted": {
+    "price": 3.99,
+    "regular": 5.0,
+    "product": "Becel unsalted plant butter sticks",
+    "source": "https://www.nofrills.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_salted": {
+    "price": 3.99,
+    "regular": 5.0,
+    "product": "Becel Salted Plant Butter Sticks 454 g",
+    "source": "https://www.nofrills.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "margarine": {
+    "price": 5.99,
+    "regular": 6.99,
+    "product": "Becel Margarine Original",
+    "source": "https://www.nofrills.ca/search?search-bar=original%20margarine",
+    "checked": "2026-12-22"
+   },
+   "pcbm_fruit_bars_12": {
+    "price": 6.0,
+    "regular": 6.5,
+    "product": "PC Blue Menu fruit bars, orange, raspberry and mango",
+    "source": "https://www.nofrills.ca/search?search-bar=orange",
+    "checked": "2026-12-22"
+   },
+   "frutee_bars": {
+    "price": 8.99,
+    "regular": 9.99,
+    "product": "Frutee Frozen Dessert Bar, Variety Pack",
+    "source": "https://www.nofrills.ca/search?search-bar=frozen%20dessert%20bars",
+    "checked": "2026-12-22"
+   },
+   "pc_yellow_mini_pot": {
+    "price": 3.99,
+    "regular": null,
+    "product": "President's Choice Yellow Mini Potatoes",
+    "source": "https://www.nofrills.ca/search?search-bar=yellow%20mini%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "yellow_potato_10lb": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Farmer's Market Yellow Potato, 10 lb Bag",
+    "source": "https://www.nofrills.ca/search?search-bar=yellow%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "heinz_real_mayo_340": {
+    "price": 3.0,
+    "regular": 4.0,
+    "product": "Heinz Real Mayonnaise 340 ml",
+    "source": "https://www.nofrills.ca/search?search-bar=real%20mayonnaise",
+    "checked": "2026-12-22"
+   },
+   "tt_chicken_potstickers": {
+    "price": 5.5,
+    "regular": null,
+    "product": "T&T Chicken & Vegetable Potstickers 567 g",
+    "source": "https://www.nofrills.ca/search?search-bar=chicken%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "tt_pork_potstickers": {
+    "price": 5.5,
+    "regular": null,
+    "product": "T&T Pork and Vegetable Potstickers 567 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pork%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "otasty_pork_veg": {
+    "price": 6.99,
+    "regular": null,
+    "product": "O'Tasty Pork & Vegetable Dumplings 567 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "tt_gyoza_12": {
+    "price": 12.99,
+    "regular": null,
+    "product": "T&T Japanese Style Dumplings Gyoza 1.2 kg",
+    "source": "https://www.nofrills.ca/search?search-bar=japanese%20style%20gyoza",
+    "checked": "2026-12-22"
+   },
+   "perogies": {
+    "price": 3.79,
+    "regular": null,
+    "product": "Cheemo Pre-Cooked Perogies, Potato and Cheddar Cheese",
+    "source": "https://www.nofrills.ca/search?search-bar=perogies",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_shrimp": {
+    "price": 3.49,
+    "regular": null,
+    "product": "KJ Pork Shrimp Dumpling 380 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pork%20%26%20shrimp%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "kj_leek_pork": {
+    "price": 3.49,
+    "regular": null,
+    "product": "KJ Leek Pork Dumpling 380 g",
+    "source": "https://www.nofrills.ca/search?search-bar=leek%20%26%20pork%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_veg": {
+    "price": 3.49,
+    "regular": null,
+    "product": "KJ Pork Vegetable Dumpling 380 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "bibigo_chicken_veg": {
+    "price": 4.49,
+    "regular": 4.99,
+    "product": "Bibigo Dumplings Steamed Chicken & Vegetable 187 g",
+    "source": "https://www.nofrills.ca/search?search-bar=steamed%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "cv_pita_chips_salt": {
+    "price": 5.0,
+    "regular": null,
+    "product": "Cedar Valley Pita Chips Sea Salt 180 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pita%20chips",
+    "checked": "2026-12-22"
+   },
+   "pc_pita_crackers": {
+    "price": 3.0,
+    "regular": null,
+    "product": "President's Choice Sea Salt Pita Crackers 142 g",
+    "source": "https://www.nofrills.ca/search?search-bar=pita%20crackers",
+    "checked": "2026-12-22"
    }
   },
   "zehrs": {
@@ -849,11 +1311,11 @@
     "checked": "2026-11-18"
    },
    "onion": {
-    "price": 3.0,
-    "regular": null,
+    "price": 1.5,
+    "regular": 2.5,
     "product": "Farmer's Market Yellow Onions",
-    "source": "https://www.zehrs.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA",
-    "checked": "2026-11-18"
+    "source": "https://www.zehrs.ca/search?search-bar=yellow%20onions",
+    "checked": "2026-12-22"
    },
    "carrot": {
     "price": 3.0,
@@ -870,11 +1332,11 @@
     "checked": "2026-11-18"
    },
    "mozza": {
-    "price": 4.98,
-    "regular": 6.0,
+    "price": 6.79,
+    "regular": null,
     "product": "No Name Shredded Mozzarella",
-    "source": "https://www.zehrs.ca/en/shredded-mozzarella/p/21082491_EA",
-    "checked": "2026-11-18"
+    "source": "https://www.zehrs.ca/search?search-bar=shredded%20mozzarella",
+    "checked": "2026-12-22"
    },
    "cream": {
     "price": 7.47,
@@ -1020,8 +1482,8 @@
     "price": 6.35,
     "regular": null,
     "product": "Neilson Chocolate Milk",
-    "source": "https://www.zehrs.ca/en/chocolate-milk/p/20187292_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.zehrs.ca/search?search-bar=chocolate%20milk",
+    "checked": "2026-12-22"
    },
    "frozen_meal": {
     "price": 6.99,
@@ -1131,7 +1593,7 @@
    "faita_rosee": {
     "price": 8.99,
     "regular": null,
-    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "product": "Stefano Faita Rosée Pasta Sauce",
     "source": "https://www.zehrs.ca/en/ros-e-pasta-sauce/p/21220714_EA",
     "checked": "2026-12-02"
    },
@@ -1589,6 +2051,510 @@
     "product": "Chapman's Canadian Collection almond & milk chocolate bars, 8 pack",
     "source": "https://www.zehrs.ca/en/canadian-collection-almonds-milk-chocolate-ice-cre/p/20323757001_EA",
     "checked": "2026-12-16"
+   },
+   "tf_dill_pickle_341": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Dill Pickle Ranch chopped salad kit, 341 g",
+    "source": "https://www.zehrs.ca/search?search-bar=dill%20pickle%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_buffalo_ranch": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Buffalo Ranch Chopped Salad Kit",
+    "source": "https://www.zehrs.ca/search?search-bar=buffalo%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_everything_336": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Everything chopped salad kit, 336 g",
+    "source": "https://www.zehrs.ca/search?search-bar=everything%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "nn_teriyaki_350": {
+    "price": 3.49,
+    "regular": null,
+    "product": "No Name teriyaki sauce, 350 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_teriyaki_207": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Lee Kum Kee teriyaki sauce, 207 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_ls_591": {
+    "price": 5.5,
+    "regular": 7.88,
+    "product": "Kikkoman less sodium soy sauce",
+    "source": "https://www.zehrs.ca/search?search-bar=less%20sodium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_soy_591": {
+    "price": 5.5,
+    "regular": 7.0,
+    "product": "Kikkoman soy sauce",
+    "source": "https://www.zehrs.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_soy_450": {
+    "price": 2.5,
+    "regular": null,
+    "product": "No Name Soy Sauce 450 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_light_soy_450": {
+    "price": 2.5,
+    "regular": null,
+    "product": "No Name Light Soy Sauce 450 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=light%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_stirfry": {
+    "price": 5.5,
+    "regular": 6.79,
+    "product": "Kikkoman stir fry sauce",
+    "source": "https://www.zehrs.ca/search?search-bar=stir-fry%20sauce",
+    "checked": "2026-12-22"
+   },
+   "parmesan": {
+    "price": 9.5,
+    "regular": 10.49,
+    "product": "Kraft Grated Parmesan Cheese",
+    "source": "https://www.zehrs.ca/search?search-bar=grated%20parmesan",
+    "checked": "2026-12-22"
+   },
+   "sausage": {
+    "price": 8.5,
+    "regular": null,
+    "product": "President's Choice Mild Italian Pork Sausages",
+    "source": "https://www.zehrs.ca/search?search-bar=mild%20italian%20pork%20sausages",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon": {
+    "price": 6.5,
+    "regular": null,
+    "product": "PC bacon",
+    "source": "https://www.zehrs.ca/search?search-bar=bacon",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon_less_salt": {
+    "price": 6.5,
+    "regular": null,
+    "product": "PC reduced salt bacon",
+    "source": "https://www.zehrs.ca/search?search-bar=reduced%20salt%20bacon",
+    "checked": "2026-12-22"
+   },
+   "pc_almonds_sea_salt": {
+    "price": 6.0,
+    "regular": null,
+    "product": "PC roasted almonds, sea salt",
+    "source": "https://www.zehrs.ca/search?search-bar=roasted%20almonds",
+    "checked": "2026-12-22"
+   },
+   "nn_mirepoix": {
+    "price": 3.79,
+    "regular": null,
+    "product": "No Name Mirepoix 750 g",
+    "source": "https://www.zehrs.ca/search?search-bar=mirepoix",
+    "checked": "2026-12-22"
+   },
+   "motts_straw_kiwi_6": {
+    "price": 4.79,
+    "regular": null,
+    "product": "Mott's Fruitsations Unsweetened Strawberry Kiwi Apple Sauce 6x111.0 g",
+    "source": "https://www.zehrs.ca/search?search-bar=fruitsations%20strawberry%20kiwi%20apple%20sauce",
+    "checked": "2026-12-22"
+   },
+   "oceanshalo_nori": {
+    "price": 4.99,
+    "regular": null,
+    "product": "Ocean's Halo organic sushi nori seaweed sheets, 28 g",
+    "source": "https://www.zehrs.ca/search?search-bar=organic%20sushi%20nori",
+    "checked": "2026-12-22"
+   },
+   "erawan_rice_stick_454": {
+    "price": 2.49,
+    "regular": null,
+    "product": "Erawan rice stick, medium",
+    "source": "https://www.zehrs.ca/search?search-bar=rice%20stick%20noodles",
+    "checked": "2026-12-22"
+   },
+   "rooster_vermicelli_400": {
+    "price": 2.0,
+    "regular": null,
+    "product": "Rooster Kongmoon rice stick vermicelli",
+    "source": "https://www.zehrs.ca/search?search-bar=kongmoon%20rice%20vermicelli",
+    "checked": "2026-12-22"
+   },
+   "rooster_thick_rice_250": {
+    "price": 2.0,
+    "regular": 2.29,
+    "product": "Rooster thick rice noodles",
+    "source": "https://www.zehrs.ca/search?search-bar=thick%20rice%20noodles",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_10m": {
+    "price": 3.0,
+    "regular": 4.29,
+    "product": "No Name parchment paper",
+    "source": "https://www.zehrs.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "reynolds_parchment_35ft": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Reynolds Kitchens parchment paper",
+    "source": "https://www.zehrs.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_club": {
+    "price": 10.0,
+    "regular": 14.0,
+    "product": "No Name parchment paper, club size",
+    "source": "https://www.zehrs.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "quaker_rc_original": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Quaker Crispy Minis Large Brown Rice Cakes, Original 127 g",
+    "source": "https://www.zehrs.ca/search?search-bar=crispy%20minis%20large%20brown%20rice%20cakes",
+    "checked": "2026-12-22"
+   },
+   "oep_taco_shells": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Old El Paso Stand 'n Stuff taco shells, 10 ct",
+    "source": "https://www.zehrs.ca/search?search-bar=stand%20%27n%20stuff%20taco%20shells",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real whipped cream, regular",
+    "source": "https://www.zehrs.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_light_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real whipped cream, light",
+    "source": "https://www.zehrs.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_coconut_whipped_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real coconut whipped cream",
+    "source": "https://www.zehrs.ca/search?search-bar=coconut%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_original_1l": {
+    "price": 5.0,
+    "regular": 6.49,
+    "product": "Kraft Cool Whip original frozen whipped topping",
+    "source": "https://www.zehrs.ca/search?search-bar=cool%20whip%20original%20topping",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_light_1l": {
+    "price": 5.0,
+    "regular": 6.49,
+    "product": "Kraft Cool Whip Light frozen whipped topping",
+    "source": "https://www.zehrs.ca/search?search-bar=cool%20whip%20light%20topping",
+    "checked": "2026-12-22"
+   },
+   "nn_light_whipped_1l": {
+    "price": 4.99,
+    "regular": null,
+    "product": "No Name light frozen whipped topping",
+    "source": "https://www.zehrs.ca/search?search-bar=light%20whipped%20topping",
+    "checked": "2026-12-22"
+   },
+   "dream_whip_170": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Dream Whip whipped topping mix",
+    "source": "https://www.zehrs.ca/search?search-bar=whipped%20topping%20mix",
+    "checked": "2026-12-22"
+   },
+   "gts_grape_480": {
+    "price": 4.99,
+    "regular": null,
+    "product": "GT's Synergy kombucha, divine grape, 480 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=synergy%20kombucha",
+    "checked": "2026-12-22"
+   },
+   "pc_naan_dippers": {
+    "price": 4.79,
+    "regular": null,
+    "product": "President's Choice Traditional Naan Dippers 200 g",
+    "source": "https://www.zehrs.ca/search?search-bar=traditional%20naan%20dippers",
+    "checked": "2026-12-22"
+   },
+   "hl_english": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner English style battered fillets",
+    "source": "https://www.zehrs.ca/search?search-bar=english%20style%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_tempura": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner tempura battered fish",
+    "source": "https://www.zehrs.ca/search?search-bar=tempura%20battered%20fish",
+    "checked": "2026-12-22"
+   },
+   "hl_beer_battered": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner beer battered fillets",
+    "source": "https://www.zehrs.ca/search?search-bar=beer%20battered%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_fish_sticks": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner crispy breaded fish sticks",
+    "source": "https://www.zehrs.ca/search?search-bar=crispy%20breaded%20fish%20sticks",
+    "checked": "2026-12-22"
+   },
+   "pc_haddock_fillets": {
+    "price": 19.0,
+    "regular": null,
+    "product": "President's Choice Breaded Wild Haddock Fillets 550 g",
+    "source": "https://www.zehrs.ca/search?search-bar=breaded%20wild%20haddock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "pringles_party_sco": {
+    "price": 2.5,
+    "regular": 5.49,
+    "product": "Pringles Party Stack Sour Cream & Onion",
+    "source": "https://www.zehrs.ca/search?search-bar=party%20stack%20sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "lays_sco": {
+    "price": 3.0,
+    "regular": 4.5,
+    "product": "Lay's Sour Cream & Onion Flavoured Potato Chips",
+    "source": "https://www.zehrs.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "nn_sco_chips": {
+    "price": 1.5,
+    "regular": null,
+    "product": "No Name sour cream & onion potato chips, 200 g",
+    "source": "https://www.zehrs.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_cherry": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Gatorade Zero Glacier Cherry, 6 pack",
+    "source": "https://www.zehrs.ca/search?search-bar=zero%20glacier%20cherry",
+    "checked": "2026-12-22"
+   },
+   "bounce_200": {
+    "price": 11.0,
+    "regular": 12.0,
+    "product": "Bounce dryer sheets, Outdoor Fresh",
+    "source": "https://www.zehrs.ca/search?search-bar=dryer%20sheets",
+    "checked": "2026-12-22"
+   },
+   "nabob_trad": {
+    "price": 26.99,
+    "regular": null,
+    "product": "Nabob Traditional Fine Grind Ground Coffee",
+    "source": "https://www.zehrs.ca/search?search-bar=traditional%20fine%20grind%20ground%20coffee",
+    "checked": "2026-12-22"
+   },
+   "maxwell_breakfast": {
+    "price": 17.0,
+    "regular": 21.99,
+    "product": "Maxwell House Pure Ground Coffee Breakfast Blend",
+    "source": "https://www.zehrs.ca/search?search-bar=breakfast%20blend%20ground%20coffee",
+    "checked": "2026-12-22"
+   },
+   "hs_smooth_silky": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Head & Shoulders Smooth & Silky Dandruff Shampoo, Frizz Control 370 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=smooth%20%26%20silky%20dandruff%20shampoo",
+    "checked": "2026-12-22"
+   },
+   "hs_classic": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Head & Shoulders Classic Clean shampoo",
+    "source": "https://www.zehrs.ca/search?search-bar=classic%20clean%20shampoo",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_salted": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Becel Chef's Signature with butter, salted",
+    "source": "https://www.zehrs.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_unsalted": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Becel Chef's Signature with butter, unsalted",
+    "source": "https://www.zehrs.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_unsalted": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Becel unsalted plant butter sticks",
+    "source": "https://www.zehrs.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_salted": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Becel Salted Plant Butter Sticks 454 g",
+    "source": "https://www.zehrs.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "margarine": {
+    "price": 9.49,
+    "regular": null,
+    "product": "Becel Margarine Original",
+    "source": "https://www.zehrs.ca/search?search-bar=original%20margarine",
+    "checked": "2026-12-22"
+   },
+   "pcbm_fruit_bars_12": {
+    "price": 8.5,
+    "regular": null,
+    "product": "PC Blue Menu fruit bars, orange, raspberry and mango",
+    "source": "https://www.zehrs.ca/search?search-bar=orange",
+    "checked": "2026-12-22"
+   },
+   "frutee_bars": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Frutee Frozen Dessert Bar, Variety Pack",
+    "source": "https://www.zehrs.ca/search?search-bar=frozen%20dessert%20bars",
+    "checked": "2026-12-22"
+   },
+   "pc_yellow_mini_pot": {
+    "price": 3.0,
+    "regular": 4.99,
+    "product": "President's Choice Yellow Mini Potatoes",
+    "source": "https://www.zehrs.ca/search?search-bar=yellow%20mini%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "yellow_potato_10lb": {
+    "price": 7.5,
+    "regular": null,
+    "product": "Farmer's Market Yellow Potato, 10 lb Bag",
+    "source": "https://www.zehrs.ca/search?search-bar=yellow%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "heinz_real_mayo_340": {
+    "price": 4.0,
+    "regular": null,
+    "product": "Heinz Real Mayonnaise 340 ml",
+    "source": "https://www.zehrs.ca/search?search-bar=real%20mayonnaise",
+    "checked": "2026-12-22"
+   },
+   "kraft_honey_shallot": {
+    "price": 4.99,
+    "regular": null,
+    "product": "Kraft Honey & Shallots Dressing & Marinade",
+    "source": "https://www.zehrs.ca/search?search-bar=honey%20%26%20shallots%20dressing%20%26%20marinade",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_xl_5": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Mr. Clean Magic Eraser Sponge, Whole Home Extra Durable XL, 5ct",
+    "source": "https://www.zehrs.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_kitchen_5": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Mr. Clean Magic Eraser Sponge, Kitchen Grease, Clean Scent, 5ct",
+    "source": "https://www.zehrs.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "tt_chicken_potstickers": {
+    "price": 5.0,
+    "regular": null,
+    "product": "T&T Chicken & Vegetable Potstickers 567 g",
+    "source": "https://www.zehrs.ca/search?search-bar=chicken%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "tt_pork_potstickers": {
+    "price": 5.0,
+    "regular": null,
+    "product": "T&T Pork and Vegetable Potstickers 567 g",
+    "source": "https://www.zehrs.ca/search?search-bar=pork%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "otasty_pork_veg": {
+    "price": 5.99,
+    "regular": null,
+    "product": "O'Tasty Pork & Vegetable Dumplings 567 g",
+    "source": "https://www.zehrs.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "tt_gyoza_12": {
+    "price": 11.99,
+    "regular": null,
+    "product": "T&T Japanese Style Dumplings Gyoza 1.2 kg",
+    "source": "https://www.zehrs.ca/search?search-bar=japanese%20style%20gyoza",
+    "checked": "2026-12-22"
+   },
+   "perogies": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Cheemo Pre-Cooked Perogies, Potato and Cheddar Cheese",
+    "source": "https://www.zehrs.ca/search?search-bar=perogies",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_veg": {
+    "price": 2.88,
+    "regular": null,
+    "product": "KJ Pork Vegetable Dumpling 380 g",
+    "source": "https://www.zehrs.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "bibigo_chicken_veg": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Bibigo Dumplings Steamed Chicken & Vegetable 187 g",
+    "source": "https://www.zehrs.ca/search?search-bar=steamed%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "sch_genoa_kit": {
+    "price": 4.5,
+    "regular": null,
+    "product": "Schneiders dry cured Genoa salami snack kit",
+    "source": "https://www.zehrs.ca/search?search-bar=genoa%20salami%20snack%20kit",
+    "checked": "2026-12-22"
+   },
+   "cv_pita_chips_salt": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Cedar Valley Pita Chips Sea Salt 180 g",
+    "source": "https://www.zehrs.ca/search?search-bar=pita%20chips",
+    "checked": "2026-12-22"
+   },
+   "pc_pita_crackers": {
+    "price": 3.49,
+    "regular": null,
+    "product": "President's Choice Sea Salt Pita Crackers 142 g",
+    "source": "https://www.zehrs.ca/search?search-bar=pita%20crackers",
+    "checked": "2026-12-22"
    }
   },
   "superstore": {
@@ -1738,32 +2704,32 @@
     "checked": "2026-11-25"
    },
    "parmesan": {
-    "price": 8.49,
-    "regular": null,
+    "price": 8.0,
+    "regular": 8.49,
     "product": "Kraft Grated Parmesan Cheese",
-    "source": "https://www.realcanadiansuperstore.ca/en/grated-parmesan-cheese/p/21528135_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=grated%20parmesan",
+    "checked": "2026-12-22"
    },
    "margarine": {
     "price": 6.99,
     "regular": null,
     "product": "Becel Margarine Original",
-    "source": "https://www.realcanadiansuperstore.ca/en/margarine-original/p/21747692_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=original%20margarine",
+    "checked": "2026-12-22"
    },
    "sausage": {
     "price": 6.5,
     "regular": 8.49,
     "product": "President's Choice Mild Italian Pork Sausages",
-    "source": "https://www.realcanadiansuperstore.ca/en/mild-italian-pork-sausages/p/21584342_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=mild%20italian%20pork%20sausages",
+    "checked": "2026-12-22"
    },
    "perogies": {
-    "price": 3.25,
+    "price": 3.0,
     "regular": 3.79,
     "product": "Cheemo Pre-Cooked Perogies, Potato and Cheddar Cheese",
-    "source": "https://www.realcanadiansuperstore.ca/en/pre-cooked-perogies-potato-and-cheddar-cheese/p/20527369_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=perogies",
+    "checked": "2026-12-22"
    },
    "pizza_pops": {
     "price": 2.5,
@@ -2006,7 +2972,7 @@
    "faita_rosee": {
     "price": 8.0,
     "regular": null,
-    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "product": "Stefano Faita Rosée Pasta Sauce",
     "source": "https://www.realcanadiansuperstore.ca/en/ros-e-pasta-sauce/p/21220714_EA",
     "checked": "2026-12-02"
    },
@@ -2056,8 +3022,8 @@
     "price": 25.99,
     "regular": null,
     "product": "Nabob Traditional Fine Grind Ground Coffee",
-    "source": "https://www.realcanadiansuperstore.ca/en/traditional-fine-grind-ground-coffee/p/20074173002_EA",
-    "checked": "2026-12-02"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=traditional%20fine%20grind%20ground%20coffee",
+    "checked": "2026-12-22"
    },
    "tide_100": {
     "price": 22.99,
@@ -2179,23 +3145,23 @@
     "checked": "2026-12-02"
    },
    "hs_classic": {
-    "price": 7.49,
+    "price": 6.36,
     "regular": null,
     "product": "Head & Shoulders Classic Clean shampoo",
-    "source": "https://www.realcanadiansuperstore.ca/en/h-s-classic-clean-shampoo/p/21505016_EA",
-    "checked": "2026-12-02"
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=classic%20clean%20shampoo",
+    "checked": "2026-12-22"
    },
    "loreal_hyaluron": {
     "price": 5.0,
     "regular": null,
-    "product": "L'Or\u00e9al Paris Hyaluron Plump shampoo",
+    "product": "L'Oréal Paris Hyaluron Plump shampoo",
     "source": "https://www.realcanadiansuperstore.ca/en/hyaluron-plump-hydrating-shampoo-375-ml/p/21647282_EA",
     "checked": "2026-12-02"
    },
    "loreal_dream": {
     "price": 5.0,
     "regular": null,
-    "product": "L'Or\u00e9al Paris Dream Lengths shampoo",
+    "product": "L'Oréal Paris Dream Lengths shampoo",
     "source": "https://www.realcanadiansuperstore.ca/en/dream-lengths-sleek-shampoo/p/21647194_EA",
     "checked": "2026-12-02"
    },
@@ -2440,7 +3406,7 @@
    "haagen_maple_toffee": {
     "price": 6.99,
     "regular": null,
-    "product": "H\u00e4agen-Dazs EXTR\u00c4AZ Maple Almond Toffee",
+    "product": "Häagen-Dazs EXTRÄAZ Maple Almond Toffee",
     "source": "https://www.realcanadiansuperstore.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
     "checked": "2026-12-16"
    },
@@ -2510,7 +3476,7 @@
    "mv_jalapeno": {
     "price": 3.99,
     "regular": 5.49,
-    "product": "Miss Vickie's Jalape\u00f1o kettle chips",
+    "product": "Miss Vickie's Jalapeño kettle chips",
     "source": "https://www.realcanadiansuperstore.ca/en/jalape-o-flavour-kettle-cooked-potato-chips-200g/p/21240630_EA",
     "checked": "2026-12-16"
    },
@@ -2615,9 +3581,436 @@
    "haagen_almond_bars": {
     "price": 6.99,
     "regular": null,
-    "product": "H\u00e4agen-Dazs Vanilla Almond bars, 3 pack",
+    "product": "Häagen-Dazs Vanilla Almond bars, 3 pack",
     "source": "https://www.realcanadiansuperstore.ca/en/vanilla-almond-ice-cream-bars/p/20302298001_EA",
     "checked": "2026-12-16"
+   },
+   "tf_dill_pickle_341": {
+    "price": 3.99,
+    "regular": 6.0,
+    "product": "Taylor Farms Dill Pickle Ranch chopped salad kit, 341 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=dill%20pickle%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_buffalo_ranch": {
+    "price": 3.99,
+    "regular": 6.0,
+    "product": "Taylor Farms Buffalo Ranch Chopped Salad Kit",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=buffalo%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_everything_336": {
+    "price": 3.99,
+    "regular": 6.0,
+    "product": "Taylor Farms Everything chopped salad kit, 336 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=everything%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "nn_teriyaki_350": {
+    "price": 3.0,
+    "regular": null,
+    "product": "No Name teriyaki sauce, 350 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_teriyaki_207": {
+    "price": 3.29,
+    "regular": null,
+    "product": "Lee Kum Kee teriyaki sauce, 207 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_ls_591": {
+    "price": 7.0,
+    "regular": 8.99,
+    "product": "Kikkoman less sodium soy sauce",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=less%20sodium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_soy_591": {
+    "price": 6.0,
+    "regular": 6.98,
+    "product": "Kikkoman soy sauce",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_soy_450": {
+    "price": 2.29,
+    "regular": null,
+    "product": "No Name Soy Sauce 450 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_light_soy_450": {
+    "price": 2.29,
+    "regular": null,
+    "product": "No Name Light Soy Sauce 450 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=light%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_premium_500": {
+    "price": 3.25,
+    "regular": null,
+    "product": "Lee Kum Kee Soy Sauce Premium 500 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=premium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_stirfry": {
+    "price": 5.5,
+    "regular": 6.79,
+    "product": "Kikkoman stir fry sauce",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=stir-fry%20sauce",
+    "checked": "2026-12-22"
+   },
+   "mozza": {
+    "price": 5.99,
+    "regular": null,
+    "product": "No Name Shredded Mozzarella",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=shredded%20mozzarella",
+    "checked": "2026-12-22"
+   },
+   "pc_almonds_sea_salt": {
+    "price": 5.5,
+    "regular": null,
+    "product": "PC roasted almonds, sea salt",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=roasted%20almonds",
+    "checked": "2026-12-22"
+   },
+   "nn_mirepoix": {
+    "price": 3.79,
+    "regular": null,
+    "product": "No Name Mirepoix 750 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=mirepoix",
+    "checked": "2026-12-22"
+   },
+   "motts_straw_kiwi_6": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Mott's Fruitsations Unsweetened Strawberry Kiwi Apple Sauce 6x111.0 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=fruitsations%20strawberry%20kiwi%20apple%20sauce",
+    "checked": "2026-12-22"
+   },
+   "oceanshalo_nori": {
+    "price": 4.79,
+    "regular": null,
+    "product": "Ocean's Halo organic sushi nori seaweed sheets, 28 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=organic%20sushi%20nori",
+    "checked": "2026-12-22"
+   },
+   "erawan_rice_stick_454": {
+    "price": 2.49,
+    "regular": null,
+    "product": "Erawan rice stick, medium",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=rice%20stick%20noodles",
+    "checked": "2026-12-22"
+   },
+   "rooster_vermicelli_400": {
+    "price": 2.0,
+    "regular": null,
+    "product": "Rooster Kongmoon rice stick vermicelli",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=kongmoon%20rice%20vermicelli",
+    "checked": "2026-12-22"
+   },
+   "rooster_thick_rice_250": {
+    "price": 1.99,
+    "regular": null,
+    "product": "Rooster thick rice noodles",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=thick%20rice%20noodles",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_10m": {
+    "price": 2.99,
+    "regular": null,
+    "product": "No Name parchment paper",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "reynolds_parchment_35ft": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Reynolds Kitchens parchment paper",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_club": {
+    "price": 9.0,
+    "regular": null,
+    "product": "No Name parchment paper, club size",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "quaker_rc_original": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Quaker Crispy Minis Large Brown Rice Cakes, Original 127 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=crispy%20minis%20large%20brown%20rice%20cakes",
+    "checked": "2026-12-22"
+   },
+   "oep_taco_shells": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Old El Paso Stand 'n Stuff taco shells, 10 ct",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=stand%20%27n%20stuff%20taco%20shells",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_225": {
+    "price": 4.29,
+    "regular": 5.29,
+    "product": "Gay Lea real whipped cream, regular",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_light_225": {
+    "price": 4.29,
+    "regular": 5.29,
+    "product": "Gay Lea real whipped cream, light",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_coconut_whipped_225": {
+    "price": 4.29,
+    "regular": 5.29,
+    "product": "Gay Lea real coconut whipped cream",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=coconut%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "pc_tzatziki_454": {
+    "price": 7.5,
+    "regular": null,
+    "product": "President's Choice Traditional Tzatziki Yogurt Dip 454 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=traditional%20tzatziki%20yogurt%20dip",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_original_1l": {
+    "price": 4.99,
+    "regular": 5.99,
+    "product": "Kraft Cool Whip original frozen whipped topping",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=cool%20whip%20original%20topping",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_light_1l": {
+    "price": 4.99,
+    "regular": 5.99,
+    "product": "Kraft Cool Whip Light frozen whipped topping",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=cool%20whip%20light%20topping",
+    "checked": "2026-12-22"
+   },
+   "nn_light_whipped_1l": {
+    "price": 4.99,
+    "regular": null,
+    "product": "No Name light frozen whipped topping",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=light%20whipped%20topping",
+    "checked": "2026-12-22"
+   },
+   "dream_whip_170": {
+    "price": 5.79,
+    "regular": null,
+    "product": "Dream Whip whipped topping mix",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=whipped%20topping%20mix",
+    "checked": "2026-12-22"
+   },
+   "pc_naan_dippers": {
+    "price": 3.0,
+    "regular": 4.5,
+    "product": "President's Choice Traditional Naan Dippers 200 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=traditional%20naan%20dippers",
+    "checked": "2026-12-22"
+   },
+   "hl_english": {
+    "price": 11.99,
+    "regular": null,
+    "product": "High Liner English style battered fillets",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=english%20style%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_tempura": {
+    "price": 11.99,
+    "regular": null,
+    "product": "High Liner tempura battered fish",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=tempura%20battered%20fish",
+    "checked": "2026-12-22"
+   },
+   "hl_beer_battered": {
+    "price": 11.99,
+    "regular": null,
+    "product": "High Liner beer battered fillets",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=beer%20battered%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_fish_sticks": {
+    "price": 11.99,
+    "regular": null,
+    "product": "High Liner crispy breaded fish sticks",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=crispy%20breaded%20fish%20sticks",
+    "checked": "2026-12-22"
+   },
+   "pc_haddock_fillets": {
+    "price": 15.0,
+    "regular": null,
+    "product": "President's Choice Breaded Wild Haddock Fillets 550 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=breaded%20wild%20haddock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "pringles_party_sco": {
+    "price": 2.5,
+    "regular": 3.49,
+    "product": "Pringles Party Stack Sour Cream & Onion",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=party%20stack%20sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "nn_sco_chips": {
+    "price": 1.5,
+    "regular": null,
+    "product": "No Name sour cream & onion potato chips, 200 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "onion": {
+    "price": 1.5,
+    "regular": 3.0,
+    "product": "Farmer's Market Yellow Onions, 3 lb Bag",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=yellow%20onions",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_variety_24": {
+    "price": 25.99,
+    "regular": null,
+    "product": "Gatorade Zero Sugar variety pack, 24 x 591 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=zero%20variety%20pack",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_cherry": {
+    "price": 6.5,
+    "regular": null,
+    "product": "Gatorade Zero Glacier Cherry, 6 pack",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=zero%20glacier%20cherry",
+    "checked": "2026-12-22"
+   },
+   "boursin_garlic": {
+    "price": 4.67,
+    "regular": 7.49,
+    "product": "Boursin Garlic & Fine Herbs Spreadable Cheese",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=garlic%20%26%20fine%20herbs%20cheese",
+    "checked": "2026-12-22"
+   },
+   "bounce_200": {
+    "price": 9.99,
+    "regular": 11.99,
+    "product": "Bounce dryer sheets, Outdoor Fresh",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=dryer%20sheets",
+    "checked": "2026-12-22"
+   },
+   "hs_smooth_silky": {
+    "price": 6.36,
+    "regular": null,
+    "product": "Head & Shoulders Smooth & Silky Dandruff Shampoo, Frizz Control 370 ml",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=smooth%20%26%20silky%20dandruff%20shampoo",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_unsalted": {
+    "price": 5.29,
+    "regular": null,
+    "product": "Becel Chef's Signature with butter, unsalted",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "pc_yellow_mini_pot": {
+    "price": 4.5,
+    "regular": null,
+    "product": "President's Choice Yellow Mini Potatoes",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=yellow%20mini%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "yellow_potato_10lb": {
+    "price": 5.0,
+    "regular": 6.0,
+    "product": "Farmer's Market Yellow Potato, 10 lb Bag",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=yellow%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "kraft_honey_shallot": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Kraft Honey & Shallots Dressing & Marinade",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=honey%20%26%20shallots%20dressing%20%26%20marinade",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_xl_5": {
+    "price": 12.49,
+    "regular": 12.99,
+    "product": "Mr. Clean Magic Eraser Sponge, Whole Home Extra Durable XL, 5ct",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_kitchen_5": {
+    "price": 12.49,
+    "regular": 12.99,
+    "product": "Mr. Clean Magic Eraser Sponge, Kitchen Grease, Clean Scent, 5ct",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "tt_chicken_potstickers": {
+    "price": 5.0,
+    "regular": 5.5,
+    "product": "T&T Chicken & Vegetable Potstickers 567 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=chicken%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "tt_pork_potstickers": {
+    "price": 5.0,
+    "regular": 5.5,
+    "product": "T&T Pork and Vegetable Potstickers 567 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pork%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "otasty_pork_veg": {
+    "price": 5.99,
+    "regular": null,
+    "product": "O'Tasty Pork & Vegetable Dumplings 567 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "tt_gyoza_12": {
+    "price": 11.99,
+    "regular": null,
+    "product": "T&T Japanese Style Dumplings Gyoza 1.2 kg",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=japanese%20style%20gyoza",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_shrimp": {
+    "price": 2.88,
+    "regular": 3.99,
+    "product": "KJ Pork Shrimp Dumpling 380 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pork%20%26%20shrimp%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_veg": {
+    "price": 2.88,
+    "regular": 3.99,
+    "product": "KJ Pork Vegetable Dumpling 380 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "sch_genoa_kit": {
+    "price": 3.0,
+    "regular": 3.33,
+    "product": "Schneiders dry cured Genoa salami snack kit",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=genoa%20salami%20snack%20kit",
+    "checked": "2026-12-22"
+   },
+   "cv_pita_chips_salt": {
+    "price": 4.99,
+    "regular": null,
+    "product": "Cedar Valley Pita Chips Sea Salt 180 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pita%20chips",
+    "checked": "2026-12-22"
+   },
+   "pc_pita_crackers": {
+    "price": 2.5,
+    "regular": 3.0,
+    "product": "President's Choice Sea Salt Pita Crackers 142 g",
+    "source": "https://www.realcanadiansuperstore.ca/search?search-bar=pita%20crackers",
+    "checked": "2026-12-22"
    }
   },
   "independent": {
@@ -2641,11 +4034,11 @@
     "checked": "2026-11-18"
    },
    "onion": {
-    "price": 3.0,
-    "regular": 4.0,
+    "price": 1.5,
+    "regular": 3.0,
     "product": "Farmer's Market Yellow Onions",
-    "source": "https://www.yourindependentgrocer.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA",
-    "checked": "2026-11-18"
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=yellow%20onions",
+    "checked": "2026-12-22"
    },
    "carrot": {
     "price": 3.0,
@@ -2662,11 +4055,11 @@
     "checked": "2026-11-18"
    },
    "mozza": {
-    "price": 4.98,
-    "regular": 6.0,
+    "price": 6.79,
+    "regular": null,
     "product": "No Name Shredded Mozzarella",
-    "source": "https://www.yourindependentgrocer.ca/en/shredded-mozzarella/p/21082491_EA",
-    "checked": "2026-11-18"
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=shredded%20mozzarella",
+    "checked": "2026-12-22"
    },
    "cream_cheese": {
     "price": 3.99,
@@ -2812,8 +4205,8 @@
     "price": 6.35,
     "regular": null,
     "product": "Neilson Chocolate Milk",
-    "source": "https://www.yourindependentgrocer.ca/en/chocolate-milk/p/20187292_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=chocolate%20milk",
+    "checked": "2026-12-22"
    },
    "dumplings": {
     "price": 5.99,
@@ -2858,11 +4251,11 @@
     "checked": "2026-11-25"
    },
    "lays_sco": {
-    "price": 5.29,
-    "regular": null,
+    "price": 3.0,
+    "regular": 4.5,
     "product": "Lay's Sour Cream & Onion Flavoured Potato Chips",
-    "source": "https://www.yourindependentgrocer.ca/en/sour-cream-onion-flavoured-potato-chips/p/21664543_EA",
-    "checked": "2026-11-25"
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
    },
    "lays_wavy": {
     "price": 5.29,
@@ -2895,7 +4288,7 @@
    "haagen_choc": {
     "price": 5.5,
     "regular": null,
-    "product": "Haagen Dazs EXTR\u00c4AZ Chocolate Fudge Truffle Ice Cream",
+    "product": "Haagen Dazs EXTRÄAZ Chocolate Fudge Truffle Ice Cream",
     "source": "https://www.yourindependentgrocer.ca/en/extr-az-chocolate-fudge-truffle-ice-cream/p/21722230_EA",
     "checked": "2026-11-25"
    },
@@ -2909,7 +4302,7 @@
    "faita_rosee": {
     "price": 8.99,
     "regular": null,
-    "product": "Stefano Faita Ros\u00e9e Pasta Sauce",
+    "product": "Stefano Faita Rosée Pasta Sauce",
     "source": "https://www.yourindependentgrocer.ca/en/ros-e-pasta-sauce/p/21220714_EA",
     "checked": "2026-12-02"
    },
@@ -3007,14 +4400,14 @@
    "renees_caesar": {
     "price": 8.0,
     "regular": null,
-    "product": "Ren\u00e9e's Caesar dressing",
+    "product": "Renée's Caesar dressing",
     "source": "https://www.yourindependentgrocer.ca/en/caesar-dressing/p/20314592_EA",
     "checked": "2026-12-02"
    },
    "renees_light_caesar": {
     "price": 8.0,
     "regular": null,
-    "product": "Ren\u00e9e's Light Caesar dressing",
+    "product": "Renée's Light Caesar dressing",
     "source": "https://www.yourindependentgrocer.ca/en/light-caesar-dressing/p/20304927_EA",
     "checked": "2026-12-02"
    },
@@ -3203,7 +4596,7 @@
    "haagen_maple_toffee": {
     "price": 6.99,
     "regular": null,
-    "product": "Haagen Dazs EXTR\u00c4AZ Maple Almond Toffee Ice Cream",
+    "product": "Haagen Dazs EXTRÄAZ Maple Almond Toffee Ice Cream",
     "source": "https://www.yourindependentgrocer.ca/en/extr-az-maple-almond-toffee-ice-cream/p/21722188_EA",
     "checked": "2026-12-16"
    },
@@ -3290,6 +4683,538 @@
     "product": "Chapman's Super ice cream sandwiches, vanilla, 12 pack",
     "source": "https://www.yourindependentgrocer.ca/en/super-ice-cream-sandwich-vanilla/p/20111532_EA",
     "checked": "2026-12-16"
+   },
+   "tf_dill_pickle_341": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Dill Pickle Ranch chopped salad kit, 341 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=dill%20pickle%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_buffalo_ranch": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Buffalo Ranch Chopped Salad Kit",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=buffalo%20ranch%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "tf_everything_336": {
+    "price": 7.0,
+    "regular": null,
+    "product": "Taylor Farms Everything chopped salad kit, 336 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=everything%20chopped%20salad%20kit",
+    "checked": "2026-12-22"
+   },
+   "nn_teriyaki_350": {
+    "price": 3.49,
+    "regular": null,
+    "product": "No Name teriyaki sauce, 350 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_teriyaki_207": {
+    "price": 3.49,
+    "regular": null,
+    "product": "Lee Kum Kee teriyaki sauce, 207 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=teriyaki%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_ls_591": {
+    "price": 5.5,
+    "regular": 7.88,
+    "product": "Kikkoman less sodium soy sauce",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=less%20sodium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_soy_591": {
+    "price": 5.5,
+    "regular": 7.0,
+    "product": "Kikkoman soy sauce",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_soy_450": {
+    "price": 2.5,
+    "regular": null,
+    "product": "No Name Soy Sauce 450 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "nn_light_soy_450": {
+    "price": 2.5,
+    "regular": null,
+    "product": "No Name Light Soy Sauce 450 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=light%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "lkk_premium_500": {
+    "price": 4.29,
+    "regular": null,
+    "product": "Lee Kum Kee Soy Sauce Premium 500 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=premium%20soy%20sauce",
+    "checked": "2026-12-22"
+   },
+   "kik_stirfry": {
+    "price": 5.5,
+    "regular": 6.79,
+    "product": "Kikkoman stir fry sauce",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=stir-fry%20sauce",
+    "checked": "2026-12-22"
+   },
+   "parmesan": {
+    "price": 9.5,
+    "regular": 10.49,
+    "product": "Kraft Grated Parmesan Cheese",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=grated%20parmesan",
+    "checked": "2026-12-22"
+   },
+   "sausage": {
+    "price": 8.5,
+    "regular": null,
+    "product": "President's Choice Mild Italian Pork Sausages",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=mild%20italian%20pork%20sausages",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon": {
+    "price": 6.5,
+    "regular": null,
+    "product": "PC bacon",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=bacon",
+    "checked": "2026-12-22"
+   },
+   "pc_bacon_less_salt": {
+    "price": 6.5,
+    "regular": null,
+    "product": "PC reduced salt bacon",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=reduced%20salt%20bacon",
+    "checked": "2026-12-22"
+   },
+   "pc_almonds_sea_salt": {
+    "price": 6.0,
+    "regular": null,
+    "product": "PC roasted almonds, sea salt",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=roasted%20almonds",
+    "checked": "2026-12-22"
+   },
+   "nn_mirepoix": {
+    "price": 3.79,
+    "regular": null,
+    "product": "No Name Mirepoix 750 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=mirepoix",
+    "checked": "2026-12-22"
+   },
+   "motts_straw_kiwi_6": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Mott's Fruitsations Unsweetened Strawberry Kiwi Apple Sauce 6x111.0 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=fruitsations%20strawberry%20kiwi%20apple%20sauce",
+    "checked": "2026-12-22"
+   },
+   "oceanshalo_nori": {
+    "price": 4.99,
+    "regular": null,
+    "product": "Ocean's Halo organic sushi nori seaweed sheets, 28 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=organic%20sushi%20nori",
+    "checked": "2026-12-22"
+   },
+   "erawan_rice_stick_454": {
+    "price": 2.49,
+    "regular": null,
+    "product": "Erawan rice stick, medium",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=rice%20stick%20noodles",
+    "checked": "2026-12-22"
+   },
+   "rooster_vermicelli_400": {
+    "price": 4.29,
+    "regular": null,
+    "product": "Rooster Kongmoon rice stick vermicelli",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=kongmoon%20rice%20vermicelli",
+    "checked": "2026-12-22"
+   },
+   "rooster_thick_rice_250": {
+    "price": 2.0,
+    "regular": 2.29,
+    "product": "Rooster thick rice noodles",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=thick%20rice%20noodles",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_10m": {
+    "price": 3.0,
+    "regular": 4.29,
+    "product": "No Name parchment paper",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "reynolds_parchment_35ft": {
+    "price": 5.99,
+    "regular": null,
+    "product": "Reynolds Kitchens parchment paper",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "nn_parchment_club": {
+    "price": 10.0,
+    "regular": 14.0,
+    "product": "No Name parchment paper, club size",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=parchment%20paper",
+    "checked": "2026-12-22"
+   },
+   "quaker_rc_original": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Quaker Crispy Minis Large Brown Rice Cakes, Original 127 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=crispy%20minis%20large%20brown%20rice%20cakes",
+    "checked": "2026-12-22"
+   },
+   "oep_taco_shells": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Old El Paso Stand 'n Stuff taco shells, 10 ct",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=stand%20%27n%20stuff%20taco%20shells",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real whipped cream, regular",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_whipped_light_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real whipped cream, light",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=real%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "gaylea_coconut_whipped_225": {
+    "price": 4.75,
+    "regular": 5.49,
+    "product": "Gay Lea real coconut whipped cream",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=coconut%20whipped%20cream",
+    "checked": "2026-12-22"
+   },
+   "pc_tzatziki_454": {
+    "price": 6.5,
+    "regular": 7.99,
+    "product": "President's Choice Traditional Tzatziki Yogurt Dip 454 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=traditional%20tzatziki%20yogurt%20dip",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_original_1l": {
+    "price": 5.0,
+    "regular": 5.99,
+    "product": "Kraft Cool Whip original frozen whipped topping",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=cool%20whip%20original%20topping",
+    "checked": "2026-12-22"
+   },
+   "cool_whip_light_1l": {
+    "price": 5.0,
+    "regular": 5.99,
+    "product": "Kraft Cool Whip Light frozen whipped topping",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=cool%20whip%20light%20topping",
+    "checked": "2026-12-22"
+   },
+   "nn_light_whipped_1l": {
+    "price": 4.99,
+    "regular": null,
+    "product": "No Name light frozen whipped topping",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=light%20whipped%20topping",
+    "checked": "2026-12-22"
+   },
+   "dream_whip_170": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Dream Whip whipped topping mix",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=whipped%20topping%20mix",
+    "checked": "2026-12-22"
+   },
+   "gts_grape_480": {
+    "price": 4.99,
+    "regular": null,
+    "product": "GT's Synergy kombucha, divine grape, 480 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=synergy%20kombucha",
+    "checked": "2026-12-22"
+   },
+   "pc_naan_dippers": {
+    "price": 4.79,
+    "regular": null,
+    "product": "President's Choice Traditional Naan Dippers 200 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=traditional%20naan%20dippers",
+    "checked": "2026-12-22"
+   },
+   "hl_english": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner English style battered fillets",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=english%20style%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_tempura": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner tempura battered fish",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=tempura%20battered%20fish",
+    "checked": "2026-12-22"
+   },
+   "hl_beer_battered": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner beer battered fillets",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=beer%20battered%20fish%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_fish_sticks": {
+    "price": 8.5,
+    "regular": null,
+    "product": "High Liner crispy breaded fish sticks",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=crispy%20breaded%20fish%20sticks",
+    "checked": "2026-12-22"
+   },
+   "pc_haddock_fillets": {
+    "price": 19.0,
+    "regular": null,
+    "product": "President's Choice Breaded Wild Haddock Fillets 550 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=breaded%20wild%20haddock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "hl_pollock_350": {
+    "price": 6.99,
+    "regular": null,
+    "product": "High Liner Crispy Breaded Pollock Fillets 350 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=crispy%20breaded%20pollock%20fillets",
+    "checked": "2026-12-22"
+   },
+   "cav_hashbrown_onion_600": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Cavendish Farms All-Day Breakfast onion hash brown patties, 600 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=all-day%20breakfast%20onion%20hash%20brown%20patties",
+    "checked": "2026-12-22"
+   },
+   "nn_sco_chips": {
+    "price": 1.99,
+    "regular": null,
+    "product": "No Name sour cream & onion potato chips, 200 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=sour%20cream%20%26%20onion%20chips",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_variety_24": {
+    "price": 21.49,
+    "regular": 25.99,
+    "product": "Gatorade Zero Sugar variety pack, 24 x 591 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=zero%20variety%20pack",
+    "checked": "2026-12-22"
+   },
+   "gatorade_zero_cherry": {
+    "price": 7.99,
+    "regular": null,
+    "product": "Gatorade Zero Glacier Cherry, 6 pack",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=zero%20glacier%20cherry",
+    "checked": "2026-12-22"
+   },
+   "boursin_garlic": {
+    "price": 4.67,
+    "regular": 7.99,
+    "product": "Boursin Garlic & Fine Herbs Spreadable Cheese",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=garlic%20%26%20fine%20herbs%20cheese",
+    "checked": "2026-12-22"
+   },
+   "bounce_200": {
+    "price": 11.0,
+    "regular": 12.0,
+    "product": "Bounce dryer sheets, Outdoor Fresh",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=dryer%20sheets",
+    "checked": "2026-12-22"
+   },
+   "nabob_trad": {
+    "price": 26.99,
+    "regular": null,
+    "product": "Nabob Traditional Fine Grind Ground Coffee",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=traditional%20fine%20grind%20ground%20coffee",
+    "checked": "2026-12-22"
+   },
+   "maxwell_breakfast": {
+    "price": 17.0,
+    "regular": 21.99,
+    "product": "Maxwell House Pure Ground Coffee Breakfast Blend",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=breakfast%20blend%20ground%20coffee",
+    "checked": "2026-12-22"
+   },
+   "hs_smooth_silky": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Head & Shoulders Smooth & Silky Dandruff Shampoo, Frizz Control 370 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=smooth%20%26%20silky%20dandruff%20shampoo",
+    "checked": "2026-12-22"
+   },
+   "hs_classic": {
+    "price": 7.49,
+    "regular": null,
+    "product": "Head & Shoulders Classic Clean shampoo",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=classic%20clean%20shampoo",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_salted": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Becel Chef's Signature with butter, salted",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_chef_unsalted": {
+    "price": 6.99,
+    "regular": null,
+    "product": "Becel Chef's Signature with butter, unsalted",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=chef%27s%20signature%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_unsalted": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Becel unsalted plant butter sticks",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "becel_plant_salted": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Becel Salted Plant Butter Sticks 454 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=plant%20butter%20sticks",
+    "checked": "2026-12-22"
+   },
+   "margarine": {
+    "price": 9.49,
+    "regular": null,
+    "product": "Becel Margarine Original",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=original%20margarine",
+    "checked": "2026-12-22"
+   },
+   "pcbm_fruit_bars_12": {
+    "price": 8.5,
+    "regular": null,
+    "product": "PC Blue Menu fruit bars, orange, raspberry and mango",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=orange",
+    "checked": "2026-12-22"
+   },
+   "frutee_bars": {
+    "price": 8.99,
+    "regular": null,
+    "product": "Frutee Frozen Dessert Bar, Variety Pack",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=frozen%20dessert%20bars",
+    "checked": "2026-12-22"
+   },
+   "pc_yellow_mini_pot": {
+    "price": 5.0,
+    "regular": null,
+    "product": "President's Choice Yellow Mini Potatoes",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=yellow%20mini%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "yellow_potato_10lb": {
+    "price": 7.5,
+    "regular": null,
+    "product": "Farmer's Market Yellow Potato, 10 lb Bag",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=yellow%20potatoes",
+    "checked": "2026-12-22"
+   },
+   "heinz_real_mayo_340": {
+    "price": 4.0,
+    "regular": null,
+    "product": "Heinz Real Mayonnaise 340 ml",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=real%20mayonnaise",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_xl_5": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Mr. Clean Magic Eraser Sponge, Whole Home Extra Durable XL, 5ct",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "magic_eraser_kitchen_5": {
+    "price": 12.99,
+    "regular": null,
+    "product": "Mr. Clean Magic Eraser Sponge, Kitchen Grease, Clean Scent, 5ct",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=magic%20eraser%20sponges",
+    "checked": "2026-12-22"
+   },
+   "tt_chicken_potstickers": {
+    "price": 5.0,
+    "regular": null,
+    "product": "T&T Chicken & Vegetable Potstickers 567 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=chicken%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "tt_pork_potstickers": {
+    "price": 5.0,
+    "regular": null,
+    "product": "T&T Pork and Vegetable Potstickers 567 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pork%20%26%20vegetable%20potstickers",
+    "checked": "2026-12-22"
+   },
+   "otasty_pork_veg": {
+    "price": 5.99,
+    "regular": null,
+    "product": "O'Tasty Pork & Vegetable Dumplings 567 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "perogies": {
+    "price": 3.99,
+    "regular": null,
+    "product": "Cheemo Pre-Cooked Perogies, Potato and Cheddar Cheese",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=perogies",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_shrimp": {
+    "price": 2.88,
+    "regular": 3.99,
+    "product": "KJ Pork Shrimp Dumpling 380 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pork%20%26%20shrimp%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "kj_leek_pork": {
+    "price": 2.88,
+    "regular": 3.99,
+    "product": "KJ Leek Pork Dumpling 380 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=leek%20%26%20pork%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "kj_pork_veg": {
+    "price": 2.88,
+    "regular": null,
+    "product": "KJ Pork Vegetable Dumpling 380 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pork%20%26%20vegetable%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "bibigo_chicken_veg": {
+    "price": 4.49,
+    "regular": null,
+    "product": "Bibigo Dumplings Steamed Chicken & Vegetable 187 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=steamed%20dumplings",
+    "checked": "2026-12-22"
+   },
+   "sch_genoa_kit": {
+    "price": 4.89,
+    "regular": null,
+    "product": "Schneiders dry cured Genoa salami snack kit",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=genoa%20salami%20snack%20kit",
+    "checked": "2026-12-22"
+   },
+   "cv_pita_chips_salt": {
+    "price": 5.49,
+    "regular": null,
+    "product": "Cedar Valley Pita Chips Sea Salt 180 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pita%20chips",
+    "checked": "2026-12-22"
+   },
+   "pc_pita_crackers": {
+    "price": 3.49,
+    "regular": null,
+    "product": "President's Choice Sea Salt Pita Crackers 142 g",
+    "source": "https://www.yourindependentgrocer.ca/search?search-bar=pita%20crackers",
+    "checked": "2026-12-22"
    }
   }
  }

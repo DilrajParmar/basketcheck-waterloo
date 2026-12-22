@@ -107,7 +107,7 @@ const ART = (()=>{
     detergent: `${sh}<path d="M34 30h40l10 10v40H34Z" fill="#f28c1b"/><rect x="40" y="20" width="18" height="10" rx="2" fill="#1f4e9a"/><path d="M74 34h8c4 0 6 3 6 6v12h-8" fill="none" stroke="#d9741a" stroke-width="5"/><rect x="38" y="46" width="38" height="20" fill="#fff" opacity=".9"/>${t(57,58,6.5,"LAUNDRY","#d9741a")}${t(57,63.5,4.5,"liquid detergent","#d9741a",600)}`,
   };
   /* Items added later carry a short drawing recipe in the data ("shape|colour|label|..."), built from the same packaging shapes. */
-  const light = c => { const h=(c||"").replace("#",""); if (h.length<6) return false; const [r,g,b]=[0,2,4].map(i=>parseInt(h.substr(i,2),16)); return (r*299+g*587+b*114)/1000 > 165; };
+  const light = c => { let h=(c||"").replace("#",""); if (h.length===3) h=[...h].map(x=>x+x).join(""); if (h.length<6) return false; const [r,g,b]=[0,2,4].map(i=>parseInt(h.substr(i,2),16)); return (r*299+g*587+b*114)/1000 > 165; };
   const ink = c => light(c) ? "#333" : "#fff";
   const G = {
     pouch: (c, lbl, sub, c2) => `${sh}<path d="M34 16h52l4 64H30Z" fill="${c}"/><path d="M34 16h52v6H34Z" fill="#000" opacity=".15"/><path d="M36 26c10 6 38 6 48 0" stroke="${ink(c)}" stroke-width="1.5" fill="none" opacity=".35"/><rect x="36" y="56" width="48" height="14" rx="2" fill="${c2||"#fff"}"/>${t(60,66,fit(lbl,44,8),lbl,c2&&!light(c2)?"#fff":(light(c)?"#333":c))}${sub?subT(47,46,6.5,sub,ink(c)):""}`,

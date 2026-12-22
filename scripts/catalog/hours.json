@@ -1,0 +1,1358 @@
+{
+ "note": "Store hours from each chain's own store page. week = Sunday to Saturday as [open, close] in 24-hour time (24 = midnight). special = dated exceptions (null = closed). unsure = weekdays (0 = Sunday) where the official page only showed that week's holiday hours and no second listing confirmed the usual ones. For Loblaw and Walmart pages that showed Christmas-week hours for Thu to Sat, the usual hours come from the other days plus a Yellow Pages or openinghours.ca listing where one was found.",
+ "stores": {
+  "Zehrs Conestoga": {
+   "week": [
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     8,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0528",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Glenridge": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0525",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Beechwood": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0524",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Laurentian": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0560",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Stanley Park": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0523",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Pioneer Park": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0530",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Weber St E": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0515",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Hespeler": {
+   "week": [
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0545",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Conestoga Blvd": {
+   "week": [
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0533",
+   "checked": "2026-12-21"
+  },
+  "Zehrs Franklin": {
+   "week": [
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ]
+   ],
+   "special": {},
+   "source": "https://www.zehrs.ca/en/store-locator/details/0576",
+   "checked": "2026-12-21"
+  },
+  "No Frills Waterloo": {
+   "week": [
+    [
+     8,
+     20
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     20
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     8,
+     18
+    ]
+   },
+   "source": "https://www.nofrills.ca/en/store-locator/details/7181",
+   "checked": "2026-12-21",
+   "unsure": [
+    4,
+    5,
+    6
+   ]
+  },
+  "No Frills Forest Glen": {
+   "week": [
+    [
+     8,
+     20
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     20
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     8,
+     18
+    ]
+   },
+   "source": "https://www.nofrills.ca/en/store-locator/details/7542",
+   "checked": "2026-12-21"
+  },
+  "No Frills East King": {
+   "week": [
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     8,
+     18
+    ]
+   },
+   "source": "https://www.nofrills.ca/en/store-locator/details/6798",
+   "checked": "2026-12-21"
+  },
+  "No Frills New Hamburg": {
+   "week": [
+    [
+     8,
+     20
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     20
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     8,
+     18
+    ]
+   },
+   "source": "https://www.nofrills.ca/en/store-locator/details/1341",
+   "checked": "2026-12-21"
+  },
+  "Jaden's No Frills": {
+   "week": [
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ],
+    [
+     7,
+     21
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     8,
+     18
+    ]
+   },
+   "source": "https://www.nofrills.ca/en/store-locator/details/3705",
+   "checked": "2026-12-21",
+   "unsure": [
+    4,
+    5,
+    6
+   ]
+  },
+  "Jared's Your Independent Grocer": {
+   "week": [
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     21
+    ],
+    "2026-12-25": null,
+    "2026-12-26": null
+   },
+   "source": "https://www.yourindependentgrocer.ca/en/store-locator/details/7917",
+   "checked": "2026-12-21"
+  },
+  "Belfiore's Your Independent Grocer": {
+   "week": [
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     21
+    ],
+    "2026-12-25": null,
+    "2026-12-26": null
+   },
+   "source": "https://www.yourindependentgrocer.ca/en/store-locator/details/3803",
+   "checked": "2026-12-21"
+  },
+  "Walmart Supercentre Waterloo": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     7,
+     23
+    ],
+    "2026-12-31": [
+     7,
+     18
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.walmart.ca/en/store/3156-waterloo-on",
+   "checked": "2026-12-21"
+  },
+  "Walmart Supercentre The Boardwalk": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     7,
+     23
+    ],
+    "2026-12-31": [
+     7,
+     18
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.walmart.ca/en/store/1111-kitchener-on",
+   "checked": "2026-12-21"
+  },
+  "Walmart Supercentre Sunrise": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     7,
+     23
+    ],
+    "2026-12-31": [
+     7,
+     18
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.walmart.ca/en/store/1007-kitchener-on",
+   "checked": "2026-12-21"
+  },
+  "Walmart Supercentre Fairway": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     7,
+     23
+    ],
+    "2026-12-31": [
+     7,
+     18
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.walmart.ca/en/store/3045-kitchener-on",
+   "checked": "2026-12-21"
+  },
+  "Walmart Supercentre Cambridge": {
+   "week": [
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ],
+    [
+     6,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     6,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     6,
+     23
+    ],
+    "2026-12-31": [
+     6,
+     18
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.walmart.ca/en/store/3152-cambridge-on",
+   "checked": "2026-12-21"
+  },
+  "Real Canadian Superstore": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-23": [
+     7,
+     24
+    ],
+    "2026-12-24": [
+     7,
+     19
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     7,
+     20
+    ]
+   },
+   "source": "https://www.realcanadiansuperstore.ca/en/store-locator/details/2822",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Northfield": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-northfield/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Bridgeport": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-bridgeport/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Columbia": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-columbia/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Highland": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-highland/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Fischer-Hallman": {
+   "week": [
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-fischer-hallman/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Ira Needles": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     7,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     18
+    ],
+    "2026-12-31": [
+     7,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-ira-needles/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys Westgate": {
+   "week": [
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ],
+    [
+     7,
+     22
+    ]
+   ],
+   "special": {},
+   "source": "https://www.sobeys.com/stores/sobeys-cambridge/",
+   "checked": "2026-12-21"
+  },
+  "Sobeys New Hamburg": {
+   "week": [
+    [
+     8,
+     20
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     8,
+     20
+    ]
+   ],
+   "special": {
+    "2026-12-24": [
+     8,
+     18
+    ],
+    "2026-12-25": null,
+    "2026-12-26": [
+     9,
+     17
+    ],
+    "2026-12-31": [
+     8,
+     19
+    ],
+    "2027-01-01": null
+   },
+   "source": "https://www.sobeys.com/stores/sobeys-new-hamburg/",
+   "checked": "2026-12-21"
+  }
+ }
+}

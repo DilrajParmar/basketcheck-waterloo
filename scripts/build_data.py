@@ -272,7 +272,7 @@ STORES = [
  ("No Frills East King","1515 King St E","Cambridge",43.4005,-80.325,"nofrills",1),
  ("No Frills New Hamburg","1540 Haysville Rd","New Hamburg",43.379,-80.709,"nofrills",1),
  ("Jaden's No Frills","6 Arthur St N","Elmira",43.6,-80.558,"nofrills",1),
- ("Bob's Your Independent Grocer","75 King St S","Waterloo",43.4625,-80.5225,"independent",1),
+ ("Jared's Your Independent Grocer","75 King St S","Waterloo",43.4625,-80.5225,"independent",1),
  ("Belfiore's Your Independent Grocer","385 Frederick St","Kitchener",43.46,-80.48,"independent",1),
  ("Walmart Supercentre Waterloo","335 Farmers Market Rd","Waterloo",43.5081817,-80.548171,"walmart",0),
  ("Walmart Supercentre The Boardwalk","100 The Boardwalk","Kitchener",43.4335,-80.566,"walmart",1),
@@ -330,6 +330,12 @@ COORDS = json.load(open(CAT + "/store-coords.json"))["stores"] if os.path.exists
 STORES = [(s[0],s[1],s[2],COORDS[s[0]]["lat"],COORDS[s[0]]["lon"],s[5],0) if s[0] in COORDS and COORDS[s[0]]["addr"]==s[1] else s for s in STORES]
 IDS = {c["id"] for c in CHAINS}
 stores = [{"i":i,"name":s[0],"addr":s[1],"city":s[2],"lat":s[3],"lon":s[4],"chain":s[5] if s[5] in IDS else None,"approx":bool(s[6])} for i,s in enumerate(STORES)]
+# opening hours (catalog/hours.json holds the source page and the date checked)
+HOURS = json.load(open(CAT + "/hours.json"))["stores"] if os.path.exists(CAT + "/hours.json") else {}
+for s in stores:
+    h = HOURS.get(s["name"])
+    if h and s["chain"]: s["hrs"] = {"w":h["week"], "x":h["special"], "u":h.get("unsure",[])}
+HOURS_CHECKED = max((h["checked"] for h in HOURS.values()), default="")
 
 # ---- two smaller aisles split out of Household (and Pantry, for baby food) so they are easy to find
 PC_RE=_re2=__import__("re").compile(r"toothpaste|body wash|deodorant|antiperspirant|roll-on|speed stick|shampoo|conditioner|mouthwash|smart rinse|breath strips|tampons|\bpads\b|toothbrush|floss|razor|lotion(?! tissue)|cleanser|face wash|acne wash|cleansing gel|scrub|sunscreen|lip balm|lip therapy|lip repair|nivea creme|hand cream|shaving|shave gel|shave cream|shave foam|cotton swabs", __import__("re").I)
@@ -337,7 +343,7 @@ BP_TAGS={"cat food","dog food","cat litter","dog treats","baby food","baby wipes
 for it in items:
     tg=set(it.get("tags") or [])
     if it["cat"] in ("Household","Pantry","Snacks") and tg & BP_TAGS: it["cat"]="Baby & Pet"
-    elif it["cat"]=="Household" and PC_RE.search(it["name"]) and "sponge" not in it["name"].lower(): it["cat"]="Personal Care"  # "scrub" means skincare, not Scrub Daddy sponges
+    elif it["cat"]=="Household" and PC_RE.search(it["name"]) and not __import__("re").search(r"sponge|scrubbing bubbles|bleach|powder cleanser|toilet", it["name"], __import__("re").I): it["cat"]="Personal Care"  # "scrub" means skincare, not Scrub Daddy sponges
 
 # ---- category words for search: typing a group word ("skincare", "cleaning", "fruit") lists the whole group, not only items with that word in the name.
 # Each rule is limited to the aisles where that word makes sense, so "strawberry jam" is not fruit and "lemon cleaner" is not a drink.
